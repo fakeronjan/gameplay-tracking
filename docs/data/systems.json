@@ -213,15 +213,15 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-11-24"
+   "date": "2026-11-28"
   },
   "have": true,
   "on": {
    "games": 123,
-   "hours": 2432,
+   "hours": 2435,
    "est": false,
    "first": "2017-03-04",
-   "last": "2026-11-24",
+   "last": "2026-11-28",
    "top": "Animal Crossing: New Horizons",
    "top_id": "animal-crossing-new-horizons",
    "rows": [
@@ -240,10 +240,10 @@
      "id": "super-smash-bros-ultimate",
      "name": "Super Smash Bros. Ultimate",
      "img": null,
-     "hours": 426.4,
+     "hours": 428.9,
      "est": false,
      "first": "2018-12-07",
-     "last": "2026-08-26",
+     "last": "2026-11-28",
      "family_play": true,
      "on": "Switch"
     },

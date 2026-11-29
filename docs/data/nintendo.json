@@ -1332,12 +1332,12 @@
    "platform": "Switch"
   },
   "01006a800016e000": {
-   "days_played": 449,
+   "days_played": 451,
    "family_play": true,
    "first_played": "2018-12-08T00:04:03Z",
    "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/67e9794abb1d43eda8f96f07c4612ece_512",
-   "last_played": "2026-08-26T16:33:16Z",
-   "minutes": 25585,
+   "last_played": "2026-11-28T22:59:17Z",
+   "minutes": 25732,
    "name": "Super Smash Bros. Ultimate",
    "platform": "Switch"
   },
@@ -2172,5 +2172,5 @@
    "platform": "Switch 2"
   }
  },
- "updated": "2026-11-28T21:19:04Z"
+ "updated": "2026-11-29T10:43:11Z"
 }
