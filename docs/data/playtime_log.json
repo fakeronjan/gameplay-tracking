@@ -134,5 +134,13 @@
   "name": "Super Smash Bros. Ultimate",
   "platform": "nintendo",
   "time": "2026-11-29T10:43:11Z"
+ },
+ {
+  "id": "PPSA01547_00",
+  "minutes_delta": 250,
+  "minutes_total": 546,
+  "name": "Grand Theft Auto VI",
+  "platform": "psn",
+  "time": "2026-11-29T21:27:09Z"
  }
 ]

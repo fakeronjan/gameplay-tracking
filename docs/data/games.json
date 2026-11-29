@@ -1,5 +1,80 @@
 [
  {
+  "id": "grand-theft-auto-vi",
+  "name": "Grand Theft Auto VI",
+  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
+  "first": "2026-11-19",
+  "last": "2026-11-29",
+  "days": [
+   "2026-11-19",
+   "2026-11-29"
+  ],
+  "families": [
+   "PlayStation"
+  ],
+  "days_by_family": {
+   "PlayStation": [
+    "2026-11-19",
+    "2026-11-29"
+   ]
+  },
+  "days_by_platform": {
+   "PlayStation|PS5|": 2
+  },
+  "days_played": 2,
+  "spans": [
+   [
+    "2026-11-19",
+    "2026-11-29",
+    "PlayStation"
+   ]
+  ],
+  "family_play": false,
+  "timeline_always": false,
+  "hours": 9.1,
+  "hours_estimated": false,
+  "estimated_from": [],
+  "sessions": 8,
+  "entries": [
+   {
+    "id": "psn-played:PPSA01547_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Grand Theft Auto VI",
+    "minutes": 546,
+    "sessions": 8,
+    "earned": null,
+    "total": null,
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
+    "modeled_hours": {
+     "2026-11": 546.0
+    },
+    "span": [
+     "2026-11-19",
+     "2026-11-29"
+    ],
+    "first": "2026-11-19",
+    "last": "2026-11-29"
+   },
+   {
+    "id": "psn:NPWR21085_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Grand Theft Auto VI",
+    "minutes": null,
+    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
+    "earned": 1,
+    "total": 55,
+    "first": "2026-11-19",
+    "last": "2026-11-19",
+    "earned_by_year": {
+     "2026": 1
+    }
+   }
+  ],
+  "img": "img/g/23b6bd2d78329536.webp"
+ },
+ {
   "id": "super-smash-bros-ultimate",
   "name": "Super Smash Bros. Ultimate",
   "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/67e9794abb1d43eda8f96f07c4612ece_512",
@@ -899,81 +974,6 @@
    "retro-bowl"
   ],
   "img": "img/g/440a3348a19ebe7f.webp"
- },
- {
-  "id": "grand-theft-auto-vi",
-  "name": "Grand Theft Auto VI",
-  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
-  "first": "2026-11-19",
-  "last": "2026-11-22",
-  "days": [
-   "2026-11-19",
-   "2026-11-22"
-  ],
-  "families": [
-   "PlayStation"
-  ],
-  "days_by_family": {
-   "PlayStation": [
-    "2026-11-19",
-    "2026-11-22"
-   ]
-  },
-  "days_by_platform": {
-   "PlayStation|PS5|": 2
-  },
-  "days_played": 2,
-  "spans": [
-   [
-    "2026-11-19",
-    "2026-11-22",
-    "PlayStation"
-   ]
-  ],
-  "family_play": false,
-  "timeline_always": false,
-  "hours": 4.9,
-  "hours_estimated": false,
-  "estimated_from": [],
-  "sessions": 6,
-  "entries": [
-   {
-    "id": "psn-played:PPSA01547_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Grand Theft Auto VI",
-    "minutes": 296,
-    "sessions": 6,
-    "earned": null,
-    "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
-    "modeled_hours": {
-     "2026-11": 296.0
-    },
-    "span": [
-     "2026-11-19",
-     "2026-11-22"
-    ],
-    "first": "2026-11-19",
-    "last": "2026-11-22"
-   },
-   {
-    "id": "psn:NPWR21085_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Grand Theft Auto VI",
-    "minutes": null,
-    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
-    "earned": 1,
-    "total": 55,
-    "first": "2026-11-19",
-    "last": "2026-11-19",
-    "earned_by_year": {
-     "2026": 1
-    }
-   }
-  ],
-  "img": "img/g/23b6bd2d78329536.webp"
  },
  {
   "id": "sackboy-a-big-adventure",

@@ -3422,15 +3422,15 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-11-22"
+   "date": "2026-11-29"
   },
   "have": true,
   "on": {
    "games": 81,
-   "hours": 1141,
+   "hours": 1146,
    "est": false,
    "first": "2022-07-08",
-   "last": "2026-11-22",
+   "last": "2026-11-29",
    "top": "EA Sports College Football 25",
    "top_id": "ea-sports-college-football-25",
    "rows": [
@@ -3743,6 +3743,17 @@
      "on": "PS5"
     },
     {
+     "id": "grand-theft-auto-vi",
+     "name": "Grand Theft Auto VI",
+     "img": null,
+     "hours": 9.1,
+     "est": false,
+     "first": "2026-11-19",
+     "last": "2026-11-29",
+     "family_play": false,
+     "on": "PS5"
+    },
+    {
      "id": "mlb-the-show-23",
      "name": "MLB The Show 23",
      "img": null,
@@ -3849,17 +3860,6 @@
      "est": false,
      "first": "2022-10-02",
      "last": "2022-11-11",
-     "family_play": false,
-     "on": "PS5"
-    },
-    {
-     "id": "grand-theft-auto-vi",
-     "name": "Grand Theft Auto VI",
-     "img": null,
-     "hours": 4.9,
-     "est": false,
-     "first": "2026-11-19",
-     "last": "2026-11-22",
      "family_play": false,
      "on": "PS5"
     },
