@@ -2016,10 +2016,10 @@
    "concept_id": 10000730,
    "first_played": "2026-11-19T13:37:53.330000Z",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
-   "last_played": "2026-11-29T20:57:39.320000Z",
-   "minutes": 546,
+   "last_played": "2026-12-01T00:31:35.590000Z",
+   "minutes": 690,
    "name": "Grand Theft Auto VI",
-   "play_count": 8,
+   "play_count": 10,
    "trophy_lists": [
     "NPWR21085_00"
    ]
@@ -3083,17 +3083,17 @@
  },
  "summary": {
   "earnedTrophies": {
-   "bronze": 1883,
+   "bronze": 1884,
    "gold": 80,
    "platinum": 3,
    "silver": 348
   },
-  "progress": 76,
+  "progress": 80,
   "tier": 3,
   "trophyLevel": 270,
   "trophyLevelBasePoint": 46440,
   "trophyLevelNextPoint": 46890,
-  "trophyPoint": 46785
+  "trophyPoint": 46800
  },
  "titles": {
   "NPWR00071_00": {
@@ -24593,16 +24593,16 @@
     "silver": 6
    },
    "earned_counts": {
-    "bronze": 1,
+    "bronze": 2,
     "gold": 0,
     "platinum": 0,
     "silver": 0
    },
    "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
-   "last_updated": "2026-11-29T20:53:04Z",
+   "last_updated": "2026-11-30T23:43:11Z",
    "name": "Grand Theft Auto VI",
    "platform": "PS5",
-   "progress": 1,
+   "progress": 2,
    "service": "trophy2",
    "trophies": [
     {
@@ -24612,7 +24612,17 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/54be3243-2d20-4b5c-8c26-f4208c365aee.png",
      "id": 1,
      "name": "Just Like Paradise",
-     "rarity": 97.5,
+     "rarity": 97.4,
+     "type": "bronze"
+    },
+    {
+     "detail": "Complete Chapter 1.",
+     "earned": "2026-11-30T15:39:02Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/99df9de1-dd5c-4110-95da-7e1cba86f23a.png",
+     "id": 2,
+     "name": "Paradise Lost",
+     "rarity": 58.9,
      "type": "bronze"
     }
    ]
@@ -33654,5 +33664,5 @@
    ]
   }
  },
- "updated": "2026-11-30T10:43:12Z"
+ "updated": "2026-12-01T04:12:53Z"
 }
