@@ -4,10 +4,11 @@
   "name": "Grand Theft Auto VI",
   "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
   "first": "2026-11-19",
-  "last": "2026-11-30",
+  "last": "2026-12-03",
   "days": [
    "2026-11-19",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-03"
   ],
   "families": [
    "PlayStation"
@@ -15,46 +16,48 @@
   "days_by_family": {
    "PlayStation": [
     "2026-11-19",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-03"
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS5|": 2
+   "PlayStation|PS5|": 3
   },
-  "days_played": 2,
+  "days_played": 3,
   "spans": [
    [
     "2026-11-19",
-    "2026-11-30",
+    "2026-12-03",
     "PlayStation"
    ]
   ],
   "family_play": false,
   "timeline_always": false,
-  "hours": 11.5,
+  "hours": 13.2,
   "hours_estimated": false,
   "estimated_from": [],
-  "sessions": 10,
+  "sessions": 11,
   "entries": [
    {
     "id": "psn-played:PPSA01547_00",
     "family": "PlayStation",
     "platform": "PS5",
     "name": "Grand Theft Auto VI",
-    "minutes": 690,
-    "sessions": 10,
+    "minutes": 795,
+    "sessions": 11,
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
     "modeled_hours": {
-     "2026-11": 690.0
+     "2026-11": 690.0,
+     "2026-12": 105.0
     },
     "span": [
      "2026-11-19",
-     "2026-11-30"
+     "2026-12-03"
     ],
     "first": "2026-11-19",
-    "last": "2026-11-30"
+    "last": "2026-12-03"
    },
    {
     "id": "psn:NPWR21085_00",
@@ -59081,7 +59084,7 @@
     "minutes": 35,
     "earned": null,
     "total": null,
-    "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/a8926c2726304ef6ab6304f7b3916e08_512",
+    "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/29d828f7667d4b969407092c86357a82_512",
     "days_played": 1,
     "family_play": false,
     "span": null,
