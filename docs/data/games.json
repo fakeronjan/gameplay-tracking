@@ -1,5 +1,65 @@
 [
  {
+  "id": "rayman-legends-retold",
+  "name": "Rayman Legends Retold",
+  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/e08e4a87-f285-47f2-8477-a29ff2f5d9f2.png",
+  "first": "2026-12-04",
+  "last": "2026-12-04",
+  "days": [
+   "2026-12-04"
+  ],
+  "families": [
+   "PlayStation"
+  ],
+  "days_by_family": {
+   "PlayStation": [
+    "2026-12-04"
+   ]
+  },
+  "days_by_platform": {
+   "PlayStation|PS5|": 1
+  },
+  "days_played": 1,
+  "spans": [],
+  "family_play": false,
+  "timeline_always": false,
+  "hours": 1.7,
+  "hours_estimated": false,
+  "estimated_from": [],
+  "sessions": 1,
+  "entries": [
+   {
+    "id": "psn-played:PPSA34056_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Rayman Legends Retold",
+    "minutes": 102,
+    "sessions": 1,
+    "earned": null,
+    "total": null,
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
+    "first": "2026-12-04",
+    "last": "2026-12-04"
+   },
+   {
+    "id": "psn:NPWR57004_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Rayman Legends Retold",
+    "minutes": null,
+    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/e08e4a87-f285-47f2-8477-a29ff2f5d9f2.png",
+    "earned": 11,
+    "total": 51,
+    "first": "2026-12-04",
+    "last": "2026-12-04",
+    "earned_by_year": {
+     "2026": 11
+    }
+   }
+  ],
+  "img": "img/g/47e217c08425e1a4.webp"
+ },
+ {
   "id": "grand-theft-auto-vi",
   "name": "Grand Theft Auto VI",
   "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
@@ -1622,7 +1682,7 @@
  {
   "id": "mario-kart-world",
   "name": "Mario Kart World",
-  "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/80d69094899f494c86a8b6a35c3d63ef_512",
+  "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/973f4f7dcce244589e21d8ec7980ed2e_512",
   "first": "2025-06-07",
   "last": "2026-11-13",
   "days": [
@@ -1664,7 +1724,7 @@
     "minutes": 625,
     "earned": null,
     "total": null,
-    "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/80d69094899f494c86a8b6a35c3d63ef_512",
+    "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/973f4f7dcce244589e21d8ec7980ed2e_512",
     "days_played": 17,
     "family_play": false,
     "span": [
@@ -1757,7 +1817,7 @@
   "series": [
    "mario-kart"
   ],
-  "img": "img/g/395509e2e00a6b04.webp"
+  "img": "img/g/d3b447fad1d6d60a.webp"
  },
  {
   "id": "disney-emoji-blitz",

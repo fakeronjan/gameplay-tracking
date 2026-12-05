@@ -1,5 +1,126 @@
 [
  {
+  "entry": "psn:NPWR57004_00",
+  "name": "You Got the Power",
+  "detail": "Unlock Fairy Radiance.",
+  "kind": "silver",
+  "rarity": 24.1,
+  "earned": "2026-12-05T02:31:42Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/c05ce32f-95f0-41bd-b82a-8eefa825f424.PNG",
+  "game": "rayman-legends-retold",
+  "img": "img/u/d21b7f2bb6728214.webp"
+ },
+ {
+  "entry": "psn:NPWR57004_00",
+  "name": "Fast & Ferocious",
+  "detail": "Complete \"Imagine More Dragons\".",
+  "kind": "bronze",
+  "rarity": 49.3,
+  "earned": "2026-12-05T02:00:51Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/68bb1f33-6caa-4249-8e14-db413197a64b.PNG",
+  "game": "rayman-legends-retold",
+  "img": "img/u/3309aef4cad905cf.webp"
+ },
+ {
+  "entry": "psn:NPWR57004_00",
+  "name": "One is Not Enough",
+  "detail": "Execute 20 barrel rolls with the dragon during a single level.",
+  "kind": "bronze",
+  "rarity": 27.1,
+  "earned": "2026-12-05T01:52:05Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/bda30176-c7c5-483d-b3f6-ff31d9a67037.PNG",
+  "game": "rayman-legends-retold",
+  "img": "img/u/f487c3114888280b.webp"
+ },
+ {
+  "entry": "psn:NPWR57004_00",
+  "name": "U Can't Touch This",
+  "detail": "Complete U Can't Touch This.",
+  "kind": "bronze",
+  "rarity": 67.8,
+  "earned": "2026-12-05T01:26:11Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/2cb39271-a3d5-40e5-bc51-c8dd0db33d30.PNG",
+  "game": "rayman-legends-retold",
+  "img": "img/u/0f17a0e760e3949c.webp"
+ },
+ {
+  "entry": "psn:NPWR57004_00",
+  "name": "Reverse Veganism",
+  "detail": "Get eaten by a Carnivorous Liana.",
+  "kind": "bronze",
+  "rarity": 37.5,
+  "earned": "2026-12-05T01:22:15Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/83ae3021-90f0-4aa5-bb7b-e393013d028a.png",
+  "game": "rayman-legends-retold",
+  "img": "img/u/4306a73b7d5fa775.webp"
+ },
+ {
+  "entry": "psn:NPWR57004_00",
+  "name": "Fistnado",
+  "detail": "Punch while running to reach top speed.",
+  "kind": "bronze",
+  "rarity": 87.8,
+  "earned": "2026-12-05T01:13:08Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/76cb0422-437a-4ec5-8e39-231ce8e96088.PNG",
+  "game": "rayman-legends-retold",
+  "img": "img/u/6499113366f317b3.webp"
+ },
+ {
+  "entry": "psn:NPWR57004_00",
+  "name": "Spendthrift",
+  "detail": "Use the power of the Lums.",
+  "kind": "bronze",
+  "rarity": 73.2,
+  "earned": "2026-12-05T01:11:31Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/846ef679-6ec4-4beb-a833-45226c71bc7d.PNG",
+  "game": "rayman-legends-retold",
+  "img": "img/u/3edaa96988f8df1b.webp"
+ },
+ {
+  "entry": "psn:NPWR57004_00",
+  "name": "Eyes on the Sky",
+  "detail": "Use the telescope on the Tree of Tranquility.",
+  "kind": "bronze",
+  "rarity": 42.9,
+  "earned": "2026-12-05T01:09:39Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/61448828-41d2-4b03-97e7-0bc9ee230d92.PNG",
+  "game": "rayman-legends-retold",
+  "img": "img/u/1f23ecbd3898ba45.webp"
+ },
+ {
+  "entry": "psn:NPWR57004_00",
+  "name": "Reflection of Perfection",
+  "detail": "Complete a level while earning 3 Lum Medals and 3 Teensie Cups.",
+  "kind": "bronze",
+  "rarity": 71.4,
+  "earned": "2026-12-05T01:06:14Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/39f5e52f-6f21-474b-8d12-6b96fa664d3c.PNG",
+  "game": "rayman-legends-retold",
+  "img": "img/u/932f50f8296e153a.webp"
+ },
+ {
+  "entry": "psn:NPWR57004_00",
+  "name": "Not For the Faint of Heart",
+  "detail": "Complete any level with a Heart equipped.",
+  "kind": "bronze",
+  "rarity": 83.8,
+  "earned": "2026-12-05T01:05:55Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/777f34f5-2eb6-4a0b-8d97-b0cbcb37ba5f.PNG",
+  "game": "rayman-legends-retold",
+  "img": "img/u/b042fb306ac05ff7.webp"
+ },
+ {
+  "entry": "psn:NPWR57004_00",
+  "name": "Latent Hostility",
+  "detail": "Hit a pal.",
+  "kind": "bronze",
+  "rarity": 43.8,
+  "earned": "2026-12-05T00:58:27Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/d14ebcbf-9986-47be-b4a3-85186f130ecd.PNG",
+  "game": "rayman-legends-retold",
+  "img": "img/u/069cdad8e0b1a8bd.webp"
+ },
+ {
   "entry": "psn:NPWR21085_00",
   "name": "Paradise Lost",
   "detail": "Complete Chapter 1.",

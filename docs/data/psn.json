@@ -3079,21 +3079,34 @@
    "trophy_lists": [
     "NPWR55851_00"
    ]
+  },
+  "PPSA34056_00": {
+   "category": "ps5_native_game",
+   "concept_id": 10017364,
+   "first_played": "2026-12-05T00:53:21.930000Z",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
+   "last_played": "2026-12-05T02:37:03.610000Z",
+   "minutes": 102,
+   "name": "Rayman Legends Retold",
+   "play_count": 1,
+   "trophy_lists": [
+    "NPWR57004_00"
+   ]
   }
  },
  "summary": {
   "earnedTrophies": {
-   "bronze": 1884,
+   "bronze": 1894,
    "gold": 80,
    "platinum": 3,
-   "silver": 348
+   "silver": 349
   },
-  "progress": 80,
+  "progress": 20,
   "tier": 3,
-  "trophyLevel": 270,
-  "trophyLevelBasePoint": 46440,
-  "trophyLevelNextPoint": 46890,
-  "trophyPoint": 46800
+  "trophyLevel": 271,
+  "trophyLevelBasePoint": 46890,
+  "trophyLevelNextPoint": 47340,
+  "trophyPoint": 46980
  },
  "titles": {
   "NPWR00071_00": {
@@ -33662,7 +33675,139 @@
      "type": "gold"
     }
    ]
+  },
+  "NPWR57004_00": {
+   "defined": {
+    "bronze": 38,
+    "gold": 2,
+    "platinum": 1,
+    "silver": 10
+   },
+   "earned_counts": {
+    "bronze": 10,
+    "gold": 0,
+    "platinum": 0,
+    "silver": 1
+   },
+   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/e08e4a87-f285-47f2-8477-a29ff2f5d9f2.png",
+   "last_updated": "2026-12-05T02:31:43Z",
+   "name": "Rayman Legends Retold",
+   "platform": "PS5",
+   "progress": 17,
+   "service": "trophy2",
+   "trophies": [
+    {
+     "detail": "Hit a pal.",
+     "earned": "2026-12-05T00:58:27Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/d14ebcbf-9986-47be-b4a3-85186f130ecd.PNG",
+     "id": 48,
+     "name": "Latent Hostility",
+     "rarity": 43.8,
+     "type": "bronze"
+    },
+    {
+     "detail": "Complete any level with a Heart equipped.",
+     "earned": "2026-12-05T01:05:55Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/777f34f5-2eb6-4a0b-8d97-b0cbcb37ba5f.PNG",
+     "id": 39,
+     "name": "Not For the Faint of Heart",
+     "rarity": 83.8,
+     "type": "bronze"
+    },
+    {
+     "detail": "Complete a level while earning 3 Lum Medals and 3 Teensie Cups.",
+     "earned": "2026-12-05T01:06:14Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/39f5e52f-6f21-474b-8d12-6b96fa664d3c.PNG",
+     "id": 12,
+     "name": "Reflection of Perfection",
+     "rarity": 71.4,
+     "type": "bronze"
+    },
+    {
+     "detail": "Use the telescope on the Tree of Tranquility.",
+     "earned": "2026-12-05T01:09:39Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/61448828-41d2-4b03-97e7-0bc9ee230d92.PNG",
+     "id": 25,
+     "name": "Eyes on the Sky",
+     "rarity": 42.9,
+     "type": "bronze"
+    },
+    {
+     "detail": "Use the power of the Lums.",
+     "earned": "2026-12-05T01:11:31Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/846ef679-6ec4-4beb-a833-45226c71bc7d.PNG",
+     "id": 9,
+     "name": "Spendthrift",
+     "rarity": 73.2,
+     "type": "bronze"
+    },
+    {
+     "detail": "Punch while running to reach top speed.",
+     "earned": "2026-12-05T01:13:08Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/76cb0422-437a-4ec5-8e39-231ce8e96088.PNG",
+     "id": 46,
+     "name": "Fistnado",
+     "rarity": 87.8,
+     "type": "bronze"
+    },
+    {
+     "detail": "Get eaten by a Carnivorous Liana.",
+     "earned": "2026-12-05T01:22:15Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/83ae3021-90f0-4aa5-bb7b-e393013d028a.png",
+     "id": 50,
+     "name": "Reverse Veganism",
+     "rarity": 37.5,
+     "type": "bronze"
+    },
+    {
+     "detail": "Complete U Can't Touch This.",
+     "earned": "2026-12-05T01:26:11Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/2cb39271-a3d5-40e5-bc51-c8dd0db33d30.PNG",
+     "id": 1,
+     "name": "U Can't Touch This",
+     "rarity": 67.8,
+     "type": "bronze"
+    },
+    {
+     "detail": "Execute 20 barrel rolls with the dragon during a single level.",
+     "earned": "2026-12-05T01:52:05Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/bda30176-c7c5-483d-b3f6-ff31d9a67037.PNG",
+     "id": 28,
+     "name": "One is Not Enough",
+     "rarity": 27.1,
+     "type": "bronze"
+    },
+    {
+     "detail": "Complete \"Imagine More Dragons\".",
+     "earned": "2026-12-05T02:00:51Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/68bb1f33-6caa-4249-8e14-db413197a64b.PNG",
+     "id": 26,
+     "name": "Fast & Ferocious",
+     "rarity": 49.3,
+     "type": "bronze"
+    },
+    {
+     "detail": "Unlock Fairy Radiance.",
+     "earned": "2026-12-05T02:31:42Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/c05ce32f-95f0-41bd-b82a-8eefa825f424.PNG",
+     "id": 6,
+     "name": "You Got the Power",
+     "rarity": 24.1,
+     "type": "silver"
+    }
+   ]
   }
  },
- "updated": "2026-12-04T21:38:27Z"
+ "updated": "2026-12-05T10:43:10Z"
 }

@@ -3422,15 +3422,15 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   "have": true,
   "on": {
-   "games": 81,
-   "hours": 1150,
+   "games": 82,
+   "hours": 1151,
    "est": false,
    "first": "2022-07-08",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "top": "EA Sports College Football 25",
    "top_id": "ea-sports-college-football-25",
    "rows": [
@@ -4003,6 +4003,17 @@
      "est": false,
      "first": "2026-04-24",
      "last": "2026-05-23",
+     "family_play": false,
+     "on": "PS5"
+    },
+    {
+     "id": "rayman-legends-retold",
+     "name": "Rayman Legends Retold",
+     "img": null,
+     "hours": 1.7,
+     "est": false,
+     "first": "2026-12-04",
+     "last": "2026-12-04",
      "family_play": false,
      "on": "PS5"
     },
