@@ -4,42 +4,57 @@
   "name": "Rayman Legends Retold",
   "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/e08e4a87-f285-47f2-8477-a29ff2f5d9f2.png",
   "first": "2026-12-04",
-  "last": "2026-12-04",
+  "last": "2026-12-05",
   "days": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "families": [
    "PlayStation"
   ],
   "days_by_family": {
    "PlayStation": [
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS5|": 1
+   "PlayStation|PS5|": 2
   },
-  "days_played": 1,
-  "spans": [],
+  "days_played": 2,
+  "spans": [
+   [
+    "2026-12-04",
+    "2026-12-05",
+    "PlayStation"
+   ]
+  ],
   "family_play": false,
   "timeline_always": false,
-  "hours": 1.7,
+  "hours": 2.6,
   "hours_estimated": false,
   "estimated_from": [],
-  "sessions": 1,
+  "sessions": 3,
   "entries": [
    {
     "id": "psn-played:PPSA34056_00",
     "family": "PlayStation",
     "platform": "PS5",
     "name": "Rayman Legends Retold",
-    "minutes": 102,
-    "sessions": 1,
+    "minutes": 156,
+    "sessions": 3,
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
+    "modeled_hours": {
+     "2026-12": 156.0
+    },
+    "span": [
+     "2026-12-04",
+     "2026-12-05"
+    ],
     "first": "2026-12-04",
-    "last": "2026-12-04"
+    "last": "2026-12-05"
    },
    {
     "id": "psn:NPWR57004_00",
@@ -48,12 +63,12 @@
     "name": "Rayman Legends Retold",
     "minutes": null,
     "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/e08e4a87-f285-47f2-8477-a29ff2f5d9f2.png",
-    "earned": 11,
+    "earned": 13,
     "total": 51,
     "first": "2026-12-04",
-    "last": "2026-12-04",
+    "last": "2026-12-05",
     "earned_by_year": {
-     "2026": 11
+     "2026": 13
     }
    }
   ],
