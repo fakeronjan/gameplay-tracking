@@ -783,6 +783,24 @@
   ]
  },
  {
+  "id": "star-wars",
+  "name": "Star Wars",
+  "games": [
+   "lego-star-wars-ii-lego-star-wars-the-complete-saga",
+   "lego-star-wars-the-force-awakens",
+   "lego-star-wars-the-skywalker-saga",
+   "star-wars-battlefront-ii",
+   "star-wars-jedi-fallen-order",
+   "star-wars-outlaws",
+   "star-wars-galaxy-of-heroes",
+   "star-wars-knights-of-the-old-republic",
+   "star-wars-knights-of-the-old-republic-ii-the-sith-lords",
+   "star-wars-squadrons",
+   "star-wars-the-force-unleashed",
+   "vader-immortal-episode-i"
+  ]
+ },
+ {
   "id": "steamworld-dig",
   "name": "SteamWorld Dig",
   "games": [

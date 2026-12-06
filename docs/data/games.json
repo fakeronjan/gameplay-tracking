@@ -9482,7 +9482,8 @@
   ],
   "released": "2022-04-05",
   "series": [
-   "lego"
+   "lego",
+   "star-wars"
   ],
   "img": "img/g/f6ffdce1969d97ca.webp"
  },
@@ -15302,7 +15303,8 @@
   ],
   "released": "2003-07-15",
   "series": [
-   "knights-of-the-old-republic"
+   "knights-of-the-old-republic",
+   "star-wars"
   ],
   "img": "img/g/6929fc3c25a37902.webp"
  },
@@ -25480,6 +25482,9 @@
    }
   ],
   "released": "2024-08-27",
+  "series": [
+   "star-wars"
+  ],
   "img": "img/g/285e4601a74489b9.webp"
  },
  {
@@ -30673,7 +30678,8 @@
   ],
   "released": "2004-12-06",
   "series": [
-   "knights-of-the-old-republic"
+   "knights-of-the-old-republic",
+   "star-wars"
   ],
   "img": "img/g/861792b1e76e3461.webp"
  },
@@ -36432,6 +36438,9 @@
     "last": "2022-05-14"
    }
   ],
+  "series": [
+   "star-wars"
+  ],
   "img": "img/g/17b29ed024180fb6.webp"
  },
  {
@@ -37026,6 +37035,9 @@
     "first": "2022-03-24",
     "last": "2022-03-24"
    }
+  ],
+  "series": [
+   "star-wars"
   ],
   "img": "img/g/fbf52dc946bcc053.webp"
  },
@@ -41912,6 +41924,9 @@
    }
   ],
   "released": "2020-10-01",
+  "series": [
+   "star-wars"
+  ],
   "img": "img/g/c93faa1cb6cb0e35.webp"
  },
  {
@@ -41977,6 +41992,9 @@
    }
   ],
   "released": "2019-11-15",
+  "series": [
+   "star-wars"
+  ],
   "img": "img/g/4c3e3c43250dfeff.webp"
  },
  {
@@ -42839,6 +42857,9 @@
    }
   ],
   "released": "2017-11-17",
+  "series": [
+   "star-wars"
+  ],
   "img": "img/g/b6b9b7b2ce511ab6.webp"
  },
  {
@@ -42889,6 +42910,9 @@
    }
   ],
   "released": "2008-09-16",
+  "series": [
+   "star-wars"
+  ],
   "img": "img/g/67541b811a5ecd66.webp"
  },
  {
@@ -58299,7 +58323,8 @@
   ],
   "released": "2016-06-27",
   "series": [
-   "lego"
+   "lego",
+   "star-wars"
   ],
   "img": "img/g/d2f5556b658e6490.webp"
  },
@@ -73037,7 +73062,8 @@
   ],
   "released": "2007-01-05",
   "series": [
-   "lego"
+   "lego",
+   "star-wars"
   ],
   "img": "img/g/ecfba96b5be3e7b3.webp"
  },
