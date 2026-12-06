@@ -8,6 +8,25 @@
   ]
  },
  {
+  "id": "angry-birds",
+  "name": "Angry Birds",
+  "games": [
+   "angry-birds-epic-rpg",
+   "angry-birds-hd",
+   "angry-birds-reloaded",
+   "bad-piggies-hd"
+  ]
+ },
+ {
+  "id": "animal-crossing",
+  "name": "Animal Crossing",
+  "games": [
+   "animal-crossing-new-horizons",
+   "animal-crossing-new-leaf",
+   "animal-crossing-pocket-camp"
+  ]
+ },
+ {
   "id": "assassin-s-creed",
   "name": "Assassin's Creed",
   "games": [
@@ -62,6 +81,7 @@
   "games": [
    "castlevania-anniversary-collection",
    "castlevania-requiem-symphony-of-the-night-and-rondo-of-blood",
+   "castlevania-grimoire-of-souls",
    "castlevania-symphony-of-the-night-2"
   ]
  },
@@ -69,6 +89,7 @@
   "id": "civilization",
   "name": "Civilization",
   "games": [
+   "civilization-revolution",
    "sid-meier-s-civilization-v",
    "sid-meier-s-civilization-vi"
   ]
@@ -82,7 +103,8 @@
    "ncaa-football-08",
    "ncaa-football-11",
    "ncaa-football-12",
-   "ncaa-football-14"
+   "ncaa-football-14",
+   "ncaa-football-2004"
   ]
  },
  {
@@ -148,6 +170,15 @@
    "doom",
    "doom-doom-ii",
    "doom-eternal"
+  ]
+ },
+ {
+  "id": "dr-mario",
+  "name": "Dr. Mario",
+  "games": [
+   "dr-mario",
+   "dr-mario-world",
+   "tetris-and-dr-mario"
   ]
  },
  {
@@ -346,6 +377,7 @@
    "lego-city-undercover",
    "lego-city-undercover-the-chase-begins",
    "lego-dimensions",
+   "lego-harry-potter-years-1-4",
    "lego-marvel-super-heroes",
    "lego-star-wars-ii-lego-star-wars-the-complete-saga",
    "lego-star-wars-the-force-awakens",
@@ -422,6 +454,8 @@
   "games": [
    "mario-kart-7",
    "mario-kart-8-deluxe",
+   "mario-kart-live-home-circuit",
+   "mario-kart-tour",
    "mario-kart-world",
    "super-mario-kart"
   ]
@@ -533,6 +567,7 @@
   "id": "nba-2k",
   "name": "NBA 2K",
   "games": [
+   "nba-2k-mobile",
    "nba-2k10",
    "nba-2k11",
    "nba-2k12",
@@ -544,11 +579,20 @@
    "nba-2k19",
    "nba-2k20",
    "nba-2k21",
+   "nba-2k21-arcade-edition",
    "nba-2k22",
    "nba-2k23",
    "nba-2k24",
    "nba-2k25",
    "nba-2k7"
+  ]
+ },
+ {
+  "id": "nfl-2k",
+  "name": "NFL 2K",
+  "games": [
+   "espn-nfl-2k5",
+   "nfl-2k-playmakers"
   ]
  },
  {
@@ -566,6 +610,14 @@
   "games": [
    "overcooked-2",
    "overcooked"
+  ]
+ },
+ {
+  "id": "panel-de-pon-puzzle-league",
+  "name": "Panel de Pon / Puzzle League",
+  "games": [
+   "panel-de-pon",
+   "pok-mon-puzzle-league"
   ]
  },
  {
@@ -655,8 +707,10 @@
   "id": "rayman",
   "name": "Rayman",
   "games": [
+   "rayman-adventures",
    "rayman-legends",
    "rayman-legends-retold",
+   "rayman-mini",
    "rayman-origins"
   ]
  },
@@ -692,6 +746,14 @@
   "games": [
    "saints-row-iv-re-elected",
    "saints-row-the-third"
+  ]
+ },
+ {
+  "id": "shantae",
+  "name": "Shantae",
+  "games": [
+   "shantae-and-the-seven-sirens",
+   "shantae-half-genie-hero"
   ]
  },
  {
@@ -737,6 +799,7 @@
    "street-fighter-ii-turbo-hyper-fighting",
    "street-fighter-iv-super-street-fighter-iv-ultra-street-fighter-iv",
    "street-fighter-v",
+   "super-street-fighter-ii",
    "ultra-street-fighter-ii-the-final-challengers"
   ]
  },
@@ -768,6 +831,7 @@
    "super-mario-galaxy-2",
    "super-mario-land",
    "super-mario-odyssey",
+   "super-mario-run",
    "super-mario-world"
   ]
  },
@@ -807,11 +871,21 @@
   ]
  },
  {
+  "id": "temple-run",
+  "name": "Temple Run",
+  "games": [
+   "temple-run",
+   "temple-run-2"
+  ]
+ },
+ {
   "id": "tetris",
   "name": "Tetris",
   "games": [
    "puyo-puyo-tetris",
    "puyo-puyo-tetris-2",
+   "tetris-and-dr-mario",
+   "tetris",
    "tetris-99",
    "tetris-axis",
    "tetris-effect-connected"

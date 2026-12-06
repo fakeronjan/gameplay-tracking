@@ -2666,6 +2666,9 @@
    }
   ],
   "released": "2020-03-20",
+  "series": [
+   "animal-crossing"
+  ],
   "img": "img/g/16b740d55901b293.webp"
  },
  {
@@ -24450,6 +24453,9 @@
     "last": "2024-12-18"
    }
   ],
+  "series": [
+   "nba-2k"
+  ],
   "img": "img/g/c1ecf895824b5d39.webp"
  },
  {
@@ -24949,6 +24955,7 @@
    "2017-02-05",
    "2017-02-19",
    "2017-07-09",
+   "2018-11-04",
    "2019-04-21",
    "2019-09-15",
    "2019-09-17",
@@ -24964,11 +24971,15 @@
    "2024-10-27"
   ],
   "families": [
+   "Apple",
    "Nintendo",
    "PlayStation",
    "Xbox"
   ],
   "days_by_family": {
+   "Apple": [
+    "2018-11-04"
+   ],
    "Nintendo": [
     "2017-01-03",
     "2017-02-05",
@@ -24997,9 +25008,10 @@
    "PlayStation|PS4|": 3,
    "Xbox|Xbox|fakeronjan": 7,
    "Nintendo|Switch|": 10,
-   "Nintendo|3DS|": 22
+   "Nintendo|3DS|": 22,
+   "Apple|iOS|": 1
   },
-  "days_played": 42,
+  "days_played": 43,
   "spans": [
    [
     "2017-01-03",
@@ -25090,6 +25102,18 @@
     "art": "img/miiverse/14866558073494839639.png",
     "first": "2017-02-05",
     "last": "2017-02-19"
+   },
+   {
+    "id": "gc:Ace Attorney Trilogy HD",
+    "family": "Apple",
+    "platform": "iOS",
+    "name": "Ace Attorney Trilogy HD",
+    "minutes": null,
+    "earned": null,
+    "total": null,
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/00/c6/6f/00c66fb0-2155-e80e-c811-b67de1795236/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "first": "2018-11-04",
+    "last": "2018-11-04"
    },
    {
     "id": "nintendo:0100cb000a142000",
@@ -25239,6 +25263,9 @@
      "2022": 3
     }
    }
+  ],
+  "old_ids": [
+   "ace-attorney-trilogy-hd"
   ],
   "released": "2014-12-09",
   "series": [
@@ -26838,6 +26865,9 @@
     "first": "2024-01-31",
     "last": "2024-06-13"
    }
+  ],
+  "series": [
+   "nfl-2k"
   ],
   "img": null
  },
@@ -33252,6 +33282,9 @@
     "last": "2022-08-14"
    }
   ],
+  "series": [
+   "super-mario"
+  ],
   "img": "img/g/b1d1fdfcea3a644c.webp"
  },
  {
@@ -36443,6 +36476,9 @@
     "last": "2022-05-14"
    }
   ],
+  "series": [
+   "animal-crossing"
+  ],
   "img": "img/g/ca201a74ef19af37.webp"
  },
  {
@@ -39081,6 +39117,9 @@
     "last": "2021-11-26"
    }
   ],
+  "series": [
+   "mario-kart"
+  ],
   "img": "img/g/a40e8b0a68cb2081.webp"
  },
  {
@@ -39168,6 +39207,9 @@
     "first": "2021-11-26",
     "last": "2021-11-26"
    }
+  ],
+  "series": [
+   "castlevania"
   ],
   "img": "img/g/4209d4bc7b936cec.webp"
  },
@@ -39786,6 +39828,9 @@
     "last": "2021-08-23"
    }
   ],
+  "series": [
+   "nba-2k"
+  ],
   "img": null
  },
  {
@@ -39830,6 +39875,9 @@
     "first": "2021-08-14",
     "last": "2021-08-14"
    }
+  ],
+  "series": [
+   "angry-birds"
   ],
   "img": "img/g/8a82de09818794f8.webp"
  },
@@ -40604,6 +40652,9 @@
     "first": "2021-06-27",
     "last": "2021-06-27"
    }
+  ],
+  "series": [
+   "dr-mario"
   ],
   "img": null
  },
@@ -44262,6 +44313,9 @@
     "last": "2020-10-23"
    }
   ],
+  "series": [
+   "shantae"
+  ],
   "img": "img/g/b57917101c2252e8.webp"
  },
  {
@@ -44305,6 +44359,9 @@
     "first": "2020-10-23",
     "last": "2020-10-23"
    }
+  ],
+  "series": [
+   "rayman"
   ],
   "img": null
  },
@@ -52214,50 +52271,6 @@
   "img": "img/g/4e85f4d72ed66140.webp"
  },
  {
-  "id": "ace-attorney-trilogy-hd",
-  "name": "Ace Attorney Trilogy HD",
-  "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/00/c6/6f/00c66fb0-2155-e80e-c811-b67de1795236/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
-  "first": "2018-11-04",
-  "last": "2018-11-04",
-  "days": [
-   "2018-11-04"
-  ],
-  "families": [
-   "Apple"
-  ],
-  "days_by_family": {
-   "Apple": [
-    "2018-11-04"
-   ]
-  },
-  "days_by_platform": {
-   "Apple|iOS|": 1
-  },
-  "days_played": 1,
-  "spans": [],
-  "family_play": false,
-  "timeline_always": false,
-  "hours": null,
-  "hours_estimated": false,
-  "estimated_from": [],
-  "sessions": null,
-  "entries": [
-   {
-    "id": "gc:Ace Attorney Trilogy HD",
-    "family": "Apple",
-    "platform": "iOS",
-    "name": "Ace Attorney Trilogy HD",
-    "minutes": null,
-    "earned": null,
-    "total": null,
-    "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/00/c6/6f/00c66fb0-2155-e80e-c811-b67de1795236/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
-    "first": "2018-11-04",
-    "last": "2018-11-04"
-   }
-  ],
-  "img": "img/g/8003396c4cd14fa5.webp"
- },
- {
   "id": "reigns-game-of-thrones",
   "name": "Reigns: Game of Thrones",
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/0c/2d/41/0c2d413c-a3ff-9f45-68d0-b892cdbe4b3f/AppIcon-0-1x_U007emarketing-0-85-220-0-7.png/512x512bb.jpg",
@@ -53367,6 +53380,9 @@
    }
   ],
   "released": "2016-12-20",
+  "series": [
+   "shantae"
+  ],
   "img": "img/g/5cc711bc6c8142b2.webp"
  },
  {
@@ -59377,6 +59393,9 @@
     "last": "2018-01-27"
    }
   ],
+  "series": [
+   "temple-run"
+  ],
   "img": "img/g/8e5f14ec8befcdb0.webp"
  },
  {
@@ -60825,6 +60844,9 @@
     "last": "2017-04-03"
    }
   ],
+  "series": [
+   "angry-birds"
+  ],
   "img": "img/g/d499ea76e54edc56.webp"
  },
  {
@@ -61040,6 +61062,9 @@
     "first": "2017-02-26",
     "last": "2017-02-26"
    }
+  ],
+  "series": [
+   "rayman"
   ],
   "img": null
  },
@@ -62009,6 +62034,9 @@
     "last": "2016-09-24"
    }
   ],
+  "series": [
+   "angry-birds"
+  ],
   "img": null
  },
  {
@@ -62594,6 +62622,9 @@
     "first": "2016-08-07",
     "last": "2016-08-07"
    }
+  ],
+  "series": [
+   "lego"
   ],
   "img": null
  },
@@ -68089,6 +68120,9 @@
     "last": "2014-04-27"
    }
   ],
+  "series": [
+   "angry-birds"
+  ],
   "img": "img/g/5a11fa39a41fdf29.webp"
  },
  {
@@ -68338,6 +68372,9 @@
     "first": "2014-02-05",
     "last": "2014-04-12"
    }
+  ],
+  "series": [
+   "civilization"
   ],
   "img": null
  },
@@ -71217,6 +71254,9 @@
     "first": null,
     "last": null
    }
+  ],
+  "series": [
+   "temple-run"
   ],
   "img": "img/g/4bef4d19d078a1b2.webp"
  },
@@ -76537,6 +76577,9 @@
     "last": null
    }
   ],
+  "series": [
+   "tetris"
+  ],
   "img": "img/g/0b7d7e19fb2319be.webp"
  },
  {
@@ -76571,6 +76614,10 @@
     "first": null,
     "last": null
    }
+  ],
+  "series": [
+   "dr-mario",
+   "tetris"
   ],
   "img": "img/g/53a754915b0cc0ac.webp"
  },
@@ -76717,6 +76764,9 @@
     "last": null
    }
   ],
+  "series": [
+   "street-fighter"
+  ],
   "img": "img/g/55c88ab992f1c8df.webp"
  },
  {
@@ -76787,6 +76837,9 @@
     "last": null
    }
   ],
+  "series": [
+   "panel-de-pon-puzzle-league"
+  ],
   "img": "img/g/a72cafe4d8f1c9b2.webp"
  },
  {
@@ -76828,6 +76881,9 @@
     "name": "Tetris Attack"
    }
   ],
+  "series": [
+   "panel-de-pon-puzzle-league"
+  ],
   "img": "img/g/4f5e22deceaf9c24.webp"
  },
  {
@@ -76862,6 +76918,9 @@
     "first": null,
     "last": null
    }
+  ],
+  "series": [
+   "college-football"
   ],
   "img": "img/g/c9a2479339b30167.webp"
  },
@@ -77041,6 +77100,9 @@
     "first": null,
     "last": null
    }
+  ],
+  "series": [
+   "mario-kart"
   ],
   "img": "img/g/035b3bd1b6e8c6b0.webp"
  },
@@ -77265,6 +77327,9 @@
     "last": null
    }
   ],
+  "series": [
+   "nfl-2k"
+  ],
   "img": "img/g/54771da701e5432d.webp"
  },
  {
@@ -77299,6 +77364,9 @@
     "first": null,
     "last": null
    }
+  ],
+  "series": [
+   "dr-mario"
   ],
   "img": "img/g/9d1f24e1cae5fc33.webp"
  },
@@ -77381,6 +77449,9 @@
     "first": null,
     "last": null
    }
+  ],
+  "series": [
+   "animal-crossing"
   ],
   "img": "img/g/47fb05668629533c.webp"
  },
