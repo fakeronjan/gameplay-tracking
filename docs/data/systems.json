@@ -3422,7 +3422,7 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-12-05"
+   "date": "2026-12-06"
   },
   "have": true,
   "on": {
@@ -3430,7 +3430,7 @@
    "hours": 1153,
    "est": false,
    "first": "2022-07-08",
-   "last": "2026-12-05",
+   "last": "2026-12-06",
    "top": "EA Sports College Football 25",
    "top_id": "ea-sports-college-football-25",
    "rows": [
@@ -3936,7 +3936,7 @@
      "hours": 3.4,
      "est": false,
      "first": "2026-12-04",
-     "last": "2026-12-05",
+     "last": "2026-12-06",
      "family_play": false,
      "on": "PS5"
     },
