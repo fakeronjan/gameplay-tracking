@@ -150,6 +150,10 @@
   [
    "nintendo:010003f003a34000",
    "nintendo:0100187003a36000"
+  ],
+  [
+   "psn:NPWR15169_00",
+   "gc:Ace Attorney Trilogy HD"
   ]
  ],
  "split": [
@@ -258,9 +262,10 @@
   "nintendo:000500001019d200": "Punch-Out!! (2009)",
   "xbox:fakeronjan:1766089184": "GoldenEye 007 (1997)",
   "nintendo:0004000000041d00": "Donkey Kong (1994)",
-  "nintendo:010003f003a34000": "Pokémon: Let's Go, Pikachu! + Eevee!"
+  "nintendo:010003f003a34000": "Pokémon: Let's Go, Pikachu! + Eevee!",
+  "gc:Ace Attorney Trilogy HD": "Phoenix Wright: Ace Attorney Trilogy"
  },
- "_notes": "merge: entry-id groups that are one game; split: entry ids kept out of name matching; names: display name, keyed by any entry id in the row; collections: split one collection list into its games (see build_games.split_collections)",
+ "_notes": "merge: entry-id groups that are one game; split: entry ids kept out of name matching; names: display name, keyed by any entry id in the row; collections: split one collection list into its games (see build_games.split_collections) Ace Attorney Trilogy HD (iOS) is the same trilogy, merged into Phoenix Wright: Ace Attorney Trilogy (Ronjan 2026-12-06).",
  "exclude": {
   "psn-played:CUSA00572_00": "app, not a game",
   "psn-played:PPSA01280_00": "app, not a game",
@@ -377,6 +382,7 @@
  "old_ids": {
   "pok-mon-let-s-go-pikachu": "pok-mon-let-s-go-pikachu-eevee",
   "pok-mon-let-s-go-eevee": "pok-mon-let-s-go-pikachu-eevee",
-  "retro-bowl-retro-bowl-college": "retro-bowl"
+  "retro-bowl-retro-bowl-college": "retro-bowl",
+  "ace-attorney-trilogy-hd": "phoenix-wright-ace-attorney-trilogy"
  }
 }
