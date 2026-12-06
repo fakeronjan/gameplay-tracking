@@ -689,6 +689,10 @@
    "date": "2013-09-17",
    "source": "IGDB clean match"
   },
+  "grand-theft-auto-vi": {
+   "date": "2026-11-19",
+   "source": "Wikipedia + PlayStation Store agree"
+  },
   "grand-theft-auto-vice-city": {
    "date": "2002-10-27",
    "source": "pre-selected, kept"
@@ -1600,6 +1604,10 @@
   "rayman-legends": {
    "date": "2013-09-03",
    "source": "pre-selected, kept"
+  },
+  "rayman-legends-retold": {
+   "date": "2026-12-03",
+   "source": "IGDB + Wikipedia agree"
   },
   "rayman-origins": {
    "date": "2011-11-15",
