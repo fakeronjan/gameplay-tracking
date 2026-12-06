@@ -3085,8 +3085,8 @@
    "concept_id": 10017364,
    "first_played": "2026-12-05T00:53:21.930000Z",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
-   "last_played": "2026-12-06T17:43:09.330000Z",
-   "minutes": 202,
+   "last_played": "2026-12-06T22:14:43.140000Z",
+   "minutes": 471,
    "name": "Rayman Legends Retold",
    "play_count": 6,
    "trophy_lists": [
@@ -3096,17 +3096,17 @@
  },
  "summary": {
   "earnedTrophies": {
-   "bronze": 1907,
-   "gold": 80,
+   "bronze": 1908,
+   "gold": 81,
    "platinum": 3,
-   "silver": 353
+   "silver": 355
   },
-  "progress": 90,
+  "progress": 26,
   "tier": 3,
-  "trophyLevel": 271,
-  "trophyLevelBasePoint": 46890,
-  "trophyLevelNextPoint": 47340,
-  "trophyPoint": 47295
+  "trophyLevel": 272,
+  "trophyLevelBasePoint": 47340,
+  "trophyLevelNextPoint": 47790,
+  "trophyPoint": 47460
  },
  "titles": {
   "NPWR00071_00": {
@@ -33684,16 +33684,16 @@
     "silver": 10
    },
    "earned_counts": {
-    "bronze": 23,
-    "gold": 0,
+    "bronze": 24,
+    "gold": 1,
     "platinum": 0,
-    "silver": 5
+    "silver": 7
    },
    "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/e08e4a87-f285-47f2-8477-a29ff2f5d9f2.png",
-   "last_updated": "2026-12-06T21:22:28Z",
+   "last_updated": "2026-12-06T22:09:08Z",
    "name": "Rayman Legends Retold",
    "platform": "PS5",
-   "progress": 47,
+   "progress": 62,
    "service": "trophy2",
    "trophies": [
     {
@@ -33703,7 +33703,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/d14ebcbf-9986-47be-b4a3-85186f130ecd.PNG",
      "id": 48,
      "name": "Latent Hostility",
-     "rarity": 50.3,
+     "rarity": 50.5,
      "type": "bronze"
     },
     {
@@ -33713,7 +33713,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/777f34f5-2eb6-4a0b-8d97-b0cbcb37ba5f.PNG",
      "id": 39,
      "name": "Not For the Faint of Heart",
-     "rarity": 85.4,
+     "rarity": 85.5,
      "type": "bronze"
     },
     {
@@ -33723,7 +33723,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/39f5e52f-6f21-474b-8d12-6b96fa664d3c.PNG",
      "id": 12,
      "name": "Reflection of Perfection",
-     "rarity": 73.7,
+     "rarity": 73.9,
      "type": "bronze"
     },
     {
@@ -33733,7 +33733,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/61448828-41d2-4b03-97e7-0bc9ee230d92.PNG",
      "id": 25,
      "name": "Eyes on the Sky",
-     "rarity": 43.8,
+     "rarity": 43.9,
      "type": "bronze"
     },
     {
@@ -33743,7 +33743,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/846ef679-6ec4-4beb-a833-45226c71bc7d.PNG",
      "id": 9,
      "name": "Spendthrift",
-     "rarity": 76.7,
+     "rarity": 76.8,
      "type": "bronze"
     },
     {
@@ -33763,7 +33763,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/83ae3021-90f0-4aa5-bb7b-e393013d028a.png",
      "id": 50,
      "name": "Reverse Veganism",
-     "rarity": 43.7,
+     "rarity": 43.9,
      "type": "bronze"
     },
     {
@@ -33773,7 +33773,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/2cb39271-a3d5-40e5-bc51-c8dd0db33d30.PNG",
      "id": 1,
      "name": "U Can't Touch This",
-     "rarity": 71.8,
+     "rarity": 72.0,
      "type": "bronze"
     },
     {
@@ -33783,7 +33783,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/bda30176-c7c5-483d-b3f6-ff31d9a67037.PNG",
      "id": 28,
      "name": "One is Not Enough",
-     "rarity": 33.4,
+     "rarity": 33.7,
      "type": "bronze"
     },
     {
@@ -33793,7 +33793,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/68bb1f33-6caa-4249-8e14-db413197a64b.PNG",
      "id": 26,
      "name": "Fast & Ferocious",
-     "rarity": 55.6,
+     "rarity": 55.9,
      "type": "bronze"
     },
     {
@@ -33803,7 +33803,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/c05ce32f-95f0-41bd-b82a-8eefa825f424.PNG",
      "id": 6,
      "name": "You Got the Power",
-     "rarity": 29.2,
+     "rarity": 29.5,
      "type": "silver"
     },
     {
@@ -33813,7 +33813,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/0a4e2c4a-3448-40bb-a098-05eff463b025.PNG",
      "id": 2,
      "name": "Dynamite",
-     "rarity": 32.7,
+     "rarity": 33.0,
      "type": "bronze"
     },
     {
@@ -33823,7 +33823,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/d6a8d0ff-af67-4a06-83fc-690fbfdf81cb.PNG",
      "id": 38,
      "name": "Be a Pest",
-     "rarity": 15.4,
+     "rarity": 15.5,
      "type": "bronze"
     },
     {
@@ -33833,7 +33833,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/6a6f3f38-f4b6-4929-ba58-c5a60c8d15d8.PNG",
      "id": 40,
      "name": "Fairie Fatalities",
-     "rarity": 22.4,
+     "rarity": 22.6,
      "type": "bronze"
     },
     {
@@ -33843,7 +33843,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/2a95d0f6-df33-4968-ae85-5cfa8c556cb4.PNG",
      "id": 16,
      "name": "A Teensie Effort",
-     "rarity": 28.2,
+     "rarity": 28.5,
      "type": "bronze"
     },
     {
@@ -33853,7 +33853,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/98445614-a09d-4627-ae44-b3d10a244f34.PNG",
      "id": 49,
      "name": "Sugar Rush",
-     "rarity": 18.5,
+     "rarity": 18.7,
      "type": "bronze"
     },
     {
@@ -33863,7 +33863,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/1d8967a0-4b4a-454f-858c-d77431787e21.PNG",
      "id": 3,
      "name": "Macarena",
-     "rarity": 18.5,
+     "rarity": 18.8,
      "type": "bronze"
     },
     {
@@ -33873,7 +33873,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/68074c0b-0dcc-4c51-9d0f-69167423e5da.PNG",
      "id": 30,
      "name": "Kung Footie Rookie",
-     "rarity": 21.4,
+     "rarity": 21.5,
      "type": "bronze"
     },
     {
@@ -33883,7 +33883,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/55def92f-9833-4d69-a63a-7c60f3089ea1.PNG",
      "id": 29,
      "name": "No Teensy Left Behind",
-     "rarity": 25.4,
+     "rarity": 25.5,
      "type": "silver"
     },
     {
@@ -33893,7 +33893,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/fc622d00-2d91-44b9-bf54-1e85f3aa2bd4.PNG",
      "id": 27,
      "name": "Bumper  Dragons",
-     "rarity": 16.7,
+     "rarity": 16.9,
      "type": "bronze"
     },
     {
@@ -33903,7 +33903,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/901fb5e3-c209-49d8-b47c-4cc987e64fc9.PNG",
      "id": 4,
      "name": "One More Time",
-     "rarity": 12.5,
+     "rarity": 12.7,
      "type": "bronze"
     },
     {
@@ -33913,7 +33913,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/bea8e516-1626-463a-afcd-b60fc7b8fd07.PNG",
      "id": 7,
      "name": "All Over the Map",
-     "rarity": 10.1,
+     "rarity": 10.3,
      "type": "silver"
     },
     {
@@ -33923,7 +33923,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/e4ecb6b6-5c5f-4245-a6dd-b552b0c1f166.PNG",
      "id": 17,
      "name": "HALF-Pint Heroism",
-     "rarity": 12.1,
+     "rarity": 12.3,
      "type": "silver"
     },
     {
@@ -33933,7 +33933,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/baf433e8-d931-42dc-a709-da6c3ed04009.PNG",
      "id": 23,
      "name": "Diamond in the Rough",
-     "rarity": 18.3,
+     "rarity": 18.4,
      "type": "bronze"
     },
     {
@@ -33943,7 +33943,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/d8ce4321-1d76-43a2-9627-93d6fd9bdf1d.PNG",
      "id": 8,
      "name": "Gatecrasher",
-     "rarity": 9.1,
+     "rarity": 9.3,
      "type": "bronze"
     },
     {
@@ -33953,7 +33953,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/4b54e585-b182-4cca-8f04-f2b0834a85d1.PNG",
      "id": 13,
      "name": "Guardian of Guardians",
-     "rarity": 7.4,
+     "rarity": 7.6,
      "type": "silver"
     },
     {
@@ -33963,7 +33963,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/8bb8535a-e89f-4cc3-8405-538007c0b333.PNG",
      "id": 42,
      "name": "Bramble Beacon",
-     "rarity": 22.9,
+     "rarity": 23.2,
      "type": "bronze"
     },
     {
@@ -33973,11 +33973,51 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/4e331a65-c08e-48fd-8d09-bd87d04011ef.PNG",
      "id": 45,
      "name": "Leap of Faith",
-     "rarity": 13.7,
+     "rarity": 13.9,
+     "type": "bronze"
+    },
+    {
+     "detail": "Defeat the Dread Beast!",
+     "earned": "2026-12-06T21:48:07Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/817ffcf3-a541-4484-8eed-649f3472b92d.PNG",
+     "id": 14,
+     "name": "The Dread Beast",
+     "rarity": 5.5,
+     "type": "gold"
+    },
+    {
+     "detail": "Watch the post-credit scene.",
+     "earned": "2026-12-06T21:52:03Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/a1c79ee9-daaa-4b28-a2c4-7acb2694e6e3.PNG",
+     "id": 15,
+     "name": "The End?",
+     "rarity": 5.4,
+     "type": "silver"
+    },
+    {
+     "detail": "Earn all cups and medals for ALL musical levels.",
+     "earned": "2026-12-06T22:07:59Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/51535373-8036-4916-aa17-d87ef7f6bd83.PNG",
+     "id": 5,
+     "name": "Juke Box Hero",
+     "rarity": 3.1,
+     "type": "silver"
+    },
+    {
+     "detail": "Earn a Diamond Cup by rescuing ALL endangered Teensies in a single realm.",
+     "earned": "2026-12-06T22:09:08Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/ec99106b-be47-4c85-8083-700af168dc40.PNG",
+     "id": 19,
+     "name": "Diamond Deliverer",
+     "rarity": 16.0,
      "type": "bronze"
     }
    ]
   }
  },
- "updated": "2026-12-06T21:28:57Z"
+ "updated": "2026-12-06T23:07:10Z"
 }

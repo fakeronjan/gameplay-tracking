@@ -33,7 +33,7 @@
   ],
   "family_play": false,
   "timeline_always": false,
-  "hours": 3.4,
+  "hours": 7.8,
   "hours_estimated": false,
   "estimated_from": [],
   "sessions": 6,
@@ -43,13 +43,13 @@
     "family": "PlayStation",
     "platform": "PS5",
     "name": "Rayman Legends Retold",
-    "minutes": 202,
+    "minutes": 471,
     "sessions": 6,
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
     "modeled_hours": {
-     "2026-12": 202.0
+     "2026-12": 471.0
     },
     "span": [
      "2026-12-04",
@@ -65,13 +65,19 @@
     "name": "Rayman Legends Retold",
     "minutes": null,
     "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/e08e4a87-f285-47f2-8477-a29ff2f5d9f2.png",
-    "earned": 28,
+    "earned": 32,
     "total": 51,
     "first": "2026-12-04",
     "last": "2026-12-06",
     "earned_by_year": {
-     "2026": 28
+     "2026": 32
     }
+   }
+  ],
+  "versions": [
+   {
+    "id": "rayman-legends",
+    "name": "Rayman Legends"
    }
   ],
   "img": "img/g/47e217c08425e1a4.webp"
@@ -5103,6 +5109,12 @@
     "estimated": true,
     "first": "2021-12-11",
     "last": "2021-12-11"
+   }
+  ],
+  "versions": [
+   {
+    "id": "rayman-legends-retold",
+    "name": "Rayman Legends Retold"
    }
   ],
   "released": "2013-09-03",

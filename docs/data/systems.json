@@ -3427,7 +3427,7 @@
   "have": true,
   "on": {
    "games": 82,
-   "hours": 1153,
+   "hours": 1158,
    "est": false,
    "first": "2022-07-08",
    "last": "2026-12-06",
@@ -3765,6 +3765,17 @@
      "on": "PS5"
     },
     {
+     "id": "rayman-legends-retold",
+     "name": "Rayman Legends Retold",
+     "img": null,
+     "hours": 7.8,
+     "est": false,
+     "first": "2026-12-04",
+     "last": "2026-12-06",
+     "family_play": false,
+     "on": "PS5"
+    },
+    {
      "id": "fortnite",
      "name": "Fortnite",
      "img": null,
@@ -3926,17 +3937,6 @@
      "est": false,
      "first": "2024-07-27",
      "last": "2024-07-30",
-     "family_play": false,
-     "on": "PS5"
-    },
-    {
-     "id": "rayman-legends-retold",
-     "name": "Rayman Legends Retold",
-     "img": null,
-     "hours": 3.4,
-     "est": false,
-     "first": "2026-12-04",
-     "last": "2026-12-06",
      "family_play": false,
      "on": "PS5"
     },
