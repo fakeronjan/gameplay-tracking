@@ -267,6 +267,7 @@
    "grand-theft-auto-iii",
    "grand-theft-auto-iv",
    "grand-theft-auto-v",
+   "grand-theft-auto-vi",
    "grand-theft-auto-san-andreas",
    "grand-theft-auto-vice-city"
   ]
@@ -655,6 +656,7 @@
   "name": "Rayman",
   "games": [
    "rayman-legends",
+   "rayman-legends-retold",
    "rayman-origins"
   ]
  },

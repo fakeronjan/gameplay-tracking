@@ -80,6 +80,9 @@
     "name": "Rayman Legends"
    }
   ],
+  "series": [
+   "rayman"
+  ],
   "img": "img/g/47e217c08425e1a4.webp"
  },
  {
@@ -157,6 +160,9 @@
      "2026": 2
     }
    }
+  ],
+  "series": [
+   "grand-theft-auto"
   ],
   "img": "img/g/23b6bd2d78329536.webp"
  },
