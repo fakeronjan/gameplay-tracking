@@ -1,5 +1,5 @@
 {
- "_about": "Series, curated by Ronjan 2026-11-18: a series is the game's own named line, not the umbrella franchise (Mario Kart, Smash, Paper Mario, and Mario & Luigi are each their own; Wario Land and Yoshi aren't Super Mario; DK64 and Bananza are with Donkey Kong Country, Donkey Kong (1994) isn't; spin-offs join their series: Cadence of Hyrule, Theatrhythm, Dancing in Starlight, Sackboy, Drawful 2; Puyo Puyo Tetris is Tetris; one LEGO series; LEGO Rock Band is Rock Band only). Remakes are 'Other versions', not series. Row display names; a game can be in two (LEGO Rock Band). Merged 2026-11-18 (Ronjan): the two Let's Go versions are one row. Retro Bowl and Retro Bowl College were merged 11/18 and split back 11/24 (Ronjan). Added 2026-12-06 (Ronjan): the iOS/Game Center and older-system rows; new series Animal Crossing, Angry Birds (Bad Piggies as spin-off), Temple Run, Dr. Mario, Shantae, NFL 2K, Panel de Pon / Puzzle League; Tetris & Dr. Mario (SNES) is in both Tetris and Dr. Mario.",
+ "_about": "Series, curated by Ronjan 2026-11-18: a series is the game's own named line, not the umbrella franchise (Mario Kart, Smash, Paper Mario, and Mario & Luigi are each their own; Wario Land and Yoshi aren't Super Mario; DK64 and Bananza are with Donkey Kong Country, Donkey Kong (1994) isn't; spin-offs join their series: Cadence of Hyrule, Theatrhythm, Dancing in Starlight, Sackboy, Drawful 2; Puyo Puyo Tetris is Tetris; one LEGO series; LEGO Rock Band is Rock Band only). Remakes are 'Other versions', not series. Row display names; a game can be in two (LEGO Rock Band). Merged 2026-11-18 (Ronjan): the two Let's Go versions are one row. Retro Bowl and Retro Bowl College were merged 11/18 and split back 11/24 (Ronjan). Added 2026-12-06 (Ronjan): the iOS/Game Center and older-system rows; new series Animal Crossing, Angry Birds (Bad Piggies as spin-off), Temple Run, Dr. Mario, Shantae, NFL 2K, Panel de Pon / Puzzle League; Tetris & Dr. Mario (SNES) is in both Tetris and Dr. Mario. Star Wars added 2026-12-06 (Ronjan): an exception to the own-line rule, every Star Wars game, so KOTOR and the LEGO Star Wars games are also in their own series.",
  "series": {
   "Ace Attorney": [
    "Phoenix Wright: Ace Attorney Trilogy",
@@ -459,6 +459,20 @@
    "Sonic Mania",
    "Sonic the Hedgehog (1991)",
    "Sonic the Hedgehog 2"
+  ],
+  "Star Wars": [
+   "LEGO Star Wars II + LEGO Star Wars: The Complete Saga",
+   "LEGO Star Wars: The Force Awakens",
+   "LEGO Star Wars: The Skywalker Saga",
+   "Star Wars Battlefront II (2017)",
+   "Star Wars Jedi: Fallen Order",
+   "Star Wars Outlaws",
+   "Star Wars: Galaxy of Heroes",
+   "Star Wars: Knights of the Old Republic",
+   "Star Wars: Knights of the Old Republic II: The Sith Lords",
+   "Star Wars: Squadrons",
+   "Star Wars: The Force Unleashed",
+   "Vader Immortal: Episode I"
   ],
   "SteamWorld Dig": [
    "SteamWorld Dig",
