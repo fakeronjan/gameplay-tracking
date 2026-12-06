@@ -2005,7 +2005,7 @@
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1908/3d17c33239dab88c7e2f24af50140b3f6fa555e6030d5704.png",
    "last_played": "2024-11-03T21:17:41.600000Z",
    "minutes": 321,
-   "name": "ASTRO's PLAYROOM",
+   "name": "ASTRO’s PLAYROOM",
    "play_count": 9,
    "trophy_lists": [
     "NPWR20188_00"
@@ -3085,10 +3085,10 @@
    "concept_id": 10017364,
    "first_played": "2026-12-05T00:53:21.930000Z",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
-   "last_played": "2026-12-05T14:33:25.750000Z",
-   "minutes": 156,
+   "last_played": "2026-12-06T01:19:01.630000Z",
+   "minutes": 201,
    "name": "Rayman Legends Retold",
-   "play_count": 3,
+   "play_count": 4,
    "trophy_lists": [
     "NPWR57004_00"
    ]
@@ -3096,17 +3096,17 @@
  },
  "summary": {
   "earnedTrophies": {
-   "bronze": 1896,
+   "bronze": 1900,
    "gold": 80,
    "platinum": 3,
    "silver": 349
   },
-  "progress": 26,
+  "progress": 40,
   "tier": 3,
   "trophyLevel": 271,
   "trophyLevelBasePoint": 46890,
   "trophyLevelNextPoint": 47340,
-  "trophyPoint": 47010
+  "trophyPoint": 47070
  },
  "titles": {
   "NPWR00071_00": {
@@ -33684,16 +33684,16 @@
     "silver": 10
    },
    "earned_counts": {
-    "bronze": 12,
+    "bronze": 16,
     "gold": 0,
     "platinum": 0,
     "silver": 1
    },
    "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/e08e4a87-f285-47f2-8477-a29ff2f5d9f2.png",
-   "last_updated": "2026-12-05T14:22:47Z",
+   "last_updated": "2026-12-06T01:14:28Z",
    "name": "Rayman Legends Retold",
    "platform": "PS5",
-   "progress": 20,
+   "progress": 25,
    "service": "trophy2",
    "trophies": [
     {
@@ -33703,7 +33703,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/d14ebcbf-9986-47be-b4a3-85186f130ecd.PNG",
      "id": 48,
      "name": "Latent Hostility",
-     "rarity": 46.8,
+     "rarity": 48.2,
      "type": "bronze"
     },
     {
@@ -33713,7 +33713,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/777f34f5-2eb6-4a0b-8d97-b0cbcb37ba5f.PNG",
      "id": 39,
      "name": "Not For the Faint of Heart",
-     "rarity": 84.1,
+     "rarity": 84.7,
      "type": "bronze"
     },
     {
@@ -33723,7 +33723,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/39f5e52f-6f21-474b-8d12-6b96fa664d3c.PNG",
      "id": 12,
      "name": "Reflection of Perfection",
-     "rarity": 72.1,
+     "rarity": 72.7,
      "type": "bronze"
     },
     {
@@ -33733,7 +33733,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/61448828-41d2-4b03-97e7-0bc9ee230d92.PNG",
      "id": 25,
      "name": "Eyes on the Sky",
-     "rarity": 43.0,
+     "rarity": 43.4,
      "type": "bronze"
     },
     {
@@ -33743,7 +33743,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/846ef679-6ec4-4beb-a833-45226c71bc7d.PNG",
      "id": 9,
      "name": "Spendthrift",
-     "rarity": 74.5,
+     "rarity": 75.4,
      "type": "bronze"
     },
     {
@@ -33753,7 +33753,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/76cb0422-437a-4ec5-8e39-231ce8e96088.PNG",
      "id": 46,
      "name": "Fistnado",
-     "rarity": 88.4,
+     "rarity": 88.7,
      "type": "bronze"
     },
     {
@@ -33763,7 +33763,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/83ae3021-90f0-4aa5-bb7b-e393013d028a.png",
      "id": 50,
      "name": "Reverse Veganism",
-     "rarity": 40.1,
+     "rarity": 41.5,
      "type": "bronze"
     },
     {
@@ -33773,7 +33773,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/2cb39271-a3d5-40e5-bc51-c8dd0db33d30.PNG",
      "id": 1,
      "name": "U Can't Touch This",
-     "rarity": 69.3,
+     "rarity": 70.3,
      "type": "bronze"
     },
     {
@@ -33783,7 +33783,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/bda30176-c7c5-483d-b3f6-ff31d9a67037.PNG",
      "id": 28,
      "name": "One is Not Enough",
-     "rarity": 29.5,
+     "rarity": 31.1,
      "type": "bronze"
     },
     {
@@ -33793,7 +33793,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/68bb1f33-6caa-4249-8e14-db413197a64b.PNG",
      "id": 26,
      "name": "Fast & Ferocious",
-     "rarity": 51.5,
+     "rarity": 53.3,
      "type": "bronze"
     },
     {
@@ -33803,7 +33803,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/c05ce32f-95f0-41bd-b82a-8eefa825f424.PNG",
      "id": 6,
      "name": "You Got the Power",
-     "rarity": 25.8,
+     "rarity": 27.3,
      "type": "silver"
     },
     {
@@ -33813,7 +33813,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/0a4e2c4a-3448-40bb-a098-05eff463b025.PNG",
      "id": 2,
      "name": "Dynamite",
-     "rarity": 28.2,
+     "rarity": 30.0,
      "type": "bronze"
     },
     {
@@ -33823,11 +33823,51 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/d6a8d0ff-af67-4a06-83fc-690fbfdf81cb.PNG",
      "id": 38,
      "name": "Be a Pest",
-     "rarity": 13.4,
+     "rarity": 14.3,
+     "type": "bronze"
+    },
+    {
+     "detail": "Use the Fairy Blessing to vanquish 5 enemies within a single level.",
+     "earned": "2026-12-06T00:44:36Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/6a6f3f38-f4b6-4929-ba58-c5a60c8d15d8.PNG",
+     "id": 40,
+     "name": "Fairie Fatalities",
+     "rarity": 20.6,
+     "type": "bronze"
+    },
+    {
+     "detail": "Rescue 25% of endangered Teensies.",
+     "earned": "2026-12-06T00:50:34Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/2a95d0f6-df33-4968-ae85-5cfa8c556cb4.PNG",
+     "id": 16,
+     "name": "A Teensie Effort",
+     "rarity": 25.6,
+     "type": "bronze"
+    },
+    {
+     "detail": "Have Murphy eat A LOT of cake.",
+     "earned": "2026-12-06T01:04:40Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/98445614-a09d-4627-ae44-b3d10a244f34.PNG",
+     "id": 49,
+     "name": "Sugar Rush",
+     "rarity": 16.3,
+     "type": "bronze"
+    },
+    {
+     "detail": "Complete Macarena.",
+     "earned": "2026-12-06T01:14:27Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/1d8967a0-4b4a-454f-858c-d77431787e21.PNG",
+     "id": 3,
+     "name": "Macarena",
+     "rarity": 16.3,
      "type": "bronze"
     }
    ]
   }
  },
- "updated": "2026-12-05T21:29:27Z"
+ "updated": "2026-12-06T10:43:21Z"
 }

@@ -3427,7 +3427,7 @@
   "have": true,
   "on": {
    "games": 82,
-   "hours": 1152,
+   "hours": 1153,
    "est": false,
    "first": "2022-07-08",
    "last": "2026-12-05",
@@ -3930,6 +3930,17 @@
      "on": "PS5"
     },
     {
+     "id": "rayman-legends-retold",
+     "name": "Rayman Legends Retold",
+     "img": null,
+     "hours": 3.4,
+     "est": false,
+     "first": "2026-12-04",
+     "last": "2026-12-05",
+     "family_play": false,
+     "on": "PS5"
+    },
+    {
      "id": "life-is-strange-reunion",
      "name": "Life is Strange: Reunion",
      "img": null,
@@ -3937,17 +3948,6 @@
      "est": false,
      "first": "2026-03-27",
      "last": "2026-05-03",
-     "family_play": false,
-     "on": "PS5"
-    },
-    {
-     "id": "rayman-legends-retold",
-     "name": "Rayman Legends Retold",
-     "img": null,
-     "hours": 2.6,
-     "est": false,
-     "first": "2026-12-04",
-     "last": "2026-12-05",
      "family_play": false,
      "on": "PS5"
     },
