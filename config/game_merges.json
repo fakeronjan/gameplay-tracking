@@ -307,7 +307,7 @@
   "gc:The Sims Mobile",
   "gc:Super Plexis"
  ],
- "_versions": "Other versions of the same game kept as their own rows (remakes): each game page links to the rest (Ronjan 2026-11-12). Any entry id in a row stands for that row. Final Fantasy VII, Remake, and Rebirth linked 2026-11-18 (Ronjan). Tetris Attack and Panel de Pon linked 2026-11-19 (Ronjan: the same game). Puzzle Fighter HD (2007) and Puzzle Fighter (2017 mobile) link to each other (Ronjan 2026-11-24).",
+ "_versions": "Other versions of the same game kept as their own rows (remakes): each game page links to the rest (Ronjan 2026-11-12). Any entry id in a row stands for that row. Final Fantasy VII, Remake, and Rebirth linked 2026-11-18 (Ronjan). Tetris Attack and Panel de Pon linked 2026-11-19 (Ronjan: the same game). Puzzle Fighter HD (2007) and Puzzle Fighter (2017 mobile) link to each other (Ronjan 2026-11-24). Rayman Legends and Rayman Legends Retold link to each other (Ronjan 2026-12-06).",
  "versions": [
   [
    "nintendo:0005000010199b00",
@@ -334,6 +334,10 @@
   [
    "xbox:fakeronjan:1480657006",
    "gc:Puzzle Fighter (2017)"
+  ],
+  [
+   "psn:NPWR04537_00",
+   "psn-played:PPSA34056_00"
   ]
  ],
  "_timeline_always": "Rows the Timeline always shows, even with family play hidden, besides games on an awards list (Ronjan 2026-11-12: Mario Kart 8 + Deluxe). Any entry id in the row.",
