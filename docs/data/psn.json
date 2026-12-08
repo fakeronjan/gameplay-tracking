@@ -1379,7 +1379,7 @@
    "category": "ps4_game",
    "concept_id": 228748,
    "first_played": "2018-04-30T02:00:17.120000Z",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2822/9540e915e26a7168ee5dfc697d8fa756b6a6343b8969d6e5.png",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
    "last_played": "2018-04-30T02:00:17.120000Z",
    "minutes": 21,
    "name": "Fortnite",
@@ -2067,7 +2067,7 @@
    "category": "ps5_native_game",
    "concept_id": 228748,
    "first_played": "2024-01-12T02:22:30.220000Z",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2822/9540e915e26a7168ee5dfc697d8fa756b6a6343b8969d6e5.png",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
    "last_played": "2026-02-16T00:47:12.780000Z",
    "minutes": 456,
    "name": "Fortnite",
@@ -3085,10 +3085,10 @@
    "concept_id": 10017364,
    "first_played": "2026-12-05T00:53:21.930000Z",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
-   "last_played": "2026-12-06T22:14:43.140000Z",
-   "minutes": 471,
+   "last_played": "2026-12-08T01:56:20.580000Z",
+   "minutes": 512,
    "name": "Rayman Legends Retold",
-   "play_count": 6,
+   "play_count": 7,
    "trophy_lists": [
     "NPWR57004_00"
    ]
@@ -3096,17 +3096,17 @@
  },
  "summary": {
   "earnedTrophies": {
-   "bronze": 1908,
+   "bronze": 1910,
    "gold": 81,
    "platinum": 3,
    "silver": 355
   },
-  "progress": 26,
+  "progress": 33,
   "tier": 3,
   "trophyLevel": 272,
   "trophyLevelBasePoint": 47340,
   "trophyLevelNextPoint": 47790,
-  "trophyPoint": 47460
+  "trophyPoint": 47490
  },
  "titles": {
   "NPWR00071_00": {
@@ -34017,7 +34017,49 @@
      "type": "bronze"
     }
    ]
+  },
+  "NPWR57645_00": {
+   "defined": {
+    "bronze": 24,
+    "gold": 4,
+    "platinum": 1,
+    "silver": 10
+   },
+   "earned_counts": {
+    "bronze": 2,
+    "gold": 0,
+    "platinum": 0,
+    "silver": 0
+   },
+   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57645_00/45a28a64-54bd-4a92-a4ca-49c1b471fed5.png",
+   "last_updated": "2026-12-08T00:53:53Z",
+   "name": "Rayman® Origins",
+   "platform": "PS5",
+   "progress": 2,
+   "service": "trophy2",
+   "trophies": [
+    {
+     "detail": "Head Nymph Betilla is Free!",
+     "earned": "2026-12-08T00:51:42Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57645_00/41c0d572-6f80-47d4-a062-7aecda51a893.PNG",
+     "id": 1,
+     "name": "Betilla's Back!",
+     "rarity": 71.8,
+     "type": "bronze"
+    },
+    {
+     "detail": "Completed a level without taking a hit!",
+     "earned": "2026-12-08T00:53:53Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57645_00/08bf95d4-1fbc-4aff-b229-36fc27fece9b.PNG",
+     "id": 21,
+     "name": "Painless!",
+     "rarity": 32.5,
+     "type": "bronze"
+    }
+   ]
   }
  },
- "updated": "2026-12-07T10:43:14Z"
+ "updated": "2026-12-08T03:10:11Z"
 }

@@ -1,5 +1,27 @@
 [
  {
+  "entry": "psn:NPWR57645_00",
+  "name": "Painless!",
+  "detail": "Completed a level without taking a hit!",
+  "kind": "bronze",
+  "rarity": 32.5,
+  "earned": "2026-12-08T00:53:53Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57645_00/08bf95d4-1fbc-4aff-b229-36fc27fece9b.PNG",
+  "game": "rayman-origins",
+  "img": "img/u/4d093aab800ef3b6.webp"
+ },
+ {
+  "entry": "psn:NPWR57645_00",
+  "name": "Betilla's Back!",
+  "detail": "Head Nymph Betilla is Free!",
+  "kind": "bronze",
+  "rarity": 71.8,
+  "earned": "2026-12-08T00:51:42Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57645_00/41c0d572-6f80-47d4-a062-7aecda51a893.PNG",
+  "game": "rayman-origins",
+  "img": "img/u/3939e7f648a249ec.webp"
+ },
+ {
   "entry": "psn:NPWR57004_00",
   "name": "Diamond Deliverer",
   "detail": "Earn a Diamond Cup by rescuing ALL endangered Teensies in a single realm.",

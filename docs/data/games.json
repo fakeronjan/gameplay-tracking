@@ -1,14 +1,249 @@
 [
  {
+  "id": "rayman-origins",
+  "name": "Rayman Origins",
+  "art": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/0F31B432C764B6F7028C4E4E7E12154EAED8E10B.PNG",
+  "first": "2012-03-10",
+  "last": "2026-12-07",
+  "days": [
+   "2012-03-10",
+   "2012-03-11",
+   "2012-03-14",
+   "2012-04-05",
+   "2012-04-06",
+   "2012-04-08",
+   "2012-08-07",
+   "2012-08-09",
+   "2012-08-10",
+   "2012-08-11",
+   "2012-08-12",
+   "2012-09-09",
+   "2012-09-30",
+   "2012-12-16",
+   "2016-04-19",
+   "2020-12-08",
+   "2020-12-12",
+   "2020-12-13",
+   "2026-12-07"
+  ],
+  "families": [
+   "PlayStation",
+   "Xbox"
+  ],
+  "days_by_family": {
+   "PlayStation": [
+    "2012-03-10",
+    "2012-03-11",
+    "2012-03-14",
+    "2012-04-05",
+    "2012-04-06",
+    "2012-04-08",
+    "2012-08-07",
+    "2012-08-09",
+    "2012-08-10",
+    "2012-08-11",
+    "2012-08-12",
+    "2012-09-09",
+    "2012-09-30",
+    "2012-12-16",
+    "2016-04-19",
+    "2026-12-07"
+   ],
+   "Xbox": [
+    "2020-12-08",
+    "2020-12-12",
+    "2020-12-13"
+   ]
+  },
+  "days_by_platform": {
+   "PlayStation|PS3|": 8,
+   "PlayStation|Vita|": 7,
+   "PlayStation|PS5|": 1,
+   "Xbox|Xbox|fakeronjan": 3
+  },
+  "days_played": 19,
+  "spans": [
+   [
+    "2012-03-10",
+    "2016-04-19",
+    "PlayStation"
+   ],
+   [
+    "2012-08-07",
+    "2012-12-16",
+    "PlayStation"
+   ],
+   [
+    "2020-12-08",
+    "2020-12-13",
+    "Xbox"
+   ]
+  ],
+  "family_play": false,
+  "timeline_always": false,
+  "hours": 58.9,
+  "hours_estimated": true,
+  "estimated_from": [],
+  "sessions": null,
+  "entries": [
+   {
+    "id": "psn:NPWR03003_00",
+    "family": "PlayStation",
+    "platform": "Vita",
+    "name": "Rayman Origins",
+    "minutes": 1301,
+    "art": "https://image.api.playstation.com/trophy/np/NPWR03003_00_00B7CD25300ADB98463F1B075D5E56153DF43FBD48/BC757E14618717AECF744F00C99589F48B4FB0AF.PNG",
+    "earned": 20,
+    "total": 40,
+    "estimated": true,
+    "modeled_hours": {
+     "2012-03": 271.4,
+     "2012-04": 210.2,
+     "2012-05": 37.3,
+     "2012-06": 20.6,
+     "2012-07": 102.7,
+     "2012-08": 286.6,
+     "2012-09": 129.6,
+     "2012-10": 51.5,
+     "2012-11": 19.1,
+     "2012-12": 56.8,
+     "2013-01": 13.4,
+     "2013-02": 2.3,
+     "2013-03": 1.1,
+     "2013-04": 0.8,
+     "2013-05": 0.6,
+     "2013-06": 0.5,
+     "2013-07": 0.4,
+     "2013-08": 0.4,
+     "2013-09": 0.3,
+     "2013-10": 0.3,
+     "2013-11": 0.3,
+     "2013-12": 0.2,
+     "2014-01": 0.2,
+     "2014-02": 0.2,
+     "2014-03": 0.2,
+     "2014-04": 0.2,
+     "2014-05": 0.2,
+     "2014-06": 0.2,
+     "2014-07": 0.2,
+     "2014-08": 0.2,
+     "2014-09": 0.2,
+     "2014-10": 0.2,
+     "2014-11": 0.2,
+     "2014-12": 0.2,
+     "2015-01": 0.2,
+     "2015-02": 0.2,
+     "2015-03": 0.2,
+     "2015-04": 0.2,
+     "2015-05": 0.2,
+     "2015-06": 0.2,
+     "2015-07": 0.2,
+     "2015-08": 0.2,
+     "2015-09": 0.2,
+     "2015-10": 0.2,
+     "2015-11": 0.2,
+     "2015-12": 0.2,
+     "2016-01": 0.4,
+     "2016-02": 2.4,
+     "2016-03": 20.7,
+     "2016-04": 66.7
+    },
+    "span": [
+     "2012-03-10",
+     "2016-04-19"
+    ],
+    "first": "2012-03-10",
+    "last": "2016-04-19",
+    "earned_by_year": {
+     "2012": 19,
+     "2016": 20
+    }
+   },
+   {
+    "id": "psn:NPWR02249_00",
+    "family": "PlayStation",
+    "platform": "PS3",
+    "name": "Rayman Origins",
+    "minutes": 1487,
+    "art": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/0F31B432C764B6F7028C4E4E7E12154EAED8E10B.PNG",
+    "earned": 22,
+    "total": 37,
+    "estimated": true,
+    "modeled_hours": {
+     "2012-08": 765.8,
+     "2012-09": 350.8,
+     "2012-10": 141.1,
+     "2012-11": 88.7,
+     "2012-12": 140.5
+    },
+    "span": [
+     "2012-08-07",
+     "2012-12-16"
+    ],
+    "first": "2012-08-07",
+    "last": "2012-12-16",
+    "earned_by_year": {
+     "2012": 22
+    }
+   },
+   {
+    "id": "xbox:fakeronjan:1431505028",
+    "family": "Xbox",
+    "platform": "Xbox",
+    "name": "Rayman Origins",
+    "minutes": 558,
+    "earned": 4,
+    "total": 36,
+    "gamertag": "fakeronjan",
+    "art": "http://store-images.s-microsoft.com/image/apps.62793.69595393583696114.bac2a293-cbd7-47cf-969a-c4a279bcebda.287f7f54-b30d-4eec-bc69-24e2a2c7a30e",
+    "estimated": true,
+    "modeled_hours": {
+     "2020-12": 558.0
+    },
+    "span": [
+     "2020-12-08",
+     "2020-12-13"
+    ],
+    "first": "2020-12-08",
+    "last": "2020-12-13",
+    "earned_by_year": {
+     "2020": 4
+    }
+   },
+   {
+    "id": "psn:NPWR57645_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Rayman Origins",
+    "minutes": 186,
+    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57645_00/45a28a64-54bd-4a92-a4ca-49c1b471fed5.png",
+    "earned": 2,
+    "total": 39,
+    "estimated": true,
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "earned_by_year": {
+     "2026": 2
+    }
+   }
+  ],
+  "released": "2011-11-15",
+  "series": [
+   "rayman"
+  ],
+  "img": "img/g/ed8f48fbd00a0221.webp"
+ },
+ {
   "id": "rayman-legends-retold",
   "name": "Rayman Legends Retold",
   "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR57004_00/e08e4a87-f285-47f2-8477-a29ff2f5d9f2.png",
   "first": "2026-12-04",
-  "last": "2026-12-06",
+  "last": "2026-12-07",
   "days": [
    "2026-12-04",
    "2026-12-05",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07"
   ],
   "families": [
    "PlayStation"
@@ -17,46 +252,47 @@
    "PlayStation": [
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS5|": 3
+   "PlayStation|PS5|": 4
   },
-  "days_played": 3,
+  "days_played": 4,
   "spans": [
    [
     "2026-12-04",
-    "2026-12-06",
+    "2026-12-07",
     "PlayStation"
    ]
   ],
   "family_play": false,
   "timeline_always": false,
-  "hours": 7.8,
+  "hours": 8.5,
   "hours_estimated": false,
   "estimated_from": [],
-  "sessions": 6,
+  "sessions": 7,
   "entries": [
    {
     "id": "psn-played:PPSA34056_00",
     "family": "PlayStation",
     "platform": "PS5",
     "name": "Rayman Legends Retold",
-    "minutes": 471,
-    "sessions": 6,
+    "minutes": 512,
+    "sessions": 7,
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0508/ba537a3afd54e6a97886d7a47afb8eaf133ef739e7c7107f.png",
     "modeled_hours": {
-     "2026-12": 471.0
+     "2026-12": 512.0
     },
     "span": [
      "2026-12-04",
-     "2026-12-06"
+     "2026-12-07"
     ],
     "first": "2026-12-04",
-    "last": "2026-12-06"
+    "last": "2026-12-07"
    },
    {
     "id": "psn:NPWR57004_00",
@@ -16386,7 +16622,7 @@
     "sessions": 1,
     "earned": null,
     "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2822/9540e915e26a7168ee5dfc697d8fa756b6a6343b8969d6e5.png",
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
     "first": "2018-04-29",
     "last": "2018-04-29"
    },
@@ -16399,7 +16635,7 @@
     "sessions": 12,
     "earned": null,
     "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2822/9540e915e26a7168ee5dfc697d8fa756b6a6343b8969d6e5.png",
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
     "modeled_hours": {
      "2024-01": 138.0,
      "2024-02": 52.1,
@@ -43163,221 +43399,6 @@
   ],
   "released": "2010-10-20",
   "img": "img/g/b70db7ddae4e9435.webp"
- },
- {
-  "id": "rayman-origins",
-  "name": "Rayman Origins",
-  "art": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/0F31B432C764B6F7028C4E4E7E12154EAED8E10B.PNG",
-  "first": "2012-03-10",
-  "last": "2020-12-13",
-  "days": [
-   "2012-03-10",
-   "2012-03-11",
-   "2012-03-14",
-   "2012-04-05",
-   "2012-04-06",
-   "2012-04-08",
-   "2012-08-07",
-   "2012-08-09",
-   "2012-08-10",
-   "2012-08-11",
-   "2012-08-12",
-   "2012-09-09",
-   "2012-09-30",
-   "2012-12-16",
-   "2016-04-19",
-   "2020-12-08",
-   "2020-12-12",
-   "2020-12-13"
-  ],
-  "families": [
-   "PlayStation",
-   "Xbox"
-  ],
-  "days_by_family": {
-   "PlayStation": [
-    "2012-03-10",
-    "2012-03-11",
-    "2012-03-14",
-    "2012-04-05",
-    "2012-04-06",
-    "2012-04-08",
-    "2012-08-07",
-    "2012-08-09",
-    "2012-08-10",
-    "2012-08-11",
-    "2012-08-12",
-    "2012-09-09",
-    "2012-09-30",
-    "2012-12-16",
-    "2016-04-19"
-   ],
-   "Xbox": [
-    "2020-12-08",
-    "2020-12-12",
-    "2020-12-13"
-   ]
-  },
-  "days_by_platform": {
-   "PlayStation|PS3|": 8,
-   "PlayStation|Vita|": 7,
-   "Xbox|Xbox|fakeronjan": 3
-  },
-  "days_played": 18,
-  "spans": [
-   [
-    "2012-03-10",
-    "2016-04-19",
-    "PlayStation"
-   ],
-   [
-    "2012-08-07",
-    "2012-12-16",
-    "PlayStation"
-   ],
-   [
-    "2020-12-08",
-    "2020-12-13",
-    "Xbox"
-   ]
-  ],
-  "family_play": false,
-  "timeline_always": false,
-  "hours": 54.3,
-  "hours_estimated": true,
-  "estimated_from": [],
-  "sessions": null,
-  "entries": [
-   {
-    "id": "psn:NPWR03003_00",
-    "family": "PlayStation",
-    "platform": "Vita",
-    "name": "Rayman Origins",
-    "minutes": 1268,
-    "art": "https://image.api.playstation.com/trophy/np/NPWR03003_00_00B7CD25300ADB98463F1B075D5E56153DF43FBD48/BC757E14618717AECF744F00C99589F48B4FB0AF.PNG",
-    "earned": 20,
-    "total": 40,
-    "estimated": true,
-    "modeled_hours": {
-     "2012-03": 264.5,
-     "2012-04": 204.9,
-     "2012-05": 36.3,
-     "2012-06": 20.1,
-     "2012-07": 100.1,
-     "2012-08": 279.3,
-     "2012-09": 126.3,
-     "2012-10": 50.2,
-     "2012-11": 18.7,
-     "2012-12": 55.4,
-     "2013-01": 13.1,
-     "2013-02": 2.2,
-     "2013-03": 1.1,
-     "2013-04": 0.7,
-     "2013-05": 0.6,
-     "2013-06": 0.5,
-     "2013-07": 0.4,
-     "2013-08": 0.4,
-     "2013-09": 0.3,
-     "2013-10": 0.3,
-     "2013-11": 0.3,
-     "2013-12": 0.2,
-     "2014-01": 0.2,
-     "2014-02": 0.2,
-     "2014-03": 0.2,
-     "2014-04": 0.2,
-     "2014-05": 0.2,
-     "2014-06": 0.2,
-     "2014-07": 0.2,
-     "2014-08": 0.2,
-     "2014-09": 0.2,
-     "2014-10": 0.2,
-     "2014-11": 0.2,
-     "2014-12": 0.2,
-     "2015-01": 0.2,
-     "2015-02": 0.1,
-     "2015-03": 0.2,
-     "2015-04": 0.2,
-     "2015-05": 0.2,
-     "2015-06": 0.2,
-     "2015-07": 0.2,
-     "2015-08": 0.2,
-     "2015-09": 0.2,
-     "2015-10": 0.2,
-     "2015-11": 0.2,
-     "2015-12": 0.2,
-     "2016-01": 0.4,
-     "2016-02": 2.3,
-     "2016-03": 20.2,
-     "2016-04": 65.0
-    },
-    "span": [
-     "2012-03-10",
-     "2016-04-19"
-    ],
-    "first": "2012-03-10",
-    "last": "2016-04-19",
-    "earned_by_year": {
-     "2012": 19,
-     "2016": 20
-    }
-   },
-   {
-    "id": "psn:NPWR02249_00",
-    "family": "PlayStation",
-    "platform": "PS3",
-    "name": "Rayman Origins",
-    "minutes": 1449,
-    "art": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/0F31B432C764B6F7028C4E4E7E12154EAED8E10B.PNG",
-    "earned": 22,
-    "total": 37,
-    "estimated": true,
-    "modeled_hours": {
-     "2012-08": 746.2,
-     "2012-09": 341.9,
-     "2012-10": 137.5,
-     "2012-11": 86.5,
-     "2012-12": 137.0
-    },
-    "span": [
-     "2012-08-07",
-     "2012-12-16"
-    ],
-    "first": "2012-08-07",
-    "last": "2012-12-16",
-    "earned_by_year": {
-     "2012": 22
-    }
-   },
-   {
-    "id": "xbox:fakeronjan:1431505028",
-    "family": "Xbox",
-    "platform": "Xbox",
-    "name": "Rayman Origins",
-    "minutes": 543,
-    "earned": 4,
-    "total": 36,
-    "gamertag": "fakeronjan",
-    "art": "http://store-images.s-microsoft.com/image/apps.62793.69595393583696114.bac2a293-cbd7-47cf-969a-c4a279bcebda.287f7f54-b30d-4eec-bc69-24e2a2c7a30e",
-    "estimated": true,
-    "modeled_hours": {
-     "2020-12": 543.0
-    },
-    "span": [
-     "2020-12-08",
-     "2020-12-13"
-    ],
-    "first": "2020-12-08",
-    "last": "2020-12-13",
-    "earned_by_year": {
-     "2020": 4
-    }
-   }
-  ],
-  "released": "2011-11-15",
-  "series": [
-   "rayman"
-  ],
-  "img": "img/g/ed8f48fbd00a0221.webp"
  },
  {
   "id": "frozen-free-fall-snowball-fight",

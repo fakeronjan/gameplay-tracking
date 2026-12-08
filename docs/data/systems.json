@@ -3422,15 +3422,15 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-12-06"
+   "date": "2026-12-07"
   },
   "have": true,
   "on": {
-   "games": 82,
-   "hours": 1158,
-   "est": false,
+   "games": 83,
+   "hours": 1161,
+   "est": true,
    "first": "2022-07-08",
-   "last": "2026-12-06",
+   "last": "2026-12-07",
    "top": "EA Sports College Football 25",
    "top_id": "ea-sports-college-football-25",
    "rows": [
@@ -3768,10 +3768,10 @@
      "id": "rayman-legends-retold",
      "name": "Rayman Legends Retold",
      "img": null,
-     "hours": 7.8,
+     "hours": 8.5,
      "est": false,
      "first": "2026-12-04",
-     "last": "2026-12-06",
+     "last": "2026-12-07",
      "family_play": false,
      "on": "PS5"
     },
@@ -3948,6 +3948,17 @@
      "est": false,
      "first": "2026-03-27",
      "last": "2026-05-03",
+     "family_play": false,
+     "on": "PS5"
+    },
+    {
+     "id": "rayman-origins",
+     "name": "Rayman Origins",
+     "img": null,
+     "hours": 3.1,
+     "est": true,
+     "first": "2026-12-07",
+     "last": "2026-12-07",
      "family_play": false,
      "on": "PS5"
     },
@@ -6124,7 +6135,7 @@
   "have": false,
   "on": {
    "games": 23,
-   "hours": 126,
+   "hours": 127,
    "est": true,
    "first": "2012-02-27",
    "last": "2025-02-09",
@@ -6146,7 +6157,7 @@
      "id": "rayman-origins",
      "name": "Rayman Origins",
      "img": null,
-     "hours": 21.1,
+     "hours": 21.7,
      "est": true,
      "first": "2012-03-10",
      "last": "2016-04-19",
@@ -6463,7 +6474,7 @@
      "id": "rayman-origins",
      "name": "Rayman Origins",
      "img": null,
-     "hours": 24.1,
+     "hours": 24.8,
      "est": true,
      "first": "2012-08-07",
      "last": "2012-12-16",
@@ -7479,7 +7490,7 @@
   "have": false,
   "on": {
    "games": 110,
-   "hours": 339,
+   "hours": 340,
    "est": true,
    "first": "2020-11-09",
    "last": "2025-05-12",
@@ -7600,7 +7611,7 @@
      "id": "rayman-origins",
      "name": "Rayman Origins",
      "img": null,
-     "hours": 9.1,
+     "hours": 9.3,
      "est": true,
      "first": "2020-12-08",
      "last": "2020-12-13",
