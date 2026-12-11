@@ -1,5 +1,16 @@
 [
  {
+  "entry": "psn:NPWR21085_00",
+  "name": "Trust",
+  "detail": "Complete Breakfast Run.",
+  "kind": "bronze",
+  "rarity": 59.2,
+  "earned": "2026-12-10T19:18:18Z",
+  "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c66389f7-9630-4b18-853a-05a51b28d9a0.png",
+  "game": "grand-theft-auto-vi",
+  "img": "img/u/32cfdba53785780c.webp"
+ },
+ {
   "entry": "psn:NPWR57645_00",
   "name": "Painless!",
   "detail": "Completed a level without taking a hit!",
@@ -378,7 +389,7 @@
   "name": "Paradise Lost",
   "detail": "Complete Chapter 1.",
   "kind": "bronze",
-  "rarity": 61.0,
+  "rarity": 64.0,
   "earned": "2026-11-30T15:39:02Z",
   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/99df9de1-dd5c-4110-95da-7e1cba86f23a.png",
   "game": "grand-theft-auto-vi",
@@ -389,7 +400,7 @@
   "name": "Just Like Paradise",
   "detail": "Complete Gone Fishing.",
   "kind": "bronze",
-  "rarity": 97.1,
+  "rarity": 96.5,
   "earned": "2026-11-19T14:33:30Z",
   "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/54be3243-2d20-4b5c-8c26-f4208c365aee.png",
   "game": "grand-theft-auto-vi",

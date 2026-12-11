@@ -2016,10 +2016,10 @@
    "concept_id": 10000730,
    "first_played": "2026-11-19T13:37:53.330000Z",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
-   "last_played": "2026-12-04T00:37:12.150000Z",
-   "minutes": 795,
+   "last_played": "2026-12-10T19:38:17.970000Z",
+   "minutes": 854,
    "name": "Grand Theft Auto VI",
-   "play_count": 11,
+   "play_count": 12,
    "trophy_lists": [
     "NPWR21085_00"
    ]
@@ -3072,10 +3072,10 @@
    "concept_id": 10016736,
    "first_played": "2026-08-14T00:28:00.310000Z",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0319/ade29beabeee19397b478452ce70b913aeb69cec536366b3.png",
-   "last_played": "2026-11-04T00:55:25.650000Z",
-   "minutes": 722,
+   "last_played": "2026-12-10T16:03:44.320000Z",
+   "minutes": 781,
    "name": "EA SPORTS™ Madden NFL 27",
-   "play_count": 10,
+   "play_count": 11,
    "trophy_lists": [
     "NPWR55851_00"
    ]
@@ -3096,17 +3096,17 @@
  },
  "summary": {
   "earnedTrophies": {
-   "bronze": 1910,
+   "bronze": 1911,
    "gold": 81,
    "platinum": 3,
    "silver": 355
   },
-  "progress": 33,
+  "progress": 36,
   "tier": 3,
   "trophyLevel": 272,
   "trophyLevelBasePoint": 47340,
   "trophyLevelNextPoint": 47790,
-  "trophyPoint": 47490
+  "trophyPoint": 47505
  },
  "titles": {
   "NPWR00071_00": {
@@ -24606,16 +24606,16 @@
     "silver": 6
    },
    "earned_counts": {
-    "bronze": 2,
+    "bronze": 3,
     "gold": 0,
     "platinum": 0,
     "silver": 0
    },
    "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
-   "last_updated": "2026-12-04T00:30:15Z",
+   "last_updated": "2026-12-10T19:36:43Z",
    "name": "Grand Theft Auto VI",
    "platform": "PS5",
-   "progress": 2,
+   "progress": 4,
    "service": "trophy2",
    "trophies": [
     {
@@ -24625,7 +24625,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/54be3243-2d20-4b5c-8c26-f4208c365aee.png",
      "id": 1,
      "name": "Just Like Paradise",
-     "rarity": 97.1,
+     "rarity": 96.5,
      "type": "bronze"
     },
     {
@@ -24635,7 +24635,17 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/99df9de1-dd5c-4110-95da-7e1cba86f23a.png",
      "id": 2,
      "name": "Paradise Lost",
-     "rarity": 61.0,
+     "rarity": 64.0,
+     "type": "bronze"
+    },
+    {
+     "detail": "Complete Breakfast Run.",
+     "earned": "2026-12-10T19:18:18Z",
+     "group": "default",
+     "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c66389f7-9630-4b18-853a-05a51b28d9a0.png",
+     "id": 7,
+     "name": "Trust",
+     "rarity": 59.2,
      "type": "bronze"
     }
    ]
@@ -34061,5 +34071,5 @@
    ]
   }
  },
- "updated": "2026-12-10T10:43:16Z"
+ "updated": "2026-12-11T06:48:04Z"
 }

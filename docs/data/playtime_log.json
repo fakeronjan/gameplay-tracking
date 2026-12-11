@@ -206,5 +206,21 @@
   "name": "Rayman Legends Retold",
   "platform": "psn",
   "time": "2026-12-08T03:10:11Z"
+ },
+ {
+  "id": "PPSA01547_00",
+  "minutes_delta": 59,
+  "minutes_total": 854,
+  "name": "Grand Theft Auto VI",
+  "platform": "psn",
+  "time": "2026-12-11T06:48:04Z"
+ },
+ {
+  "id": "PPSA32904_00",
+  "minutes_delta": 59,
+  "minutes_total": 781,
+  "name": "EA SPORTS™ Madden NFL 27",
+  "platform": "psn",
+  "time": "2026-12-11T06:48:04Z"
  }
 ]

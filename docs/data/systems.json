@@ -3422,15 +3422,15 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-12-07"
+   "date": "2026-12-10"
   },
   "have": true,
   "on": {
    "games": 83,
-   "hours": 1161,
+   "hours": 1163,
    "est": true,
    "first": "2022-07-08",
-   "last": "2026-12-07",
+   "last": "2026-12-10",
    "top": "EA Sports College Football 25",
    "top_id": "ea-sports-college-football-25",
    "rows": [
@@ -3666,6 +3666,17 @@
      "on": "PS5"
     },
     {
+     "id": "grand-theft-auto-vi",
+     "name": "Grand Theft Auto VI",
+     "img": null,
+     "hours": 14.2,
+     "est": false,
+     "first": "2026-11-19",
+     "last": "2026-12-10",
+     "family_play": false,
+     "on": "PS5"
+    },
+    {
      "id": "final-fantasy-vii-remake",
      "name": "Final Fantasy VII Remake",
      "img": null,
@@ -3673,17 +3684,6 @@
      "est": false,
      "first": "2022-07-09",
      "last": "2026-05-03",
-     "family_play": false,
-     "on": "PS5"
-    },
-    {
-     "id": "grand-theft-auto-vi",
-     "name": "Grand Theft Auto VI",
-     "img": null,
-     "hours": 13.2,
-     "est": false,
-     "first": "2026-11-19",
-     "last": "2026-12-03",
      "family_play": false,
      "on": "PS5"
     },
@@ -3699,6 +3699,17 @@
      "on": "PS5"
     },
     {
+     "id": "madden-nfl-27",
+     "name": "Madden NFL 27",
+     "img": null,
+     "hours": 13.0,
+     "est": false,
+     "first": "2026-08-13",
+     "last": "2026-12-10",
+     "family_play": false,
+     "on": "PS5"
+    },
+    {
      "id": "life-is-strange-double-exposure",
      "name": "Life is Strange: Double Exposure",
      "img": null,
@@ -3706,17 +3717,6 @@
      "est": false,
      "first": "2024-11-02",
      "last": "2026-03-29",
-     "family_play": false,
-     "on": "PS5"
-    },
-    {
-     "id": "madden-nfl-27",
-     "name": "Madden NFL 27",
-     "img": null,
-     "hours": 12.0,
-     "est": false,
-     "first": "2026-08-13",
-     "last": "2026-11-03",
      "family_play": false,
      "on": "PS5"
     },

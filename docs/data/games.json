@@ -1,5 +1,175 @@
 [
  {
+  "id": "madden-nfl-27",
+  "name": "Madden NFL 27",
+  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR55851_00/ac0576f2-81aa-476b-8176-7b40a9249404.png",
+  "first": "2026-08-13",
+  "last": "2026-12-10",
+  "days": [
+   "2026-08-13",
+   "2026-08-16",
+   "2026-08-28",
+   "2026-09-04",
+   "2026-12-10"
+  ],
+  "families": [
+   "PlayStation"
+  ],
+  "days_by_family": {
+   "PlayStation": [
+    "2026-08-13",
+    "2026-08-16",
+    "2026-08-28",
+    "2026-09-04",
+    "2026-12-10"
+   ]
+  },
+  "days_by_platform": {
+   "PlayStation|PS5|": 5
+  },
+  "days_played": 5,
+  "spans": [
+   [
+    "2026-08-13",
+    "2026-12-10",
+    "PlayStation"
+   ]
+  ],
+  "family_play": false,
+  "timeline_always": false,
+  "hours": 13.0,
+  "hours_estimated": false,
+  "estimated_from": [],
+  "sessions": 11,
+  "entries": [
+   {
+    "id": "psn-played:PPSA32904_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Madden NFL 27",
+    "minutes": 781,
+    "sessions": 11,
+    "earned": null,
+    "total": null,
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0319/ade29beabeee19397b478452ce70b913aeb69cec536366b3.png",
+    "modeled_hours": {
+     "2026-08": 516.8,
+     "2026-09": 180.2,
+     "2026-11": 25.0,
+     "2026-12": 59.0
+    },
+    "span": [
+     "2026-08-13",
+     "2026-12-10"
+    ],
+    "first": "2026-08-13",
+    "last": "2026-12-10"
+   },
+   {
+    "id": "psn:NPWR55851_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Madden NFL 27",
+    "minutes": null,
+    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR55851_00/ac0576f2-81aa-476b-8176-7b40a9249404.png",
+    "earned": 5,
+    "total": 25,
+    "first": "2026-08-13",
+    "last": "2026-09-04",
+    "earned_by_year": {
+     "2026": 5
+    }
+   }
+  ],
+  "released": "2026-08-06",
+  "series": [
+   "madden-nfl"
+  ],
+  "img": "img/g/2f63219becf51e0a.webp"
+ },
+ {
+  "id": "grand-theft-auto-vi",
+  "name": "Grand Theft Auto VI",
+  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
+  "first": "2026-11-19",
+  "last": "2026-12-10",
+  "days": [
+   "2026-11-19",
+   "2026-11-30",
+   "2026-12-10"
+  ],
+  "families": [
+   "PlayStation"
+  ],
+  "days_by_family": {
+   "PlayStation": [
+    "2026-11-19",
+    "2026-11-30",
+    "2026-12-10"
+   ]
+  },
+  "days_by_platform": {
+   "PlayStation|PS5|": 3
+  },
+  "days_played": 3,
+  "spans": [
+   [
+    "2026-11-19",
+    "2026-12-10",
+    "PlayStation"
+   ]
+  ],
+  "family_play": false,
+  "timeline_always": false,
+  "hours": 14.2,
+  "hours_estimated": false,
+  "estimated_from": [],
+  "sessions": 12,
+  "entries": [
+   {
+    "id": "psn-played:PPSA01547_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Grand Theft Auto VI",
+    "minutes": 854,
+    "sessions": 12,
+    "earned": null,
+    "total": null,
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
+    "modeled_hours": {
+     "2026-11": 690.0,
+     "2026-12": 164.0
+    },
+    "span": [
+     "2026-11-19",
+     "2026-12-10"
+    ],
+    "first": "2026-11-19",
+    "last": "2026-12-10"
+   },
+   {
+    "id": "psn:NPWR21085_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Grand Theft Auto VI",
+    "minutes": null,
+    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
+    "earned": 3,
+    "total": 55,
+    "first": "2026-11-19",
+    "last": "2026-12-10",
+    "earned_by_year": {
+     "2026": 3
+    }
+   }
+  ],
+  "released": "2026-11-19",
+  "series": [
+   "grand-theft-auto"
+  ],
+  "img": "img/g/23b6bd2d78329536.webp"
+ },
+ {
   "id": "rayman-origins",
   "name": "Rayman Origins",
   "art": "https://image.api.playstation.com/trophy/np/NPWR02249_00_0087618E269F9326F81B2561A3AB3AE49ED3914A4F/0F31B432C764B6F7028C4E4E7E12154EAED8E10B.PNG",
@@ -321,88 +491,6 @@
    "rayman"
   ],
   "img": "img/g/47e217c08425e1a4.webp"
- },
- {
-  "id": "grand-theft-auto-vi",
-  "name": "Grand Theft Auto VI",
-  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
-  "first": "2026-11-19",
-  "last": "2026-12-03",
-  "days": [
-   "2026-11-19",
-   "2026-11-30",
-   "2026-12-03"
-  ],
-  "families": [
-   "PlayStation"
-  ],
-  "days_by_family": {
-   "PlayStation": [
-    "2026-11-19",
-    "2026-11-30",
-    "2026-12-03"
-   ]
-  },
-  "days_by_platform": {
-   "PlayStation|PS5|": 3
-  },
-  "days_played": 3,
-  "spans": [
-   [
-    "2026-11-19",
-    "2026-12-03",
-    "PlayStation"
-   ]
-  ],
-  "family_play": false,
-  "timeline_always": false,
-  "hours": 13.2,
-  "hours_estimated": false,
-  "estimated_from": [],
-  "sessions": 11,
-  "entries": [
-   {
-    "id": "psn-played:PPSA01547_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Grand Theft Auto VI",
-    "minutes": 795,
-    "sessions": 11,
-    "earned": null,
-    "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
-    "modeled_hours": {
-     "2026-11": 690.0,
-     "2026-12": 105.0
-    },
-    "span": [
-     "2026-11-19",
-     "2026-12-03"
-    ],
-    "first": "2026-11-19",
-    "last": "2026-12-03"
-   },
-   {
-    "id": "psn:NPWR21085_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Grand Theft Auto VI",
-    "minutes": null,
-    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
-    "earned": 2,
-    "total": 55,
-    "first": "2026-11-19",
-    "last": "2026-11-30",
-    "earned_by_year": {
-     "2026": 2
-    }
-   }
-  ],
-  "released": "2026-11-19",
-  "series": [
-   "grand-theft-auto"
-  ],
-  "img": "img/g/23b6bd2d78329536.webp"
  },
  {
   "id": "super-smash-bros-ultimate",
@@ -2908,93 +2996,6 @@
    "animal-crossing"
   ],
   "img": "img/g/16b740d55901b293.webp"
- },
- {
-  "id": "madden-nfl-27",
-  "name": "Madden NFL 27",
-  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR55851_00/ac0576f2-81aa-476b-8176-7b40a9249404.png",
-  "first": "2026-08-13",
-  "last": "2026-11-03",
-  "days": [
-   "2026-08-13",
-   "2026-08-16",
-   "2026-08-28",
-   "2026-09-04",
-   "2026-11-03"
-  ],
-  "families": [
-   "PlayStation"
-  ],
-  "days_by_family": {
-   "PlayStation": [
-    "2026-08-13",
-    "2026-08-16",
-    "2026-08-28",
-    "2026-09-04",
-    "2026-11-03"
-   ]
-  },
-  "days_by_platform": {
-   "PlayStation|PS5|": 5
-  },
-  "days_played": 5,
-  "spans": [
-   [
-    "2026-08-13",
-    "2026-11-03",
-    "PlayStation"
-   ]
-  ],
-  "family_play": false,
-  "timeline_always": false,
-  "hours": 12.0,
-  "hours_estimated": false,
-  "estimated_from": [],
-  "sessions": 10,
-  "entries": [
-   {
-    "id": "psn-played:PPSA32904_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Madden NFL 27",
-    "minutes": 722,
-    "sessions": 10,
-    "earned": null,
-    "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0319/ade29beabeee19397b478452ce70b913aeb69cec536366b3.png",
-    "modeled_hours": {
-     "2026-08": 516.8,
-     "2026-09": 180.2,
-     "2026-11": 25.0
-    },
-    "span": [
-     "2026-08-13",
-     "2026-11-03"
-    ],
-    "first": "2026-08-13",
-    "last": "2026-11-03"
-   },
-   {
-    "id": "psn:NPWR55851_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Madden NFL 27",
-    "minutes": null,
-    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR55851_00/ac0576f2-81aa-476b-8176-7b40a9249404.png",
-    "earned": 5,
-    "total": 25,
-    "first": "2026-08-13",
-    "last": "2026-09-04",
-    "earned_by_year": {
-     "2026": 5
-    }
-   }
-  ],
-  "released": "2026-08-06",
-  "series": [
-   "madden-nfl"
-  ],
-  "img": "img/g/2f63219becf51e0a.webp"
  },
  {
   "id": "mass-effect",
