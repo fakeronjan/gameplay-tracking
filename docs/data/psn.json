@@ -2661,7 +2661,7 @@
    "category": "ps5_native_game",
    "concept_id": 10006560,
    "first_played": "2026-05-27T01:03:32.620000Z",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0213/2a446965c0e8537af78302782417b0353a73ff1b19ebfeb4.png",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1010/61681b0cacd2bd9c12339a6d90a0f870e1e97cce09b7c5b7.png",
    "last_played": "2026-06-10T00:27:12.340000Z",
    "minutes": 271,
    "name": "007 First Light",
@@ -34071,5 +34071,5 @@
    ]
   }
  },
- "updated": "2026-12-12T06:45:31Z"
+ "updated": "2026-12-12T10:43:20Z"
 }
