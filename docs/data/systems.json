@@ -2894,7 +2894,7 @@
      "id": "metroid-zero-mission",
      "name": "Metroid: Zero Mission",
      "img": null,
-     "hours": 5.1,
+     "hours": 5.5,
      "est": false,
      "first": "2016-02-29",
      "last": "2026-12-12",
@@ -3121,12 +3121,12 @@
      "id": "super-mario-world",
      "name": "Super Mario World",
      "img": null,
-     "hours": 12.5,
+     "hours": 12.8,
      "est": false,
      "first": "2014-10-22",
-     "last": "2018-07-04",
+     "last": "2026-12-12",
      "family_play": false,
-     "on": "3DS, Wii U"
+     "on": "3DS, RetroAchievements, Wii U"
     },
     {
      "id": "super-mario-rpg-legend-of-the-seven-stars",

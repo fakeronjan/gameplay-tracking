@@ -222,5 +222,29 @@
   "name": "EA SPORTS™ Madden NFL 27",
   "platform": "psn",
   "time": "2026-12-11T06:48:04Z"
+ },
+ {
+  "id": "228",
+  "minutes_delta": 20,
+  "minutes_total": 20,
+  "name": "Super Mario World",
+  "platform": "ra",
+  "time": "2026-12-13T03:23:30Z"
+ },
+ {
+  "id": "9390",
+  "minutes_delta": 16,
+  "minutes_total": 16,
+  "name": "Super Mario World [Subset - Bonus]",
+  "platform": "ra",
+  "time": "2026-12-13T03:23:30Z"
+ },
+ {
+  "id": "534",
+  "minutes_delta": 20,
+  "minutes_total": 21,
+  "name": "Metroid: Zero Mission",
+  "platform": "ra",
+  "time": "2026-12-13T03:23:30Z"
  }
 ]

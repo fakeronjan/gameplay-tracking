@@ -402,6 +402,82 @@
    "name": "Teenage Mutant Ninja Turtles",
    "total": 24
   },
+  "228": {
+   "art": "https://retroachievements.org/Images/109856.png",
+   "console": "SNES/Super Famicom",
+   "earned": [
+    {
+     "detail": "Collect 5 Dragon Coins in a level",
+     "earned": "2026-12-13T02:53:06Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/46591.png",
+     "id": "341",
+     "name": "Unleash The Dragon",
+     "rarity": 83.7
+    },
+    {
+     "detail": "Catch a ride with a friend",
+     "earned": "2026-12-13T02:55:00Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/46580.png",
+     "id": "342",
+     "name": "Giddy Up!",
+     "rarity": 94.7
+    },
+    {
+     "detail": "Obtain 1-up from Bonus Block in Yoshi's Island 3",
+     "earned": "2026-12-13T02:58:19Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/46551.png",
+     "id": "45901",
+     "name": "Bonus on the Island",
+     "rarity": 13.6
+    },
+    {
+     "detail": "In a single session, collect 5 Dragon Coins in every level that has them in Yoshi's Island",
+     "earned": "2026-12-13T02:59:56Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/46590.png",
+     "id": "29653",
+     "name": "Birth of Economy",
+     "rarity": 20.8
+    },
+    {
+     "detail": "Defeat Iggy Koopa of Castle #1",
+     "earned": "2026-12-13T03:02:49Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/46598.png",
+     "id": "2253",
+     "name": "I is for Icky Iggy",
+     "rarity": 61.8
+    },
+    {
+     "detail": "Collect a feather",
+     "earned": "2026-12-13T03:03:36Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/46577.png",
+     "id": "4874",
+     "name": "I Believe I Can Fly",
+     "rarity": 60.1
+    },
+    {
+     "detail": "Riding green Yoshi, press the green switch",
+     "earned": "2026-12-13T03:08:55Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/46549.png",
+     "id": "45906",
+     "name": "Color by Yoshi - Green",
+     "rarity": 13.9
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/126558.png",
+   "last_award": "2026-12-13T03:08:55+00:00",
+   "last_played": "2026-12-13T03:09:40Z",
+   "minutes": 20,
+   "name": "Super Mario World",
+   "parent": null,
+   "total": 89
+  },
   "232": {
    "art": "https://retroachievements.org/Images/053513.png",
    "console": "SNES/Super Famicom",
@@ -990,13 +1066,68 @@
      "id": "5760",
      "name": "Keep On Rollin'",
      "rarity": 93.3
+    },
+    {
+     "detail": "Upgrade the length of your beam",
+     "earned": "2026-12-13T02:29:56Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/727095.png",
+     "id": "5761",
+     "name": "Extend Our Reach To The Stars Above",
+     "rarity": 80.2
+    },
+    {
+     "detail": "Obtain Missiles",
+     "earned": "2026-12-13T02:33:53Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/727096.png",
+     "id": "5762",
+     "name": "Wish They Were Magic",
+     "rarity": 71.0
+    },
+    {
+     "detail": "Obtain the ability to charge your beam",
+     "earned": "2026-12-13T02:37:28Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/727097.png",
+     "id": "5763",
+     "name": "I'll Have To Charge Ya",
+     "rarity": 53.0
+    },
+    {
+     "detail": "Increase your Energy capacity",
+     "earned": "2026-12-13T02:37:47Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/727098.png",
+     "id": "5764",
+     "name": "Just What I Needed",
+     "rarity": 66.1
+    },
+    {
+     "detail": "Download the map data for Brinstar",
+     "earned": "2026-12-13T02:38:24Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/727100.png",
+     "id": "5766",
+     "name": "Brinstar Scanned",
+     "rarity": 62.1
+    },
+    {
+     "detail": "Obtain the ability to place bombs while morphed",
+     "earned": "2026-12-13T02:39:30Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/727099.png",
+     "id": "5765",
+     "name": "Where's The Kaboom?",
+     "rarity": 61.6
     }
    ],
    "icon": "https://media.retroachievements.org/Images/093574.png",
-   "last_award": "2026-12-13T00:32:34+00:00",
-   "last_played": "2026-12-13T00:32:34Z",
-   "minutes": 1,
+   "last_award": "2026-12-13T02:39:30+00:00",
+   "last_played": "2026-12-13T02:48:16Z",
+   "minutes": 21,
    "name": "Metroid: Zero Mission",
+   "parent": null,
    "total": 55
   },
   "815": {
@@ -1109,7 +1240,29 @@
    "minutes": 19,
    "name": "Tetris Attack",
    "total": 50
+  },
+  "9390": {
+   "art": "https://retroachievements.org/Images/014862.png",
+   "console": "SNES/Super Famicom",
+   "earned": [
+    {
+     "detail": "Hit every ? Block and collect all 5 possible 1-Ups in a 1-Up Chamber by using a Cape Feather... or by just being very lucky!",
+     "earned": "2026-12-13T03:05:24Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/709318.png",
+     "id": "85294",
+     "name": "Cheating the System",
+     "rarity": 27.4
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/073209.png",
+   "last_award": "2026-12-13T03:05:24+00:00",
+   "last_played": "2026-12-13T03:05:24Z",
+   "minutes": 16,
+   "name": "Super Mario World [Subset - Bonus]",
+   "parent": "228",
+   "total": 84
   }
  },
- "updated": "2026-12-13T02:09:56Z"
+ "updated": "2026-12-13T03:23:30Z"
 }

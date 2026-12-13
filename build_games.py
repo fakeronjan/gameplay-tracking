@@ -339,8 +339,13 @@ def entries_and_unlocks(cfg=None):
                         "art": f"https://cdn.cloudflare.steamstatic.com/steam/apps/{appid}/header.jpg"}
 
     # RetroAchievements (emulated play): its own platform, never the original console (Ronjan 2026-12-12)
-    for gid, g in (load("retroachievements.json")["games"].items() if (DATA / "retroachievements.json").exists() else []):
-        eid = f"ra:{gid}"
+    # A subset (extra achievements for a game, "Super Mario World [Subset - Bonus]") joins its parent
+    # game's entry: its unlocks and days count there, but not its play time, which RetroAchievements
+    # records for the same sessions as the parent's (Ronjan 2026-12-12)
+    ra_games = load("retroachievements.json")["games"] if (DATA / "retroachievements.json").exists() else {}
+    for gid, g in sorted(ra_games.items(), key=lambda kv: bool(kv[1].get("parent") in ra_games)):
+        sub = g.get("parent") in ra_games
+        eid = f"ra:{g['parent'] if sub else gid}"
         days = [et_day(a["earned"]) for a in g["earned"]]
         if g["last_played"]:
             days.append(et_day(g["last_played"]))
@@ -349,6 +354,12 @@ def entries_and_unlocks(cfg=None):
             unlocks.append({"entry": eid, "name": a["name"], "detail": a["detail"],
                             "kind": "hardcore" if a["hardcore"] else "achievement",
                             "rarity": a["rarity"], "earned": a["earned"], "icon": a["icon"]})
+        if sub:
+            e = entries[eid]
+            e["days"] += days
+            e["earned"] += len(g["earned"])
+            e["total"] = (e["total"] or 0) + (g["total"] or 0)
+            continue
         entries[eid] = {"family": "RetroAchievements", "platform": "RetroAchievements", "console": g["console"],
                         "name": g["name"], "days": days, "minutes": g["minutes"], "earned": len(g["earned"]),
                         "total": g["total"], "art": g.get("art")}

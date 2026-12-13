@@ -382,6 +382,8 @@ def update_retroachievements(log):
                            "icon": f"https://media.retroachievements.org/Badge/{a['BadgeName']}.png"})
         earned.sort(key=lambda a: (a["earned"], a["id"]))
         game = {"name": d["Title"], "console": d["ConsoleName"], "total": d.get("NumAchievements"),
+                # A subset ("Super Mario World [Subset - Bonus]") is extra achievements for its parent game
+                "parent": str(d["ParentGameID"]) if d.get("ParentGameID") else None,
                 "minutes": round((d.get("UserTotalPlaytime") or 0) / 60) or None,  # the API gives seconds
                 "last_played": last_played, "last_award": p.get("MostRecentAwardedDate"),
                 "art": f"{RA}{d['ImageBoxArt']}" if d.get("ImageBoxArt") else None,
