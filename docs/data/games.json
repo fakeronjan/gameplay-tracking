@@ -397,6 +397,7 @@
      "Rayman Legends Retold",
      "Rayman Legends Retold"
     ],
+    "release": "Rayman Origins: Enhanced Edition",
     "first": "2026-12-07",
     "last": "2026-12-07",
     "earned_by_year": {
@@ -3160,6 +3161,7 @@
     "estimated_from": [
      "Mass Effect Legendary Edition"
     ],
+    "release": "Mass Effect Legendary Edition",
     "first": "2021-05-23",
     "last": "2021-05-23"
    },
@@ -3173,6 +3175,7 @@
     "earned": 6,
     "total": 35,
     "sessions": 5,
+    "release": "Mass Effect Legendary Edition",
     "modeled_hours": {
      "2026-10": 353.0,
      "2026-11": 72.0
@@ -4520,6 +4523,7 @@
     "day_minutes": {
      "2026-10-26": 5
     },
+    "release": "The Witcher 3: Wild Hunt – Remastered",
     "first": "2026-10-26",
     "last": "2026-10-26"
    },
@@ -8552,6 +8556,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/vulcan/ap/rnd/202110/2814/rJUoz79dvG3GCWSe9pFewZtz.png",
+    "release": "Grand Theft Auto: Vice City – The Definitive Edition",
     "first": "2026-09-04",
     "last": "2026-09-04"
    },
@@ -9255,6 +9260,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/gTUWTlvPHzxFJ2JAxtDyI2eS.png",
+    "release": "Uncharted: Legacy of Thieves Collection",
     "modeled_hours": {
      "2022-07": 98.5,
      "2022-08": 31.7,
@@ -9323,6 +9329,7 @@
     "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR26589_00/93c9484f-db6e-4951-a46b-4be97f4cd3b3.png",
     "earned": 9,
     "total": null,
+    "release": "Uncharted: Legacy of Thieves Collection",
     "first": "2022-07-08",
     "last": "2022-07-08"
    }
@@ -9469,6 +9476,7 @@
     "estimated_from": [
      "Uncharted: The Nathan Drake Collection"
     ],
+    "release": "Uncharted 2: Among Thieves Remastered",
     "modeled_hours": {
      "2020-07": 149.5,
      "2020-08": 33.3,
@@ -11784,6 +11792,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00319_00/4/i_a380bfa36e48a8ca0ad03bb7324b2834e43bb63182012c55028457f49daf3402/i/icon0.png",
+    "release": "Guacamelee! Super Turbo Championship Edition",
     "modeled_hours": {
      "2014-07": 232.9,
      "2014-08": 237.9,
@@ -11838,6 +11847,7 @@
     "art": "https://image.api.playstation.com/trophy/np/NPWR05423_00_00AF9D7164FCBC6D9221AEB0300163E6BCC410D9B6/7EADCDCFFE566205DF10125B67FFF96E2362892E.PNG",
     "earned": 25,
     "total": 36,
+    "release": "Guacamelee! Super Turbo Championship Edition",
     "first": "2014-07-19",
     "last": "2026-06-13",
     "earned_by_year": {
@@ -11868,6 +11878,7 @@
      ]
     },
     "day_minutes": {},
+    "release": "Guacamelee! Super Turbo Championship Edition",
     "first": "2019-01-05",
     "last": "2019-01-07"
    },
@@ -11881,6 +11892,7 @@
     "total": null,
     "art": "https://img-eshop.cdn.nintendo.net/i/c48fabcd5c9e59b92b1f7eb7641df836aa8b3ca89348df3eec0edb9accc3744d.jpg",
     "captures": 10,
+    "release": "Guacamelee! Super Turbo Championship Edition",
     "first": "2019-01-05",
     "last": "2019-01-07"
    },
@@ -11894,6 +11906,7 @@
     "total": 0,
     "gamertag": "fakeronjan",
     "art": "http://store-images.s-microsoft.com/image/apps.46144.70614617482392087.1331b0ab-59f9-438a-8801-8d64124093d2.813590bf-8c0a-4994-a94c-1ae29b9db291",
+    "release": "Guacamelee! Super Turbo Championship Edition",
     "modeled_hours": {
      "2022-01": 189.9,
      "2022-02": 60.1
@@ -12168,11 +12181,10 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS3,Vita,PS4|": 6,
+   "PlayStation|PS4|": 8,
    "Xbox|Xbox|fakeronjan": 1,
    "Nintendo|Switch|": 47,
-   "Nintendo|Wii U|": 5,
-   "PlayStation|PS4|": 2
+   "Nintendo|Wii U|": 5
   },
   "days_played": 61,
   "spans": [
@@ -12338,7 +12350,7 @@
    {
     "id": "psn:NPWR08388_00",
     "family": "PlayStation",
-    "platform": "PS3,Vita,PS4",
+    "platform": "PS4",
     "name": "Shovel Knight: Treasure Trove",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR08388_00_00401FC091E5E04B06523C97EEA97D8B9A67D88665/B75CB0AABDEFE660D53C5B70FE470A96EC528D66.PNG",
@@ -13627,7 +13639,7 @@
    {
     "id": "psn:NPWR04915_00",
     "family": "PlayStation",
-    "platform": "PS3,Vita,PS4",
+    "platform": "PS4",
     "name": "Final Fantasy X HD Remaster",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR04915_00_00D958EB781996F7F036DF4C258A0F92D02038F6D4/3C26B1E6C1DCBD401CA18CC42E295EA6D6271621.PNG",
@@ -14069,6 +14081,7 @@
     "total": 0,
     "gamertag": "fakeronjan",
     "art": "http://store-images.s-microsoft.com/image/apps.172.69242235395687976.60c3c0b9-9cce-4803-b1e8-f6861422bd64.7054e884-e9fa-47d4-b0fc-4ddb37338b7e",
+    "release": "Burnout Paradise Remastered",
     "modeled_hours": {
      "2019-06": 88.7,
      "2019-07": 30.4,
@@ -14373,6 +14386,7 @@
      ]
     },
     "day_minutes": {},
+    "release": "Burnout Paradise Remastered",
     "first": "2020-06-20",
     "last": "2025-06-13"
    },
@@ -14386,6 +14400,7 @@
     "total": null,
     "art": "https://img-eshop.cdn.nintendo.net/i/1d40d097ee8ef5638f53e4590655e4fe080df3268fc170fcf70ba05e35578294.jpg",
     "captures": 4,
+    "release": "Burnout Paradise Remastered",
     "first": "2020-06-20",
     "last": "2020-06-29"
    },
@@ -14399,6 +14414,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA10851_00/3/i_49aab34aa5e61ab92ac7f976dc444559cd73d4a28a51b54fb257386b8c358aa0/i/icon0.png",
+    "release": "Burnout Paradise Remastered",
     "modeled_hours": {
      "2020-11": 91.4,
      "2020-12": 24.2,
@@ -14484,6 +14500,7 @@
     "art": "https://image.api.playstation.com/trophy/np/NPWR14841_00_00D256760BC3C261A3352F9D3BA519D6B5D2FDD086/176B8F4D44492C8FCC52E2FF368557E7FEFE0559.PNG",
     "earned": 9,
     "total": 95,
+    "release": "Burnout Paradise Remastered",
     "first": "2020-11-07",
     "last": "2020-11-08",
     "earned_by_year": {
@@ -18757,6 +18774,7 @@
     "estimated_from": [
      "Uncharted: The Nathan Drake Collection"
     ],
+    "release": "Uncharted 3: Drake's Deception Remastered",
     "first": "2025-10-20",
     "last": "2025-10-20",
     "earned_by_year": {
@@ -18976,6 +18994,7 @@
     "estimated_from": [
      "Uncharted: The Nathan Drake Collection"
     ],
+    "release": "Uncharted: Drake's Fortune Remastered",
     "modeled_hours": {
      "2015-11": 134.4,
      "2015-12": 43.1,
@@ -21439,6 +21458,7 @@
      ]
     },
     "day_minutes": {},
+    "release": "Super Mario 3D World",
     "first": "2015-03-22",
     "last": "2019-11-30"
    },
@@ -21865,6 +21885,7 @@
      ]
     },
     "day_minutes": {},
+    "release": "Mario Kart 8",
     "first": "2014-10-18",
     "last": "2018-03-03"
    },
@@ -22283,6 +22304,7 @@
      ]
     },
     "day_minutes": {},
+    "release": "Mario Kart 8 Deluxe",
     "first": "2017-04-28",
     "last": "2025-06-04"
    },
@@ -22296,6 +22318,7 @@
     "total": null,
     "art": "https://img-eshop.cdn.nintendo.net/i/55e0720b1a064e28b5df173d30b343ecd91287dc86942f833ffbf979a7a66ec9.jpg",
     "captures": 28,
+    "release": "Mario Kart 8 Deluxe",
     "first": "2017-05-06",
     "last": "2023-08-04"
    }
@@ -23475,9 +23498,8 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS3,PS4|": 2,
-   "PlayStation|PS5|": 18,
-   "PlayStation|PS4|": 2
+   "PlayStation|PS4|": 4,
+   "PlayStation|PS5|": 18
   },
   "days_played": 22,
   "spans": [
@@ -23509,6 +23531,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA06638_00/2/i_5e687f798b89158348af41505923859c110c0ba4010fc7c949d8cffaa5743510/i/icon0.png",
+    "release": "Persona 5",
     "modeled_hours": {
      "2017-07": 58.6,
      "2017-08": 52.2,
@@ -23528,12 +23551,13 @@
    {
     "id": "psn:NPWR11866_00",
     "family": "PlayStation",
-    "platform": "PS3,PS4",
+    "platform": "PS4",
     "name": "Persona 5",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR11866_00_000EB95B770A10AF09E728F291E77DD56FA7631434/0FFFD099BD9AA2B138C175D6EDB0287A7EB3ED33.PNG",
     "earned": 2,
     "total": 49,
+    "release": "Persona 5",
     "first": "2017-12-26",
     "last": "2017-12-30",
     "earned_by_year": {
@@ -23550,6 +23574,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0202/OjPcc6QP2W8kImOhWSnzojn3.png",
+    "release": "Persona 5 Royal",
     "modeled_hours": {
      "2023-06": 200.7,
      "2023-07": 97.8,
@@ -23590,6 +23615,7 @@
     "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR25017_00/536be9f2-229e-4129-8ae9-64aea7f12ee9.png",
     "earned": 43,
     "total": 53,
+    "release": "Persona 5 Royal",
     "first": "2023-11-21",
     "last": "2025-02-18",
     "earned_by_year": {
@@ -23734,10 +23760,9 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS3,PS4|": 3,
+   "PlayStation|PS4|": 5,
    "Xbox|Xbox|fakeronjan": 2,
-   "Nintendo|Switch|": 2,
-   "PlayStation|PS4|": 2
+   "Nintendo|Switch|": 2
   },
   "days_played": 9,
   "spans": [
@@ -23767,7 +23792,7 @@
    {
     "id": "psn:NPWR03649_00",
     "family": "PlayStation",
-    "platform": "PS3,PS4",
+    "platform": "PS4",
     "name": "Okami HD",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR03649_00_00FBBBB14A011FDC75F2A012108844AB41CF68379D/36F68F3503DF5939292DF8F7C0F0F0849E2E36FC.PNG",
@@ -23884,7 +23909,6 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|Vita,PS4|": 1,
    "PlayStation|PS4|": 2
   },
   "days_played": 2,
@@ -23925,7 +23949,7 @@
    {
     "id": "psn:NPWR15900_00",
     "family": "PlayStation",
-    "platform": "Vita,PS4",
+    "platform": "PS4",
     "name": "Persona 5: Dancing in Starlight",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR15900_00_008F410C16934D6EDAEFA68C2F4F8D5766F7165DAA/49216220B32F9012D2DE9753E85F69B4D7BCFAA9.PNG",
@@ -25353,6 +25377,7 @@
     "earned": null,
     "total": null,
     "art": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/00/c6/6f/00c66fb0-2155-e80e-c811-b67de1795236/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    "release": "Phoenix Wright: Ace Attorney Trilogy HD",
     "first": "2018-11-04",
     "last": "2018-11-04"
    },
@@ -26771,6 +26796,7 @@
     "art": "https://image.api.playstation.com/trophy/np/NPWR00434_00_003BC625ACCD0C2A5C5B4960CA1C23C77EC443B477/D3154DF2AA814CA3F240222F084F18AFE8D3D8F1.PNG",
     "earned": 5,
     "total": 48,
+    "release": "Street Fighter IV",
     "estimated": true,
     "modeled_hours": {
      "2009-03": 429.0
@@ -26794,6 +26820,7 @@
     "art": "https://image.api.playstation.com/trophy/np/NPWR00938_00_003B5E079BBA0276C44C87789FD8AE6C4AF0510147/CDCA0FDE42D110616225600ABA82F6578FCCCD28.PNG",
     "earned": 7,
     "total": 67,
+    "release": "Super Street Fighter IV",
     "estimated": true,
     "modeled_hours": {
      "2010-05": 429.0
@@ -26818,6 +26845,7 @@
     "total": 67,
     "gamertag": "rogerage",
     "art": "http://store-images.s-microsoft.com/image/apps.19350.71263401457659745.7affe054-2d5d-4895-ae7a-61a685624a81.7409b4ae-1eb1-4e4d-bf09-109a413a69eb",
+    "release": "Super Street Fighter IV: Arcade Edition",
     "estimated": true,
     "modeled_hours": {
      "2011-05": 233.3,
@@ -26851,6 +26879,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA01839_00/1/i_d4b052c0ec1e507474a3ac9f0775644fd161c5b3c879b493c0a1150663f667ae/i/icon0.png",
+    "release": "Ultra Street Fighter IV",
     "modeled_hours": {
      "2016-02": 417.4,
      "2016-03": 127.4,
@@ -26970,6 +26999,7 @@
     "art": "https://image.api.playstation.com/trophy/np/NPWR08378_00_0018F3FCEA5B3F3FDC387F653A5D776DAD5D3A9A38/EF5C5E46D72E40CC2F4575DA10B994517C360A32.PNG",
     "earned": 5,
     "total": 67,
+    "release": "Ultra Street Fighter IV",
     "first": "2016-02-05",
     "last": "2021-09-18",
     "earned_by_year": {
@@ -26988,6 +27018,7 @@
     "total": 67,
     "gamertag": "fakeronjan",
     "art": "http://store-images.s-microsoft.com/image/apps.19350.71263401457659745.7affe054-2d5d-4895-ae7a-61a685624a81.7409b4ae-1eb1-4e4d-bf09-109a413a69eb",
+    "release": "Super Street Fighter IV: Arcade Edition",
     "estimated": true,
     "modeled_hours": {
      "2019-08": 120.3,
@@ -28588,7 +28619,6 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS5,PSPC|": 1,
    "PlayStation|PS5|": 1
   },
   "days_played": 1,
@@ -28616,7 +28646,7 @@
    {
     "id": "psn:NPWR23378_00",
     "family": "PlayStation",
-    "platform": "PS5,PSPC",
+    "platform": "PS5",
     "name": "Marvel's Spider-Man 2",
     "minutes": null,
     "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR23378_00/2ef8f325-47bd-4e1d-b731-cb8647b06a70.png",
@@ -28693,6 +28723,7 @@
     "art": "https://image.api.playstation.com/trophy/np/NPWR00906_00_00B3A6E2E82548802D769FBB9532649FA33F0B2065/67B8BD929CD05CE391FD7DBA2FB13ED553C3A06F.PNG",
     "earned": 3,
     "total": 50,
+    "release": "Catherine",
     "estimated": true,
     "modeled_hours": {
      "2014-08": 230.0
@@ -28717,6 +28748,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA15036_00/1/i_d7e8606a19858f3ba6f15acb0afbedb95afeebc385de8b7b9eb4d2aa8b1d9763/i/icon0.png",
+    "release": "Catherine: Full Body",
     "modeled_hours": {
      "2023-10": 22.0
     },
@@ -28736,6 +28768,7 @@
     "art": "https://image.api.playstation.com/trophy/np/NPWR17582_00_00D4D20D75C560601AE1762D561D133DEFC8F7BE27/CC783FBD3191EE124E3EAB9C1B31811862D50890.PNG",
     "earned": 1,
     "total": 56,
+    "release": "Catherine: Full Body",
     "first": "2023-10-06",
     "last": "2023-10-06",
     "earned_by_year": {
@@ -30628,6 +30661,7 @@
      ]
     },
     "day_minutes": {},
+    "release": "New Super Mario Bros. U",
     "first": "2015-08-30",
     "last": "2018-03-06"
    },
@@ -30862,6 +30896,7 @@
      ]
     },
     "day_minutes": {},
+    "release": "New Super Mario Bros. U Deluxe",
     "first": "2019-01-11",
     "last": "2023-05-13"
    }
@@ -32014,6 +32049,7 @@
      ]
     },
     "day_minutes": {},
+    "release": "Castle Crashers Remastered",
     "first": "2019-09-17",
     "last": "2020-05-17"
    },
@@ -32027,6 +32063,7 @@
     "total": null,
     "art": "https://img-eshop.cdn.nintendo.net/i/e661931f41cdb6b79912628c1ba3c57a97a4cbdd8f9dea93273451942c774f58.jpg",
     "captures": 1,
+    "release": "Castle Crashers Remastered",
     "first": "2019-09-19",
     "last": "2019-09-19"
    },
@@ -32040,6 +32077,7 @@
     "total": 12,
     "gamertag": "fakeronjan",
     "art": "http://store-images.s-microsoft.com/image/apps.64841.65150944809240593.95501054-1618-45c4-8e95-ff96c3b875ce.4c941e83-51b9-4d86-b538-dc69b0f9bc76",
+    "release": "Castle Crashers Remastered",
     "first": "2020-11-21",
     "last": "2020-11-21"
    },
@@ -32053,6 +32091,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA14537_00/4/i_374ace8e7972b2d4c1e14b61539f6cad974821b34d02efe507fa1166554cd65f/i/icon0.png",
+    "release": "Castle Crashers Remastered",
     "first": "2023-01-22",
     "last": "2023-01-22"
    },
@@ -32215,7 +32254,7 @@
    {
     "id": "psn:NPWR22392_00",
     "family": "PlayStation",
-    "platform": "PS5,PSPC",
+    "platform": "PS5",
     "name": "God of War Ragnarök",
     "minutes": null,
     "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22392_00/e7fdc8c6-d6ee-4345-b174-3ccb46f617b0.png",
@@ -32783,6 +32822,7 @@
      ]
     },
     "day_minutes": {},
+    "release": "Puyo Puyo Tetris S",
     "first": "2017-03-26",
     "last": "2019-02-17"
    },
@@ -32796,6 +32836,7 @@
     "total": null,
     "art": "https://img-eshop.cdn.nintendo.net/i/709be300cf44a0b3a69eddf1733b71bfaa8dac88a5516b0e055ec9c6540e9451.jpg",
     "captures": 5,
+    "release": "Puyo Puyo Tetris",
     "first": "2017-03-31",
     "last": "2020-06-08"
    },
@@ -32938,6 +32979,7 @@
      ]
     },
     "day_minutes": {},
+    "release": "Puyo Puyo Tetris",
     "first": "2020-05-16",
     "last": "2022-10-27"
    }
@@ -33305,6 +33347,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA13079_00/2/i_0fa6227b5a836b4b86bfe66de907e97ea8087b8e73c8c3f53e0276c6d28904a7/i/icon0.png",
+    "release": "Ni no Kuni: Wrath of the White Witch Remastered",
     "modeled_hours": {
      "2022-07": 234.6,
      "2022-08": 789.4
@@ -33325,6 +33368,7 @@
     "art": "https://image.api.playstation.com/trophy/np/NPWR16141_00_0059D715860222FFE33422E7EF564537EB6BA85C5C/6D4533C137DAC17CAC5BD2E90660ABD9AD1BE7CB.PNG",
     "earned": 5,
     "total": 34,
+    "release": "Ni no Kuni: Wrath of the White Witch Remastered",
     "first": "2022-07-24",
     "last": "2022-08-21",
     "earned_by_year": {
@@ -34122,9 +34166,8 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS3,PS4|": 6,
-   "Xbox|Xbox|fakeronjan": 2,
-   "PlayStation|PS4|": 2
+   "PlayStation|PS4|": 7,
+   "Xbox|Xbox|fakeronjan": 2
   },
   "days_played": 9,
   "spans": [
@@ -34259,7 +34302,7 @@
    {
     "id": "psn:NPWR06967_00",
     "family": "PlayStation",
-    "platform": "PS3,PS4",
+    "platform": "PS4",
     "name": "Super Mega Baseball",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR06967_00_00CBD20B604D6B17D73138BED7C55C70BE734F9A6D/2969AA160584F3DA0F22436A0B599D3E98817C90.PNG",
@@ -34281,6 +34324,7 @@
     "total": 0,
     "gamertag": "fakeronjan",
     "art": "http://store-images.s-microsoft.com/image/apps.32687.67615916761260717.3f0d0222-eb8d-4aa2-be4f-199c0e60ebbb.613c0eb3-8132-4c1f-bde3-3b6ffd658454",
+    "release": "Super Mega Baseball: Extra Innings",
     "modeled_hours": {
      "2019-02": 104.3,
      "2019-03": 26.7
@@ -35198,6 +35242,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/vulcan/img/rnd/202011/0711/p8JCvA8692BICXAPoyylh7ed.png",
+    "release": "God of War III Remastered",
     "modeled_hours": {
      "2018-04": 40.5,
      "2018-05": 44.4,
@@ -35268,6 +35313,7 @@
     "art": "https://image.api.playstation.com/trophy/np/NPWR08268_00_007C6460B26BBD12317E647A8F311FBF91DD928D4A/8E57416AFC918847A599DD0F7097FE4F64D1A552.PNG",
     "earned": 6,
     "total": 35,
+    "release": "God of War III Remastered",
     "first": "2018-04-29",
     "last": "2018-04-29",
     "earned_by_year": {
@@ -35744,6 +35790,7 @@
      ]
     },
     "day_minutes": {},
+    "release": "Pokémon: Let's Go, Pikachu!",
     "first": "2018-11-16",
     "last": "2022-07-11"
    },
@@ -35770,6 +35817,7 @@
      ]
     },
     "day_minutes": {},
+    "release": "Pokémon: Let's Go, Eevee!",
     "first": "2018-11-18",
     "last": "2018-11-25"
    },
@@ -35783,6 +35831,7 @@
     "total": null,
     "art": "https://img-eshop.cdn.nintendo.net/i/cf0dbdcad11b124c3a3090f7cf331fd484e1260efd91cf7208edfc9b621b3bdf.jpg",
     "captures": 9,
+    "release": "Pokémon: Let's Go, Eevee!",
     "first": "2018-11-18",
     "last": "2018-11-25"
    }
@@ -36042,7 +36091,6 @@
   },
   "days_by_platform": {
    "PlayStation|PS4|": 5,
-   "PlayStation|PS5,PSPC|": 1,
    "PlayStation|PS5|": 1
   },
   "days_played": 6,
@@ -36113,7 +36161,7 @@
    {
     "id": "psn:NPWR22859_00",
     "family": "PlayStation",
-    "platform": "PS5,PSPC",
+    "platform": "PS5",
     "name": "Ghost of Tsushima",
     "minutes": null,
     "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22859_00/d7213b2e-8048-40ae-859e-3ce1863b9390.png",
@@ -37640,6 +37688,7 @@
     "total": 60,
     "gamertag": "fakeronjan",
     "art": "http://store-images.s-microsoft.com/image/apps.54371.13858225632802857.a1c4ff2d-9f01-470e-8ad5-56304cf6acd9.85c5fe39-ec92-4389-9b8b-724aef4cbee5",
+    "release": "Life is Strange Remastered",
     "first": "2022-02-06",
     "last": "2022-02-06"
    }
@@ -39166,6 +39215,7 @@
     "total": 75,
     "gamertag": "fakeronjan",
     "art": "http://store-images.s-microsoft.com/image/apps.4794.68326442227858632.03782b23-7f26-4a8e-ba87-177bdf2c3c90.b156af1e-9796-48af-8d11-3461727280ea",
+    "release": "The Elder Scrolls V: Skyrim Special Edition",
     "first": "2021-12-14",
     "last": "2021-12-14"
    }
@@ -40596,6 +40646,7 @@
     "earned": null,
     "total": null,
     "art": "https://cdn.cloudflare.steamstatic.com/steam/apps/698780/header.jpg",
+    "release": "Doki Doki Literature Club!",
     "first": "2018-04-08",
     "last": "2018-04-08"
    },
@@ -40609,6 +40660,7 @@
     "total": 18,
     "gamertag": "fakeronjan",
     "art": "http://store-images.s-microsoft.com/image/apps.65532.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.4c7584fd-f2b7-4e07-8d2b-0be7f5cc5d87",
+    "release": "Doki Doki Literature Club Plus!",
     "first": "2021-07-01",
     "last": "2021-07-01"
    }
@@ -41026,7 +41078,6 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|Vita,PS4|": 1,
    "PlayStation|PS4|": 1
   },
   "days_played": 1,
@@ -41054,7 +41105,7 @@
    {
     "id": "psn:NPWR14554_00",
     "family": "PlayStation",
-    "platform": "Vita,PS4",
+    "platform": "PS4",
     "name": "Secret of Mana",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR14554_00_0053C95E448E6189E255AC26E24646F353B9A18A20/2A9ADFE537EC44BA97FAC9F9C12E31033A25196D.PNG",
@@ -41218,6 +41269,7 @@
     "estimated_from": [
      "Mass Effect Legendary Edition"
     ],
+    "release": "Mass Effect Legendary Edition",
     "modeled_hours": {
      "2021-05": 377.0
     },
@@ -43244,11 +43296,10 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|Vita,PS4|": 1,
+   "PlayStation|PS4|": 1,
    "Xbox|Xbox|fakeronjan": 1,
    "Xbox|360|rogerage": 7,
-   "Nintendo|Switch|": 2,
-   "PlayStation|PS4|": 1
+   "Nintendo|Switch|": 2
   },
   "days_played": 11,
   "spans": [
@@ -43329,7 +43380,7 @@
    {
     "id": "psn:NPWR09730_00",
     "family": "PlayStation",
-    "platform": "Vita,PS4",
+    "platform": "PS4",
     "name": "Super Meat Boy",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR09730_00_0029C9D8C4B151993AB7BD52FBB8118C0D37B1ED82/30054659B3CA9A538213FB62812210E97F8C3586.PNG",
@@ -56311,8 +56362,7 @@
   },
   "days_by_platform": {
    "PlayStation|PS3,Vita|": 1,
-   "PlayStation|PS3,Vita,PS4|": 3,
-   "PlayStation|PS4|": 2
+   "PlayStation|PS4|": 4
   },
   "days_played": 5,
   "spans": [
@@ -56355,6 +56405,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA01381_00/5/i_0aae63737f580ab4caceed67ab21ebe2fa426f06e22895ff58d832f6d1036df2/i/icon0.png",
+    "release": "Retro City Rampage DX",
     "modeled_hours": {
      "2014-11": 43.6,
      "2014-12": 26.6,
@@ -56410,12 +56461,13 @@
    {
     "id": "psn:NPWR07688_00",
     "family": "PlayStation",
-    "platform": "PS3,Vita,PS4",
+    "platform": "PS4",
     "name": "Retro City Rampage DX",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR07688_00_007425772461A59246DD31DF4814BE35D8D5FF3860/A3F17609DDFF4713DB68162B9F3A4923F418D2DA.PNG",
     "earned": 4,
     "total": 14,
+    "release": "Retro City Rampage DX",
     "first": "2014-11-12",
     "last": "2015-01-04",
     "earned_by_year": {
@@ -57137,8 +57189,7 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|Vita,PS4|": 11,
-   "PlayStation|PS4|": 3
+   "PlayStation|PS4|": 14
   },
   "days_played": 14,
   "spans": [
@@ -57211,7 +57262,7 @@
    {
     "id": "psn:NPWR13649_00",
     "family": "PlayStation",
-    "platform": "Vita,PS4",
+    "platform": "PS4",
     "name": "Danganronpa V3: Killing Harmony",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR13649_00_009616749C3150B771E659033D0B072DF5330D3BA1/901A2A1A49ACA0CD72D704A9350C4C146D47120F.PNG",
@@ -58143,6 +58194,7 @@
     "earned": null,
     "total": null,
     "art": "https://cdn.cloudflare.steamstatic.com/steam/apps/416690/header.jpg",
+    "release": "Oh...Sir! Prototype",
     "first": "2016-01-23",
     "last": "2016-01-23"
    },
@@ -64379,7 +64431,6 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS3,PS4|": 1,
    "PlayStation|PS4|": 1
   },
   "days_played": 1,
@@ -64407,7 +64458,7 @@
    {
     "id": "psn:NPWR08945_00",
     "family": "PlayStation",
-    "platform": "PS3,PS4",
+    "platform": "PS4",
     "name": "Amplitude",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR08945_00_00089EA976775ACEE7AC6AE9CA7BD489927EE7F48D/B05EDF7D7493C0CD3CA8ABA2627A4E5C3CEF5904.PNG",
@@ -65152,9 +65203,8 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|Vita,PS4|": 1,
-   "Xbox|360|rogerage": 2,
-   "PlayStation|PS4|": 1
+   "PlayStation|PS4|": 1,
+   "Xbox|360|rogerage": 2
   },
   "days_played": 3,
   "spans": [
@@ -65211,7 +65261,7 @@
    {
     "id": "psn:NPWR08609_00",
     "family": "PlayStation",
-    "platform": "Vita,PS4",
+    "platform": "PS4",
     "name": "Bastion",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR08609_00_00B3B1309E47DDB4A421CC4BCCC2008BCAD994F246/6E573C428EFE7BF0E969264A806A7C30F2A4C486.PNG",
@@ -65483,7 +65533,6 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|Vita,PS4|": 1,
    "PlayStation|PS4|": 2
   },
   "days_played": 2,
@@ -65524,7 +65573,7 @@
    {
     "id": "psn:NPWR07722_00",
     "family": "PlayStation",
-    "platform": "Vita,PS4",
+    "platform": "PS4",
     "name": "Grim Fandango Remastered",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR07722_00_00AC26005FC0D27E2B67DEBAAEF97DD46D132C00FD/E91F1FB8A5164D90469280AC1DE427D7E7194E1E.PNG",
@@ -65585,7 +65634,7 @@
    {
     "id": "psn:NPWR06724_00",
     "family": "PlayStation",
-    "platform": "PS3,Vita,PS4",
+    "platform": "PS4",
     "name": "Rogue Legacy",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR06724_00_00413F8DECFF6B4A13EBCA1CAF1BDEFB054AFC276C/F7490482548439AE2843D0449F20A7011B606581.PNG",
@@ -65973,7 +66022,7 @@
    {
     "id": "psn:NPWR05841_00",
     "family": "PlayStation",
-    "platform": "PS3,Vita,PS4",
+    "platform": "PS4",
     "name": "The Swapper",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR05841_00_00204D83F5604C71BAD260D72D7156F184EB01900E/A384AA941DE279F7C09E71E3A36A354479309B13.PNG",
@@ -66440,7 +66489,7 @@
    {
     "id": "psn:NPWR05876_00",
     "family": "PlayStation",
-    "platform": "PS3,Vita,PS4",
+    "platform": "PS4",
     "name": "Titan Attacks!",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR05876_00_003C79E4297C72883FA6084CCE53BB28928E826BD4/63B1E270AF8A5527339C4A7A9BACFDF9A873AC52.PNG",
@@ -66498,7 +66547,7 @@
    {
     "id": "psn:NPWR06922_00",
     "family": "PlayStation",
-    "platform": "Vita,PS4",
+    "platform": "PS4",
     "name": "The Binding of Isaac: Rebirth",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR06922_00_00C46EDD6EC84E341F052EA9819C6B91FA55857CE0/C5F5EC6CF5CAC14E127CC22C14C9889F1128A338.PNG",
@@ -66529,7 +66578,6 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|Vita,PS4|": 1,
    "PlayStation|PS4|": 1
   },
   "days_played": 1,
@@ -66557,7 +66605,7 @@
    {
     "id": "psn:NPWR06278_00",
     "family": "PlayStation",
-    "platform": "Vita,PS4",
+    "platform": "PS4",
     "name": "SteamWorld Dig",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR06278_00_003548C63BB836A70EAD9EE115B3B13D8A62A6ECCA/611834F8AF8FD482EDF72BEB7470690B0A0385EB.PNG",
@@ -66899,7 +66947,7 @@
    {
     "id": "psn:NPWR04772_00",
     "family": "PlayStation",
-    "platform": "PS3,Vita,PS4",
+    "platform": "PS4",
     "name": "Spelunky",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR04772_00_000CD9D2722095F71383452E86046F3C1984EA01AF/F8E5F16364BA03F6BAC6FE2A3D7A09A9004B0A7C.PNG",
@@ -67176,7 +67224,7 @@
    {
     "id": "psn:NPWR06223_00",
     "family": "PlayStation",
-    "platform": "PS3,PS4",
+    "platform": "PS4",
     "name": "Sportsfriends",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR06223_00_00FA424541C78E1634592157E927E6E0F0BE944F41/E79C3CC55A09F0A04E8478B28E131EAF5C1E5186.PNG",
@@ -67308,8 +67356,7 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS3,PS4|": 2,
-   "PlayStation|PS4|": 2
+   "PlayStation|PS4|": 3
   },
   "days_played": 3,
   "spans": [
@@ -67349,7 +67396,7 @@
    {
     "id": "psn:NPWR04936_00",
     "family": "PlayStation",
-    "platform": "PS3,PS4",
+    "platform": "PS4",
     "name": "Destiny",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR04936_00_0009941117B251664D0DF43E16ED52CFCD066BAF0B/9CD8E0B93D98952CB73788200BEAD1341913827F.PNG",
@@ -67386,7 +67433,6 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS3,Vita,PS4|": 1,
    "PlayStation|PS4|": 1
   },
   "days_played": 1,
@@ -67414,7 +67460,7 @@
    {
     "id": "psn:NPWR05412_00",
     "family": "PlayStation",
-    "platform": "PS3,Vita,PS4",
+    "platform": "PS4",
     "name": "Velocity2X",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR05412_00_00C1BD1A65EC9D4AFA3D36B4670AD428069455A353/4736342D6CC33FD627E77ED73869FE4BB14045D9.PNG",
@@ -67734,6 +67780,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/vulcan/img/rnd/202011/1020/FKgazVvG7BcWouCr39mIiXkW.png",
+    "release": "The Last of Us Remastered",
     "modeled_hours": {
      "2014-07": 38.8,
      "2014-08": 175.2
@@ -67784,7 +67831,6 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS3,Vita,PS4|": 1,
    "PlayStation|PS4|": 2
   },
   "days_played": 2,
@@ -67825,7 +67871,7 @@
    {
     "id": "psn:NPWR05868_00",
     "family": "PlayStation",
-    "platform": "PS3,Vita,PS4",
+    "platform": "PS4",
     "name": "Oddworld: New 'n' Tasty",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR05868_00_00D3C88B69431D7CAC267C28DF92F449A75D5BB660/48C5E88A0811FF71E9C837EDC4CCC333FAFE0F6D.PNG",
@@ -67886,7 +67932,7 @@
    {
     "id": "psn:NPWR06141_00",
     "family": "PlayStation",
-    "platform": "Vita,PS4",
+    "platform": "PS4",
     "name": "PixelJunk Shooter Ultimate",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR06141_00_0034480BEDFCF723A91639D9D6A3313165062DEFF1/BA38001CA77C86C546153CFF17106188A4081FAB.PNG",
@@ -68507,7 +68553,6 @@
    ]
   },
   "days_by_platform": {
-   "PlayStation|PS3,Vita,PS4|": 2,
    "PlayStation|PS4|": 2
   },
   "days_played": 2,
@@ -68548,7 +68593,7 @@
    {
     "id": "psn:NPWR05526_00",
     "family": "PlayStation",
-    "platform": "PS3,Vita,PS4",
+    "platform": "PS4",
     "name": "Fez",
     "minutes": null,
     "art": "https://image.api.playstation.com/trophy/np/NPWR05526_00_0085EC163FE0BC2DDB5DB55195197043392BB23A50/E863E7A8B266C4EA61E14BF73245C14CF522176C.PNG",
@@ -68836,6 +68881,7 @@
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00109_00/3/i_1b6670c34010da3775fdebb09f884d7fedd96a8ed2f5ff119f8c81a753d5d6c8/i/icon0.png",
+    "release": "Tomb Raider: Definitive Edition",
     "modeled_hours": {
      "2014-02": 328.0
     },
@@ -68855,6 +68901,7 @@
     "art": "https://image.api.playstation.com/trophy/np/NPWR05458_00_00E28041E8641A194CC275BFCD35E0436A3569735B/300269CC413F7596682F157CCF1BD6BE82F101AB.PNG",
     "earned": 3,
     "total": 51,
+    "release": "Tomb Raider: Definitive Edition",
     "first": "2014-02-09",
     "last": "2014-02-21",
     "earned_by_year": {
@@ -71357,6 +71404,7 @@
     "art": "https://image.api.playstation.com/trophy/np/NPWR01435_00_00151F548398A04B50A87FE0577F8B424BAF53E467/4DAF8CD41274518D376437C1A3587E45AF11850A.PNG",
     "earned": 6,
     "total": 36,
+    "release": "The Sly Collection",
     "estimated": true,
     "modeled_hours": {
      "2012-04": 230.0
@@ -73042,6 +73090,7 @@
     "total": 29,
     "gamertag": "thesurfshop19",
     "art": "http://store-images.s-microsoft.com/image/apps.54437.63225107553541752.1c540946-cc4f-4e0f-aca3-13134473f9ad.3c631fb5-eee3-4e80-9644-c2a46a9d15f9",
+    "release": "LEGO Star Wars II: The Original Trilogy",
     "estimated": true,
     "modeled_hours": {
      "2007-03": 7.2,
@@ -73068,6 +73117,7 @@
     "total": 42,
     "gamertag": "rogerage",
     "art": "http://store-images.s-microsoft.com/image/apps.6207.70527735771150709.4384318c-4020-4dc0-a05e-3164e04d5d24.d3c47cd2-0e7e-4c5d-8282-d9ef536fad6f",
+    "release": "LEGO Star Wars: The Complete Saga",
     "estimated": true,
     "modeled_hours": {
      "2010-08": 78.1,
@@ -73832,6 +73882,7 @@
     "art": "https://image.api.playstation.com/trophy/np/NPWR00950_00_006A41BF1A5E1779DC1DF512088854BC27F415BEDA/7002B6FDCAA9C698088B93514F60953FA56CEE40.PNG",
     "earned": 28,
     "total": 36,
+    "release": "God of War Collection",
     "estimated": true,
     "modeled_hours": {
      "2009-12": 457.4,

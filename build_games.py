@@ -699,6 +699,24 @@ def build():
     rows = defaultdict(list)
     for eid in entries:
         rows[g.find(eid)].append(eid)
+    # PSN labels a cross-buy trophy list with every console it covers ("PS3,PS4"). When the game
+    # has a play record on exactly one of those consoles, the list goes on that console's line, so
+    # one copy isn't shown as two (Ronjan 2026-12-12: Persona 5's PS4 and "PS3, PS4" lines)
+    for ids in rows.values():
+        played = {entries[i]["platform"] for i in ids if i.startswith("psn-played:")}
+        for i in ids:
+            plats = entries[i]["platform"].split(",")
+            if i.startswith("psn:") and len(plats) > 1:
+                match = played & set(plats)
+                if len(match) == 1:
+                    entries[i]["platform"] = match.pop()
+    # The release played, when it's an upgrade or one part of an "A + B" game (config/release_titles.json)
+    titles = json.loads((HERE / "config" / "release_titles.json").read_text())["titles"]
+    unknown = sorted(set(titles) - set(entries))
+    if unknown:
+        raise SystemExit(f"config/release_titles.json names entries that don't exist: {unknown}")
+    for i, t in titles.items():
+        entries[i]["release"] = t
     # A game no platform recorded hours for gets an estimate from its days with unlocks
     unlock_days = defaultdict(set)
     for u in unlocks:
