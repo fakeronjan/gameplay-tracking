@@ -23254,8 +23254,8 @@
   "img": "img/g/b1bb5eba9c224d5b.webp"
  },
  {
-  "id": "teenage-mutant-ninja-turtles",
-  "name": "Teenage Mutant Ninja Turtles",
+  "id": "teenage-mutant-ninja-turtles-2",
+  "name": "Teenage Mutant Ninja Turtles (NES)",
   "art": "https://retroachievements.org/Images/013119.png",
   "first": "2025-05-04",
   "last": "2025-05-04",
@@ -76489,8 +76489,8 @@
   "img": "img/g/f0b5deb3371e3a74.webp"
  },
  {
-  "id": "tmnt-1989-arcade",
-  "name": "TMNT 1989 Arcade",
+  "id": "teenage-mutant-ninja-turtles",
+  "name": "Teenage Mutant Ninja Turtles (Arcade)",
   "art": "http://images-eds.xboxlive.com/image?url=S35PkG.Po6AuYMOCXUZRrEOttKZnyhla8BAvz_.mFVKA4u8jVObzUIIr.IPhFRiAXDCYYehBCXOsKscjqVzwuGjYtcskhC_k.RcNEsNXHmkJzwquf8OS.v9jWIaQ9D63UFWODc.I0Pw1UwdGQ4HrsA--",
   "first": "2007-03-14",
   "last": "2007-03-16",
@@ -76550,7 +76550,9 @@
     }
    }
   ],
-  "released": "1989-10-11",
+  "old_ids": [
+   "tmnt-1989-arcade"
+  ],
   "img": "img/g/959c5c3649b08389.webp"
  },
  {

@@ -181,6 +181,12 @@
   ],
   [
    "psn:NPWR01503_00"
+  ],
+  [
+   "xbox:thesurfshop19:1480657008"
+  ],
+  [
+   "ra:2016"
   ]
  ],
  "names": {
@@ -273,7 +279,9 @@
   "nintendo:010003f003a34000": "Pokémon: Let's Go, Pikachu! + Eevee!",
   "gc:Ace Attorney Trilogy HD": "Phoenix Wright: Ace Attorney Trilogy",
   "ra:508": "Tetris (Game Boy)",
-  "nintendo:000400000006eb00": "Mike Tyson's Punch-Out!! + Punch-Out!! Featuring Mr. Dream"
+  "nintendo:000400000006eb00": "Mike Tyson's Punch-Out!! + Punch-Out!! Featuring Mr. Dream",
+  "xbox:thesurfshop19:1480657008": "Teenage Mutant Ninja Turtles (Arcade)",
+  "ra:2016": "Teenage Mutant Ninja Turtles (NES)"
  },
  "_notes": "merge: entry-id groups that are one game; split: entry ids kept out of name matching; names: display name, keyed by any entry id in the row; collections: split one collection list into its games (see build_games.split_collections) Ace Attorney Trilogy HD (iOS) is the same trilogy, merged into Phoenix Wright: Ace Attorney Trilogy (Ronjan 2026-12-06).",
  "exclude": {
@@ -394,7 +402,8 @@
   "pok-mon-let-s-go-eevee": "pok-mon-let-s-go-pikachu-eevee",
   "retro-bowl-retro-bowl-college": "retro-bowl",
   "ace-attorney-trilogy-hd": "phoenix-wright-ace-attorney-trilogy",
-  "punch-out-featuring-mr-dream": "mike-tyson-s-punch-out-punch-out-featuring-mr-dream"
+  "punch-out-featuring-mr-dream": "mike-tyson-s-punch-out-punch-out-featuring-mr-dream",
+  "tmnt-1989-arcade": "teenage-mutant-ninja-turtles"
  },
  "_play_record_lists": "Play records Sony counts another game's time under without linking its trophy list. Each logged day's minutes go to the games with unlocks that day; days with none stay with the record's own game (Ronjan 2026-12-12: no fully clean way to separate, unlocks decide).",
  "play_record_lists": {
