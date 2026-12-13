@@ -364,10 +364,10 @@
    "category": "ps4_game",
    "concept_id": 205354,
    "first_played": "2016-05-14T12:41:40.000000Z",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/gTUWTlvPHzxFJ2JAxtDyI2eS.png",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/B3Xbu6aW10scvc4SE7yXA1lZ.png",
    "last_played": "2017-09-11T02:16:28.720000Z",
    "minutes": 1264,
-   "name": "UNCHARTED: Legacy of Thieves Collection",
+   "name": "UNCHARTED: Colección Legado de ladrones",
    "play_count": 14,
    "trophy_lists": [
     "NPWR07028_00"
@@ -1087,7 +1087,7 @@
    "image": "https://image.api.playstation.com/vulcan/img/rnd/202011/1101/zC3kulm2Ho3ZE38ZUYHW7WMK.png",
    "last_played": "2026-08-30T22:15:37.910000Z",
    "minutes": 1566,
-   "name": "Uncharted™: The Nathan Drake Collection",
+   "name": "Uncharted: The Nathan Drake Collection™",
    "play_count": 26,
    "trophy_lists": [
     "NPWR09798_00",
@@ -1469,7 +1469,7 @@
    "category": "ps4_game",
    "concept_id": 227137,
    "first_played": "2018-05-26T14:53:07.520000Z",
-   "image": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA07994_00/3/i_a18be18308cdd01f80c58ef164210bb2b79bf344e67ec9cc125382e078826035/i/icon0_01.png",
+   "image": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA08006_00/2/i_37e7caa52315d9375638deaf621b24ebe415b397c88929cdf5737c214222072a/i/icon0.png",
    "last_played": "2018-06-16T14:26:13.420000Z",
    "minutes": 35,
    "name": "FIFA 18",
@@ -2379,10 +2379,10 @@
    "category": "ps5_native_game",
    "concept_id": 205354,
    "first_played": "2022-07-09T01:56:56.330000Z",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/gTUWTlvPHzxFJ2JAxtDyI2eS.png",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/B3Xbu6aW10scvc4SE7yXA1lZ.png",
    "last_played": "2026-08-30T22:28:44.270000Z",
    "minutes": 306,
-   "name": "UNCHARTED: Legacy of Thieves Collection",
+   "name": "UNCHARTED: Colección Legado de ladrones",
    "play_count": 9,
    "trophy_lists": [
     "NPWR26589_00"
@@ -34071,5 +34071,5 @@
    ]
   }
  },
- "updated": "2026-12-13T02:09:56Z"
+ "updated": "2026-12-13T05:22:36Z"
 }

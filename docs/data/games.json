@@ -10192,12 +10192,12 @@
     "id": "psn-played:CUSA00341_00",
     "family": "PlayStation",
     "platform": "PS4",
-    "name": "Uncharted: Legacy of Thieves Collection",
+    "name": "Uncharted: Colección Legado de ladrones",
     "minutes": 1264,
     "sessions": 14,
     "earned": null,
     "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/gTUWTlvPHzxFJ2JAxtDyI2eS.png",
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/B3Xbu6aW10scvc4SE7yXA1lZ.png",
     "modeled_hours": {
      "2016-05": 549.5,
      "2016-06": 393.3,
@@ -10243,12 +10243,12 @@
     "id": "psn-played:PPSA05389_00",
     "family": "PlayStation",
     "platform": "PS5",
-    "name": "Uncharted: Legacy of Thieves Collection",
+    "name": "Uncharted: Colección Legado de ladrones",
     "minutes": 306,
     "sessions": 9,
     "earned": null,
     "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/gTUWTlvPHzxFJ2JAxtDyI2eS.png",
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2000/B3Xbu6aW10scvc4SE7yXA1lZ.png",
     "release": "Uncharted: Legacy of Thieves Collection",
     "modeled_hours": {
      "2022-07": 98.5,
@@ -57553,7 +57553,7 @@
     "sessions": 2,
     "earned": null,
     "total": null,
-    "art": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA07994_00/3/i_a18be18308cdd01f80c58ef164210bb2b79bf344e67ec9cc125382e078826035/i/icon0_01.png",
+    "art": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA08006_00/2/i_37e7caa52315d9375638deaf621b24ebe415b397c88929cdf5737c214222072a/i/icon0.png",
     "modeled_hours": {
      "2018-05": 9.6,
      "2018-06": 25.4
