@@ -342,7 +342,7 @@
   ],
   [
    "psn:NPWR04537_00",
-   "psn-played:PPSA34056_00"
+   "psn:NPWR57004_00"
   ]
  ],
  "_timeline_always": "Rows the Timeline always shows, even with family play hidden, besides games on an awards list (Ronjan 2026-11-12: Mario Kart 8 + Deluxe). Any entry id in the row.",
@@ -384,5 +384,14 @@
   "pok-mon-let-s-go-eevee": "pok-mon-let-s-go-pikachu-eevee",
   "retro-bowl-retro-bowl-college": "retro-bowl",
   "ace-attorney-trilogy-hd": "phoenix-wright-ace-attorney-trilogy"
+ },
+ "_play_record_lists": "Play records Sony counts another game's time under without linking its trophy list. Each logged day's minutes go to the games with unlocks that day; days with none stay with the record's own game (Ronjan 2026-12-12: no fully clean way to separate, unlocks decide).",
+ "play_record_lists": {
+  "psn-played:PPSA34056_00": {
+   "lists": [
+    "psn:NPWR57645_00"
+   ],
+   "why": "Rayman Origins: Enhanced Edition (PS5) comes bundled with every edition of Rayman Legends Retold and isn't sold separately; Sony counts its play time under Retold's play record and doesn't link its trophy list there. 12/7/2026: Enhanced Edition trophies at 7:51pm, Retold's record +41 min, no Retold trophies."
+  }
  }
 }

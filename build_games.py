@@ -278,6 +278,20 @@ def modeled_last_day(first, end, pinned_end, modeled):
     return min(nxt.isoformat(), end)
 
 
+def logged_by_day():
+    """playtime_log.json as {entry id: {Eastern day: minutes}}. The daily refresh runs before dawn
+    Eastern, so a snapshot before 9am counts as the day before."""
+    logged = defaultdict(lambda: defaultdict(float))
+    for x in load("playtime_log.json") if (DATA / "playtime_log.json").exists() else []:
+        eid = {"steam": f"steam:{x['id']}", "psn": f"psn-played:{x['id']}"}.get(x["platform"])
+        if not eid or not x.get("minutes_delta"):
+            continue
+        t = datetime.fromisoformat(x["time"].replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York"))
+        day = (t.date() - timedelta(days=1) if t.hour < 9 else t.date()).isoformat()
+        logged[eid][day] += x["minutes_delta"]
+    return logged
+
+
 def entries_and_unlocks(cfg=None):
     """Every per-platform entry, keyed by a stable id, and every dated unlock."""
     cfg = cfg if cfg is not None else json.loads((HERE / "config" / "game_merges.json").read_text())
@@ -496,8 +510,21 @@ def entries_and_unlocks(cfg=None):
                                             + next(s["uuid"] for s in camera["shots"] if s["game"] == name)[:13].lower() + ".webp"}
 
     split_collections(entries, unlocks, cfg.get("collections", {}))
+    # Play records Sony also counts another game's play time under, with no link to its trophy list
+    # (config "play_record_lists": Rayman Origins: Enhanced Edition, bundled with Rayman Legends Retold on PS5,
+    # has its time on Retold's record)
+    extra = cfg.get("play_record_lists", {})
+    stale = sorted(set(extra) - {f"psn-played:{tid}" for tid in psn["played"]}
+                   | {c for v in extra.values() for c in v["lists"] if c not in entries})
+    if stale:
+        raise SystemExit(f"config/game_merges.json play_record_lists names entries that don't exist: {stale}")
+    day_logs = logged_by_day() if extra else {}
     for tid, p in psn["played"].items():
-        add_play_record(entries, links, f"psn-played:{tid}", p)
+        eid = f"psn-played:{tid}"
+        if eid in extra:
+            p = {**p, "trophy_lists": sorted(set(p.get("trophy_lists", []))
+                                             | {c.removeprefix("psn:") for c in extra[eid]["lists"]})}
+        add_play_record(entries, links, eid, p, day_logs.get(eid) if eid in extra else None)
     # Days seen on the phone while it was the controller for a console game (Jackbox): they go on
     # that console's copy (config/ios_games.json controller_days)
     ios_cfg = json.loads((HERE / "config" / "ios_games.json").read_text())
@@ -572,7 +599,7 @@ def allocate(minutes, sessions, parts, weight, source):
     return True
 
 
-def add_play_record(entries, links, eid, p):
+def add_play_record(entries, links, eid, p, day_log=None):
     """A PS4/PS5 play record (hours, sessions, first and last played) and Sony's link to its
     trophy lists. One game behind it: link it to that game. A collection of several games
     (Uncharted: The Nathan Drake Collection): share its hours across them by the days with
@@ -596,6 +623,23 @@ def add_play_record(entries, links, eid, p):
     first, last = (min(record["days"]), max(record["days"])) if record["days"] else (None, None)
     in_window = lambda e: len({d for d in e["days"] if first and first <= d <= last})
     comps = [entries[c] for c in parts]
+    # Every minute logged by day (config "play_record_lists"): each day's minutes go to the games
+    # with unlocks that day, evenly; a day with none goes to the record's own game (Ronjan 2026-12-12)
+    if day_log and round(sum(day_log.values())) == record["minutes"]:
+        own = [e for e in comps if word_key(e["name"]) == word_key(record["name"])] or comps
+        for d, m in day_log.items():
+            who = [e for e in comps if d in e["days"]] or own
+            for e in who:
+                e["minutes"] = (e.get("minutes") or 0) + m / len(who)
+        for e in comps:
+            if e.get("minutes"):
+                e["minutes"] = round(e["minutes"])
+        allocate(None, record["sessions"], comps, lambda e: e.get("minutes") or 0, record["name"])
+        for e in comps:
+            if e.get("minutes"):
+                e["estimated"] = True
+                e.setdefault("estimated_from", []).append(display(record["name"]))
+        return
     for weight in (in_window, lambda e: len(set(e["days"]))):
         if allocate(record["minutes"], record["sessions"], comps, weight, record["name"]):
             sole = [e for e in comps if weight(e)]
@@ -691,15 +735,7 @@ def build():
     # spreads the minutes from before the log (Ronjan 2026-11-18: 2 logged Balatro minutes had
     # moved "last played" to today and the model put ~8 h in the two weeks before it)
     log_start = "2026-10-28"
-    logged = defaultdict(lambda: defaultdict(float))
-    for x in load("playtime_log.json") if (DATA / "playtime_log.json").exists() else []:
-        eid = {"steam": f"steam:{x['id']}", "psn": f"psn-played:{x['id']}"}.get(x["platform"])
-        if not eid or not x.get("minutes_delta"):
-            continue
-        t = datetime.fromisoformat(x["time"].replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York"))
-        # The daily refresh runs before dawn Eastern: its minutes were played the day before
-        day = (t.date() - timedelta(days=1) if t.hour < 9 else t.date()).isoformat()
-        logged[eid][day] += x["minutes_delta"]
+    logged = logged_by_day()
     shares_cfg = cfg.get("hours_month_shares", {})
     baseline = json.loads((HERE / "config" / "log_baseline.json").read_text())["last_played"]
     for ids in rows.values():
