@@ -1,4 +1,4 @@
-"""Daily refresh of PlayStation, Steam, and Nintendo gameplay data into docs/data/.
+"""Daily refresh of PlayStation, Steam, Nintendo, and RetroAchievements gameplay data into docs/data/.
 
 Incremental: a game is refetched only when the platform says it changed since
 the last run (PSN trophy title lastUpdatedDateTime, Steam rtime_last_played).
@@ -10,9 +10,9 @@ exact minutes per game for the last 7 days; each run adds those days to
 nintendo_days.json, so play from tracking day one on has real dates.
 
 Secrets come from the environment (GitHub Actions secrets in CI):
-    PSN_NPSSO, STEAM_API_KEY, NINTENDO_SESSION_TOKEN
+    PSN_NPSSO, STEAM_API_KEY, NINTENDO_SESSION_TOKEN, RA_API_KEY
 Locally, missing variables fall back to the macOS Keychain entries
-psn-npsso, steam-api-key, and nintendo-session-token.
+psn-npsso, steam-api-key, nintendo-session-token, and retroachievements-api-key.
 
     python update.py            # both platforms
     python update.py psn        # one platform
@@ -27,6 +27,7 @@ import subprocess
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -37,6 +38,8 @@ TROPHY = "https://m.np.playstation.com/api/trophy/v1"
 GAMELIST = "https://m.np.playstation.com/api/gamelist/v2"
 STEAM = "https://api.steampowered.com"
 STEAM_ID = "76561198018644815"
+RA = "https://retroachievements.org"
+RA_USER = "ronjan"
 NOW = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
 
@@ -321,6 +324,75 @@ def steam_achievements(key, appid):
     return {"total": len(ach), "earned": earned}
 
 
+# ---------------------------------------------------------------- RetroAchievements
+
+def ra_get(name, key, **params):
+    """One Web API call. RetroAchievements refuses Python's default User-Agent (HTTP 403)."""
+    query = urllib.parse.urlencode({**params, "y": key})
+    req = urllib.request.Request(f"{RA}/API/API_{name}.php?{query}", headers={"User-Agent": "fakeronjan-gameplay-tracking/1.0"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = json.load(r)
+            time.sleep(0.5)
+            return data
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 2:
+                raise
+            time.sleep(5)
+
+
+def ra_time(s):
+    """RetroAchievements times are UTC, written "2026-12-13 00:51:42"."""
+    return s.replace(" ", "T") + "Z" if s else None
+
+
+def update_retroachievements(log):
+    """Every game with progress, and its earned achievements (softcore and hardcore). A game's
+    achievements are refetched only when its latest unlock or play time changed."""
+    key = secret("RA_API_KEY", "retroachievements-api-key")
+    old = load("retroachievements.json", {"games": {}})
+    progress, offset = [], 0
+    while True:
+        page = ra_get("GetUserCompletionProgress", key, u=RA_USER, c=500, o=offset)
+        progress += page.get("Results", [])
+        offset += 500
+        if offset >= page.get("Total", 0):
+            break
+    recent = {str(g["GameID"]): g for g in ra_get("GetUserRecentlyPlayedGames", key, u=RA_USER, c=50)}
+    games, refetched = {}, 0
+    for p in progress:
+        gid = str(p["GameID"])
+        prev = old["games"].get(gid, {})
+        last_played = ra_time(recent[gid]["LastPlayed"]) if gid in recent else prev.get("last_played")
+        if prev and prev.get("last_award") == p.get("MostRecentAwardedDate") and prev.get("last_played") == last_played:
+            games[gid] = prev
+            continue
+        d = ra_get("GetGameInfoAndUserProgress", key, g=gid, u=RA_USER)
+        refetched += 1
+        players = d.get("NumDistinctPlayers") or 0
+        earned = []
+        for a in d.get("Achievements", {}).values():
+            when = a.get("DateEarned") or a.get("DateEarnedHardcore")
+            if not when:
+                continue
+            earned.append({"id": str(a["ID"]), "name": a["Title"], "detail": a["Description"], "earned": ra_time(when),
+                           "hardcore": bool(a.get("DateEarnedHardcore")),
+                           "rarity": round(100 * a["NumAwarded"] / players, 1) if players else None,
+                           "icon": f"https://media.retroachievements.org/Badge/{a['BadgeName']}.png"})
+        earned.sort(key=lambda a: (a["earned"], a["id"]))
+        game = {"name": d["Title"], "console": d["ConsoleName"], "total": d.get("NumAchievements"),
+                "minutes": round((d.get("UserTotalPlaytime") or 0) / 60) or None,  # the API gives seconds
+                "last_played": last_played, "last_award": p.get("MostRecentAwardedDate"),
+                "art": f"{RA}{d['ImageBoxArt']}" if d.get("ImageBoxArt") else None,
+                "icon": f"https://media.retroachievements.org{d['ImageIcon']}" if d.get("ImageIcon") else None,
+                "earned": earned}
+        log_playtime(log, "ra", gid, game["name"], prev.get("minutes") or 0 if old["games"] else None, game["minutes"] or 0)
+        games[gid] = game
+    save("retroachievements.json", {"updated": NOW, "games": games})
+    print(f"retroachievements: {len(games)} games ({refetched} refetched)")
+
+
 def main():
     args = sys.argv[1:]
     if args[:1] == ["--seed-psn"]:
@@ -329,10 +401,11 @@ def main():
     if args[:1] == ["--seed-nintendo"]:
         nintendo_save(json.loads(Path(args[1]).read_text()), [])
         return
-    platforms = args or ["psn", "steam", "nintendo"]
+    platforms = args or ["psn", "steam", "nintendo", "retroachievements"]
     log = load("playtime_log.json", [])
     failed = []
-    for name, fn in (("psn", update_psn), ("steam", update_steam), ("nintendo", update_nintendo)):
+    for name, fn in (("psn", update_psn), ("steam", update_steam), ("nintendo", update_nintendo),
+                     ("retroachievements", update_retroachievements)):
         if name not in platforms:
             continue
         try:

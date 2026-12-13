@@ -1,0 +1,1115 @@
+{
+ "games": {
+  "1446": {
+   "art": "https://retroachievements.org/Images/013238.png",
+   "console": "NES/Famicom",
+   "earned": [
+    {
+     "detail": "Find and collect a Magic Mushroom",
+     "earned": "2022-12-11T03:13:01Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321909.png",
+     "id": "3159",
+     "name": "Shroooooms...",
+     "rarity": 98.6
+    },
+    {
+     "detail": "Collect the hidden 1-up on World 1-1",
+     "earned": "2022-12-11T03:13:12Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321959.png",
+     "id": "39680",
+     "name": "Fancy Mushrooms Picker I",
+     "rarity": 38.6
+    },
+    {
+     "detail": "Get 4 lives",
+     "earned": "2022-12-11T03:13:13Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321912.png",
+     "id": "27180",
+     "name": "1-Up",
+     "rarity": 50.9
+    },
+    {
+     "detail": "Find and collect a Fire Flower",
+     "earned": "2022-12-11T03:13:19Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321910.png",
+     "id": "3158",
+     "name": "Now You're Playing With Fire!",
+     "rarity": 84.8
+    },
+    {
+     "detail": "Find and collect a Starman",
+     "earned": "2022-12-11T03:13:27Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321911.png",
+     "id": "3223",
+     "name": "I'm a Super Star!",
+     "rarity": 65.8
+    },
+    {
+     "detail": "Earn a 5000 Point Bonus by touching the top of the flagpole",
+     "earned": "2022-12-11T03:13:41Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/386431.png",
+     "id": "3250",
+     "name": "Top of the Flagpole",
+     "rarity": 66.1
+    },
+    {
+     "detail": "Discover a secret in World 1-2",
+     "earned": "2022-12-11T03:14:24Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321926.png",
+     "id": "3220",
+     "name": "I Know a Shortcut!",
+     "rarity": 58.7
+    },
+    {
+     "detail": "Enter the Warp Zone on the surface of World 4-2",
+     "earned": "2022-12-11T03:16:34Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321928.png",
+     "id": "27179",
+     "name": "Emergency Exit from Underground",
+     "rarity": 22.6
+    },
+    {
+     "detail": "Collect 50 Coins",
+     "earned": "2022-12-11T03:17:02Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/386432.png",
+     "id": "3152",
+     "name": "If I Were a Rich Man",
+     "rarity": 62.6
+    },
+    {
+     "detail": "Knock out 15 enemies in a row using the effect of a Starman",
+     "earned": "2022-12-11T03:17:50Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321931.png",
+     "id": "40392",
+     "name": "Super Star Bros. Brawl",
+     "rarity": 10.6
+    },
+    {
+     "detail": "Collect the hidden 1-up on World 8-2",
+     "earned": "2022-12-11T03:18:39Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321968.png",
+     "id": "39689",
+     "name": "Fancy Mushrooms Picker X",
+     "rarity": 15.6
+    },
+    {
+     "detail": "Finish a level with lots of fireworks",
+     "earned": "2022-12-11T03:21:11Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321915.png",
+     "id": "3251",
+     "name": "Celebrate in Style",
+     "rarity": 63.3
+    },
+    {
+     "detail": "Enter a water level",
+     "earned": "2022-12-11T03:22:35Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321917.png",
+     "id": "3254",
+     "name": "Going for a Dip",
+     "rarity": 40.2
+    },
+    {
+     "detail": "Solve the maze in World 8-4",
+     "earned": "2022-12-11T03:23:04Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321919.png",
+     "id": "3316",
+     "name": "Labyrinth Master",
+     "rarity": 15.6
+    },
+    {
+     "detail": "Defeat the real Bowser with fireballs",
+     "earned": "2022-12-11T03:23:08Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321945.png",
+     "id": "40399",
+     "name": "Toasty!",
+     "rarity": 7.9
+    },
+    {
+     "detail": "Complete World 8 while not losing a life",
+     "earned": "2022-12-11T03:23:12Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321978.png",
+     "id": "3387",
+     "name": "Master Plumber VIII",
+     "rarity": 9.8
+    },
+    {
+     "detail": "Rescue the Princess without losing a life",
+     "earned": "2022-12-11T03:23:13Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321955.png",
+     "id": "137555",
+     "name": "Starman Challenge",
+     "rarity": 6.6
+    },
+    {
+     "detail": "Rescue the Princess",
+     "earned": "2022-12-11T03:23:14Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/321920.png",
+     "id": "3317",
+     "name": "Saved the Girl",
+     "rarity": 15.2
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/126543.png",
+   "last_award": "2022-12-11T03:23:14+00:00",
+   "last_played": "2025-04-23T19:12:51Z",
+   "minutes": 12,
+   "name": "Super Mario Bros.",
+   "total": 76
+  },
+  "1458": {
+   "art": "https://retroachievements.org/Images/011643.png",
+   "console": "NES/Famicom",
+   "earned": [
+    {
+     "detail": "Complete Stage 1 without losing a life",
+     "earned": "2022-12-01T03:05:45Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/531119.png",
+     "id": "39639",
+     "name": "Deathless Dark Knight I",
+     "rarity": 48.4
+    },
+    {
+     "detail": "Score over 25,000 points",
+     "earned": "2022-12-01T03:05:46Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/531092.png",
+     "id": "29309",
+     "name": "Bruce's Beginner Earnings",
+     "rarity": 86.2
+    },
+    {
+     "detail": "Complete Stage 1",
+     "earned": "2022-12-01T03:05:47Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/531098.png",
+     "id": "7968",
+     "name": "Gotham City",
+     "rarity": 82.3
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/039041.png",
+   "last_award": "2022-12-01T03:05:47+00:00",
+   "last_played": "2022-12-01T03:05:47Z",
+   "minutes": null,
+   "name": "Batman: The Video Game",
+   "total": 41
+  },
+  "1489": {
+   "art": "https://retroachievements.org/Images/012758.png",
+   "console": "NES/Famicom",
+   "earned": [
+    {
+     "detail": "Take down your opponent with an uppercut after they get up from the count of 1",
+     "earned": "2022-12-11T22:33:49Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/249230.png",
+     "id": "87962",
+     "name": "One and Done",
+     "rarity": 54.3
+    },
+    {
+     "detail": "TKO Glass Joe",
+     "earned": "2022-12-11T22:33:50Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/249203.png",
+     "id": "9257",
+     "name": "Playing with Broken Glass",
+     "rarity": 90.5
+    },
+    {
+     "detail": "TKO Von Kaiser",
+     "earned": "2022-12-11T22:35:01Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/249205.png",
+     "id": "8206",
+     "name": "Kaiser Mac",
+     "rarity": 78.4
+    },
+    {
+     "detail": "TKO Piston Honda",
+     "earned": "2022-12-11T22:36:44Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/249207.png",
+     "id": "8282",
+     "name": "Ready Set Clobber",
+     "rarity": 65.8
+    },
+    {
+     "detail": "KO Don Flamenco",
+     "earned": "2022-12-11T22:38:31Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/249210.png",
+     "id": "8285",
+     "name": "Whack The Don",
+     "rarity": 31.3
+    },
+    {
+     "detail": "KO King Hippo",
+     "earned": "2022-12-11T22:39:46Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/249211.png",
+     "id": "8286",
+     "name": "Dethroned",
+     "rarity": 57.9
+    },
+    {
+     "detail": "TKO Great Tiger",
+     "earned": "2022-12-11T22:41:32Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/249212.png",
+     "id": "8288",
+     "name": "King of the Jungle",
+     "rarity": 49.1
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/112224.png",
+   "last_award": "2022-12-11T22:41:32+00:00",
+   "last_played": "2022-12-11T22:41:32Z",
+   "minutes": 9,
+   "name": "Mike Tyson's Punch-Out!!",
+   "total": 28
+  },
+  "1995": {
+   "art": "https://retroachievements.org/Images/120292.png",
+   "console": "NES/Famicom",
+   "earned": [
+    {
+     "detail": "Use a Super Leaf",
+     "earned": "2025-05-04T12:58:38Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/143635.png",
+     "id": "4126",
+     "name": "Prepare For Take-Off",
+     "rarity": 98.5
+    },
+    {
+     "detail": "Find a way behind the props",
+     "earned": "2025-05-04T13:01:34Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/143641.png",
+     "id": "4203",
+     "name": "Backstage",
+     "rarity": 32.7
+    },
+    {
+     "detail": "Earn a 1-Up with coins",
+     "earned": "2025-05-04T13:03:29Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/143650.png",
+     "id": "4279",
+     "name": "Cashing In",
+     "rarity": 38.1
+    },
+    {
+     "detail": "Match three star cards",
+     "earned": "2025-05-04T13:04:11Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/143645.png",
+     "id": "4132",
+     "name": "Star Lives, Star Bright",
+     "rarity": 28.0
+    },
+    {
+     "detail": "Use a Fire Flower",
+     "earned": "2025-05-04T13:06:45Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/143636.png",
+     "id": "4127",
+     "name": "All Fired Up",
+     "rarity": 50.1
+    },
+    {
+     "detail": "Defeat Larry Koopa and complete Grass Land",
+     "earned": "2025-05-04T13:08:05Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/638533.png",
+     "id": "4209",
+     "name": "Grass Land",
+     "rarity": 41.8
+    },
+    {
+     "detail": "Discover the Warp Zone",
+     "earned": "2025-05-04T13:08:14Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/143642.png",
+     "id": "4204",
+     "name": "Warp Zone",
+     "rarity": 22.9
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/126546.png",
+   "last_award": "2025-05-04T13:08:14+00:00",
+   "last_played": "2025-05-04T13:10:48Z",
+   "minutes": 12,
+   "name": "Super Mario Bros. 3",
+   "total": 89
+  },
+  "2016": {
+   "art": "https://retroachievements.org/Images/013119.png",
+   "console": "NES/Famicom",
+   "earned": [
+    {
+     "detail": "Eat a slice of pizza",
+     "earned": "2025-05-04T15:00:25Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/544484.png",
+     "id": "12287",
+     "name": "Forced Regime",
+     "rarity": 98.8
+    },
+    {
+     "detail": "Beat Area 1",
+     "earned": "2025-05-04T15:03:16Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/544474.png",
+     "id": "12184",
+     "name": "Sewer Champ",
+     "rarity": 45.9
+    },
+    {
+     "detail": "Eat half a pizza",
+     "earned": "2025-05-04T15:04:07Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/544485.png",
+     "id": "12289",
+     "name": "Another Piece",
+     "rarity": 41.3
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/104331.png",
+   "last_award": "2025-05-04T15:04:07+00:00",
+   "last_played": "2025-05-04T15:05:34Z",
+   "minutes": 6,
+   "name": "Teenage Mutant Ninja Turtles",
+   "total": 24
+  },
+  "232": {
+   "art": "https://retroachievements.org/Images/053513.png",
+   "console": "SNES/Super Famicom",
+   "earned": [
+    {
+     "detail": "Initiate a boost at the start of a race in GP or Time Trial",
+     "earned": "2025-05-04T15:46:49Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/272739.png",
+     "id": "4173",
+     "name": "Quick Start",
+     "rarity": 31.9
+    },
+    {
+     "detail": "Win a race without hitting anything or anyone",
+     "earned": "2025-05-04T15:48:05Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/272709.png",
+     "id": "4154",
+     "name": "Cautious Driver",
+     "rarity": 42.6
+    },
+    {
+     "detail": "Use the shortcut on Ghost Valley 1 in GP Mode",
+     "earned": "2025-05-04T15:51:20Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/272721.png",
+     "id": "4160",
+     "name": "Ghost Valley 1 Shortcut",
+     "rarity": 29.5
+    },
+    {
+     "detail": "Finish a race when all of your opponents have over one lap remaining",
+     "earned": "2025-05-04T15:54:42Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/272737.png",
+     "id": "4153",
+     "name": "No Mercy",
+     "rarity": 9.0
+    },
+    {
+     "detail": "Get 1st in every race on the 50cc or higher Mushroom Cup",
+     "earned": "2025-05-04T15:58:39Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/272735.png",
+     "id": "2286",
+     "name": "Mushroom Cup 50cc Flawless",
+     "rarity": 59.5
+    },
+    {
+     "detail": "Win the Mushroom Cup on 50cc or higher",
+     "earned": "2025-05-04T15:58:45Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/272736.png",
+     "id": "4192",
+     "name": "Mushroom Cup 50cc Gold",
+     "rarity": 84.1
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/069326.png",
+   "last_award": "2025-05-04T15:58:45+00:00",
+   "last_played": "2025-05-04T15:58:56Z",
+   "minutes": 12,
+   "name": "Super Mario Kart",
+   "total": 47
+  },
+  "337": {
+   "art": "https://retroachievements.org/Images/060824.png",
+   "console": "SNES/Super Famicom",
+   "earned": [
+    {
+     "detail": "Collect all of the Red and Green Balloons in Jungle Hijinxs",
+     "earned": "2022-12-11T01:50:07Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/210119.png",
+     "id": "189354",
+     "name": "Starting with the Basics",
+     "rarity": 10.3
+    },
+    {
+     "detail": "Collect all four KONG letters in a level",
+     "earned": "2022-12-11T01:50:14Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123740.png",
+     "id": "947",
+     "name": "You Can Spell!",
+     "rarity": 97.2
+    },
+    {
+     "detail": "Collect 99 bananas",
+     "earned": "2022-12-11T01:51:01Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123739.png",
+     "id": "945",
+     "name": "Tally Me Bananas",
+     "rarity": 86.5
+    },
+    {
+     "detail": "Use all four shortcut barrels in Barrel Cannon Canyon",
+     "earned": "2022-12-11T01:56:36Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/210098.png",
+     "id": "189333",
+     "name": "Always on Top",
+     "rarity": 7.7
+    },
+    {
+     "detail": "Collect every KONG letter in every level of Kongo Jungle in a single session",
+     "earned": "2022-12-11T01:56:48Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/128389.png",
+     "id": "115613",
+     "name": "A KONG's Natural Habitat",
+     "rarity": 29.4
+    },
+    {
+     "detail": "Complete every level in Kongo Jungle",
+     "earned": "2022-12-11T01:57:19Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/208365.png",
+     "id": "946",
+     "name": "Monkeys Are Not Donkeys",
+     "rarity": 52.2
+    },
+    {
+     "detail": "Defeat Very Gnawty without being harmed",
+     "earned": "2022-12-11T01:57:20Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123746.png",
+     "id": "2510",
+     "name": "Very Gnawty Timeout",
+     "rarity": 45.0
+    },
+    {
+     "detail": "Complete every level in Monkey Mines",
+     "earned": "2022-12-11T02:03:06Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123732.png",
+     "id": "948",
+     "name": "Tally Ho, Kongs!",
+     "rarity": 35.9
+    },
+    {
+     "detail": "Complete every level in Vine Valley",
+     "earned": "2022-12-11T02:13:48Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123733.png",
+     "id": "949",
+     "name": "Camping with the Kongs",
+     "rarity": 27.1
+    },
+    {
+     "detail": "Defeat Queen Bee without being harmed",
+     "earned": "2022-12-11T02:13:49Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123748.png",
+     "id": "2512",
+     "name": "Queen Bee Dethroned",
+     "rarity": 21.3
+    },
+    {
+     "detail": "Use the shortcut barrel in Snow Barrel Blast",
+     "earned": "2022-12-11T02:19:01Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/210099.png",
+     "id": "189334",
+     "name": "There Are No Accidents",
+     "rarity": 14.2
+    },
+    {
+     "detail": "Collect the Blue Balloon at the end of Snow Barrel Blast",
+     "earned": "2022-12-11T02:23:23Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/210126.png",
+     "id": "189361",
+     "name": "A Very Fast Blast",
+     "rarity": 4.6
+    },
+    {
+     "detail": "Finish Torchlight Trouble without Squawks",
+     "earned": "2022-12-11T02:48:35Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/210127.png",
+     "id": "189362",
+     "name": "Torchlight Trauma",
+     "rarity": 6.0
+    },
+    {
+     "detail": "Complete every level in Gorilla Glacier",
+     "earned": "2022-12-11T02:53:15Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123734.png",
+     "id": "950",
+     "name": "Monkeys on Ice!",
+     "rarity": 21.8
+    },
+    {
+     "detail": "Defeat Really Gnawty without being harmed",
+     "earned": "2022-12-11T02:53:17Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123749.png",
+     "id": "2513",
+     "name": "Really Gnawty No More",
+     "rarity": 17.1
+    },
+    {
+     "detail": "In Oil Drum Alley, complete a Bonus Room... inside another Bonus Room!",
+     "earned": "2022-12-11T02:55:03Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/210110.png",
+     "id": "189345",
+     "name": "Move the Bonus to the Bonus",
+     "rarity": 5.8
+    },
+    {
+     "detail": "Complete Oil Drum Alley while riding Rambi",
+     "earned": "2022-12-11T03:00:10Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123762.png",
+     "id": "37493",
+     "name": "Blazing Saddles",
+     "rarity": 7.3
+    },
+    {
+     "detail": "Complete every level in Kremkroc Industries Inc.",
+     "earned": "2022-12-11T22:06:30Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123735.png",
+     "id": "952",
+     "name": "Donkey Kroc Country",
+     "rarity": 19.0
+    },
+    {
+     "detail": "Obtain an extra life in Misty Mine by defeating 8 enemies in a row with a single jump",
+     "earned": "2022-12-11T22:14:03Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/210112.png",
+     "id": "189347",
+     "name": "JumpMonkey",
+     "rarity": 6.1
+    },
+    {
+     "detail": "Reach 50% completion",
+     "earned": "2022-12-11T22:19:11Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123759.png",
+     "id": "967",
+     "name": "I Can See the End",
+     "rarity": 16.2
+    },
+    {
+     "detail": "Complete every level in Chimp Caverns",
+     "earned": "2022-12-11T22:22:48Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123736.png",
+     "id": "958",
+     "name": "Trek Through the Final World",
+     "rarity": 18.0
+    },
+    {
+     "detail": "Defeat Master Necky Snr. without being harmed",
+     "earned": "2022-12-11T22:22:49Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123751.png",
+     "id": "2515",
+     "name": "Master Necky Snr. Retired",
+     "rarity": 13.3
+    },
+    {
+     "detail": "Reclaim your banana hoard and beat the game!",
+     "earned": "2022-12-11T22:25:24Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/123737.png",
+     "id": "953",
+     "name": "No More Monkey Business",
+     "rarity": 17.6
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/113279.png",
+   "last_award": "2022-12-11T22:25:24+00:00",
+   "last_played": "2022-12-11T22:25:24Z",
+   "minutes": 97,
+   "name": "Donkey Kong Country",
+   "total": 71
+  },
+  "355": {
+   "art": "https://retroachievements.org/Images/022504.png",
+   "console": "SNES/Super Famicom",
+   "earned": [
+    {
+     "detail": "Obtain the Lamp from the cell block.",
+     "earned": "2025-06-08T12:54:32Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/129304.png",
+     "id": "943",
+     "name": "Illuminating",
+     "rarity": 78.2
+    },
+    {
+     "detail": "Obtain the Fighter's Sword and Shield.",
+     "earned": "2025-06-08T12:55:11Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/129299.png",
+     "id": "944",
+     "name": "Fighter",
+     "rarity": 87.8
+    },
+    {
+     "detail": "Take the princess to the safety of the sanctuary.",
+     "earned": "2025-06-08T13:04:01Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/129270.png",
+     "id": "2192",
+     "name": "Sanctuary",
+     "rarity": 64.3
+    },
+    {
+     "detail": "Open all treasure chests in the Eastern Palace.",
+     "earned": "2026-12-12T23:35:39Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/345915.png",
+     "id": "312935",
+     "name": "All Quiet on the Eastern Front",
+     "rarity": 24.3
+    },
+    {
+     "detail": "Defeat all the Armos Knights in the Eastern Palace without being harmed.",
+     "earned": "2026-12-12T23:39:09Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/129287.png",
+     "id": "2285",
+     "name": "Bested Armos Knights",
+     "rarity": 17.1
+    },
+    {
+     "detail": "Acquire the Pendant of Courage.",
+     "earned": "2026-12-12T23:39:09Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/129271.png",
+     "id": "980",
+     "name": "Pendant of Courage",
+     "rarity": 45.0
+    },
+    {
+     "detail": "Acquire some Bombs.",
+     "earned": "2026-12-12T23:40:27Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/129305.png",
+     "id": "970",
+     "name": "Bombs",
+     "rarity": 57.3
+    },
+    {
+     "detail": "Obtain the Book of Mudora.",
+     "earned": "2026-12-12T23:44:02Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/129310.png",
+     "id": "2288",
+     "name": "Book of Prayer",
+     "rarity": 40.6
+    },
+    {
+     "detail": "Catch the running man in Kakariko village.",
+     "earned": "2026-12-12T23:45:52Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/346215.png",
+     "id": "313069",
+     "name": "Lightning Link",
+     "rarity": 14.0
+    },
+    {
+     "detail": "Acquire a Magic Bottle.",
+     "earned": "2026-12-12T23:46:11Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/355813.png",
+     "id": "973",
+     "name": "Bottle",
+     "rarity": 51.5
+    },
+    {
+     "detail": "Obtain the Bug Catching Net.",
+     "earned": "2026-12-12T23:46:52Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/129308.png",
+     "id": "976",
+     "name": "Bug Catcher",
+     "rarity": 45.0
+    },
+    {
+     "detail": "Sell a fish to a merchant.",
+     "earned": "2026-12-13T00:01:14Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/356500.png",
+     "id": "319718",
+     "name": "A Fishy Exchange",
+     "rarity": 9.8
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/165392.png",
+   "last_award": "2026-12-13T00:01:14+00:00",
+   "last_played": "2026-12-13T00:01:14Z",
+   "minutes": 48,
+   "name": "The Legend of Zelda: A Link to the Past",
+   "total": 109
+  },
+  "502": {
+   "art": "https://retroachievements.org/Images/069075.png",
+   "console": "SNES/Super Famicom",
+   "earned": [
+    {
+     "detail": "Crash into a large obstacle at high speed.",
+     "earned": "2025-05-04T15:34:48Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/45956.png",
+     "id": "45200",
+     "name": "Ouch!",
+     "rarity": 62.5
+    },
+    {
+     "detail": "Win the Las Vegas race.",
+     "earned": "2025-05-04T15:34:49Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/45868.png",
+     "id": "1108",
+     "name": "Las Vegas",
+     "rarity": 54.2
+    },
+    {
+     "detail": "Win the Los Angeles race.",
+     "earned": "2025-05-04T15:37:20Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/45869.png",
+     "id": "45150",
+     "name": "Los Angeles",
+     "rarity": 51.5
+    },
+    {
+     "detail": "Win the New York race.",
+     "earned": "2025-05-04T15:39:46Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/45870.png",
+     "id": "45151",
+     "name": "New York",
+     "rarity": 48.1
+    },
+    {
+     "detail": "Win the San Francisco race.",
+     "earned": "2025-05-04T15:43:34Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/45871.png",
+     "id": "1101",
+     "name": "San Francisco",
+     "rarity": 43.0
+    },
+    {
+     "detail": "Get 1st place in the world rankings in the USA cup.",
+     "earned": "2025-05-04T15:43:57Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/329250.png",
+     "id": "296586",
+     "name": "Won the USA Cup",
+     "rarity": 30.0
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/129342.png",
+   "last_award": "2025-05-04T15:43:57+00:00",
+   "last_played": "2025-05-04T15:44:18Z",
+   "minutes": 12,
+   "name": "Top Gear",
+   "total": 60
+  },
+  "504": {
+   "art": "https://retroachievements.org/Images/024327.png",
+   "console": "Game Boy",
+   "earned": [
+    {
+     "detail": "Grab a mushroom",
+     "earned": "2022-12-01T02:04:34Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/372931.png",
+     "id": "1144",
+     "name": "Mushroom Man",
+     "rarity": 99.2
+    },
+    {
+     "detail": "Grab a Superball Flower from an item box and obtain the Superball ability",
+     "earned": "2022-12-01T02:04:53Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/372932.png",
+     "id": "75397",
+     "name": "Weaponized Balls",
+     "rarity": 80.6
+    },
+    {
+     "detail": "Accumulate 20,000 points",
+     "earned": "2022-12-01T02:06:51Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/372909.png",
+     "id": "1145",
+     "name": "The Start of Something Big",
+     "rarity": 70.2
+    },
+    {
+     "detail": "Enter the bonus games in World 1-1 and World 1-2",
+     "earned": "2022-12-01T02:07:05Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/372916.png",
+     "id": "75403",
+     "name": "Birabuto Kingdom Bonus Seeker",
+     "rarity": 51.7
+    },
+    {
+     "detail": "Get 3 extra lives from the bonus game",
+     "earned": "2022-12-01T02:07:13Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/372907.png",
+     "id": "1232",
+     "name": "Mamma Mia!",
+     "rarity": 59.5
+    },
+    {
+     "detail": "Defeat King Totomesu with superballs",
+     "earned": "2022-12-01T02:08:47Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/372915.png",
+     "id": "75390",
+     "name": "Lion Tamer",
+     "rarity": 23.0
+    },
+    {
+     "detail": "Complete World 1",
+     "earned": "2022-12-01T02:09:13Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/372913.png",
+     "id": "1237",
+     "name": "The Sphinx's Riddle",
+     "rarity": 54.9
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/143292.png",
+   "last_award": "2022-12-01T02:09:13+00:00",
+   "last_played": "2022-12-01T02:09:13Z",
+   "minutes": 5,
+   "name": "Super Mario Land",
+   "total": 34
+  },
+  "508": {
+   "art": "https://retroachievements.org/Images/068392.png",
+   "console": "Game Boy",
+   "earned": [
+    {
+     "detail": "Score 20,000 points in Game Type A",
+     "earned": "2025-04-23T19:20:18Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/487249.png",
+     "id": "46824",
+     "name": "Tetris Newbie",
+     "rarity": 83.3
+    },
+    {
+     "detail": "Clear 50 lines in Game Type A",
+     "earned": "2025-04-23T19:20:30Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/487253.png",
+     "id": "46828",
+     "name": "Line 'Em Up",
+     "rarity": 96.2
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/109629.png",
+   "last_award": "2025-04-23T19:20:30+00:00",
+   "last_played": "2025-04-23T19:25:07Z",
+   "minutes": 10,
+   "name": "Tetris",
+   "total": 13
+  },
+  "534": {
+   "art": "https://retroachievements.org/Images/096231.png",
+   "console": "Game Boy Advance",
+   "earned": [
+    {
+     "detail": "Obtain the Morph Ball ability",
+     "earned": "2026-12-13T00:32:34Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/727094.png",
+     "id": "5760",
+     "name": "Keep On Rollin'",
+     "rarity": 93.3
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/093574.png",
+   "last_award": "2026-12-13T00:32:34+00:00",
+   "last_played": "2026-12-13T00:32:34Z",
+   "minutes": 1,
+   "name": "Metroid: Zero Mission",
+   "total": 55
+  },
+  "815": {
+   "art": "https://retroachievements.org/Images/000166.png",
+   "console": "SNES/Super Famicom",
+   "earned": [
+    {
+     "detail": "Defeat Lakitu and clear Stage 1 of Vs. mode",
+     "earned": "2022-12-01T02:40:06Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/03357.png",
+     "id": "2898",
+     "name": "Off to a Spiny Start",
+     "rarity": 59.8
+    },
+    {
+     "detail": "Defeat Bumpty and clear Stage 2 of Vs. mode",
+     "earned": "2022-12-01T02:41:04Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/03359.png",
+     "id": "2900",
+     "name": "Blubber Yoshi Buddy Bumper",
+     "rarity": 56.8
+    },
+    {
+     "detail": "Defeat Poochy and clear Stage 3 of Vs. mode",
+     "earned": "2022-12-01T02:43:18Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/03360.png",
+     "id": "2902",
+     "name": "Here, Fetch These Blocks!",
+     "rarity": 54.1
+    },
+    {
+     "detail": "Defeat Flying Wiggler and clear Stage 4 of Vs. mode",
+     "earned": "2022-12-01T02:45:03Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/03363.png",
+     "id": "2904",
+     "name": "Butterfly Strokes",
+     "rarity": 52.4
+    },
+    {
+     "detail": "Defeat Froggy and clear Stage 5 of Vs. mode",
+     "earned": "2022-12-01T02:46:06Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/03365.png",
+     "id": "2906",
+     "name": "Gone Hopping Mad",
+     "rarity": 50.7
+    },
+    {
+     "detail": "Defeat Gargantua Blargg and clear Stage 6 of Vs. mode",
+     "earned": "2022-12-01T02:47:49Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/03367.png",
+     "id": "2908",
+     "name": "Don't Singe Your Eyebrows!",
+     "rarity": 49.4
+    },
+    {
+     "detail": "Defeat Lunge Fish and clear Stage 7 of Vs. mode",
+     "earned": "2022-12-01T02:48:59Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/03369.png",
+     "id": "2910",
+     "name": "We're Friends, Not Food",
+     "rarity": 47.8
+    },
+    {
+     "detail": "Defeat Raphael the Raven and clear Stage 8 of Vs. mode",
+     "earned": "2022-12-01T02:51:09Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/03371.png",
+     "id": "2912",
+     "name": "Raised Stakes in Space",
+     "rarity": 46.2
+    },
+    {
+     "detail": "Defeat Hookbill the Koopa and clear Stage 9 of Vs. mode",
+     "earned": "2022-12-01T02:53:00Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/03373.png",
+     "id": "2914",
+     "name": "Falling Shell Over Heels",
+     "rarity": 43.7
+    },
+    {
+     "detail": "Defeat Naval Piranha and clear Stage 10 of Vs. mode",
+     "earned": "2022-12-01T02:54:56Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/03375.png",
+     "id": "2916",
+     "name": "Liquid-Cooled Power Plant",
+     "rarity": 41.5
+    },
+    {
+     "detail": "Defeat Kamek and clear Stage 11 of Vs. mode on Normal difficulty or higher",
+     "earned": "2022-12-01T02:56:38Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/03377.png",
+     "id": "2918",
+     "name": "Wizard of Wickedness",
+     "rarity": 34.0
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/159348.png",
+   "last_award": "2022-12-01T02:56:38+00:00",
+   "last_played": "2025-05-04T15:32:34Z",
+   "minutes": 19,
+   "name": "Tetris Attack",
+   "total": 50
+  }
+ },
+ "updated": "2026-12-13T01:49:15Z"
+}

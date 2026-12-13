@@ -1980,8 +1980,8 @@
      "on": "3DS"
     },
     {
-     "id": "punch-out-featuring-mr-dream",
-     "name": "Punch-Out!! Featuring Mr. Dream",
+     "id": "mike-tyson-s-punch-out-punch-out-featuring-mr-dream",
+     "name": "Mike Tyson's Punch-Out!! + Punch-Out!! Featuring Mr. Dream",
      "img": null,
      "hours": 0.2,
      "est": false,
@@ -2445,8 +2445,8 @@
      "on": "Wii U"
     },
     {
-     "id": "punch-out-featuring-mr-dream",
-     "name": "Punch-Out!! Featuring Mr. Dream",
+     "id": "mike-tyson-s-punch-out-punch-out-featuring-mr-dream",
+     "name": "Mike Tyson's Punch-Out!! + Punch-Out!! Featuring Mr. Dream",
      "img": null,
      "hours": 0.5,
      "est": false,
@@ -2877,7 +2877,7 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-09-27"
+   "date": "2026-12-12"
   },
   "have": false,
   "on": null,
@@ -2886,7 +2886,7 @@
    "hours": 9,
    "est": false,
    "first": "2014-11-16",
-   "last": "2026-09-27",
+   "last": "2026-12-12",
    "top": "Metroid: Zero Mission",
    "top_id": "metroid-zero-mission",
    "rows": [
@@ -2897,9 +2897,9 @@
      "hours": 5.1,
      "est": false,
      "first": "2016-02-29",
-     "last": "2020-02-22",
+     "last": "2026-12-12",
      "family_play": false,
-     "on": "Wii U"
+     "on": "RetroAchievements, Wii U"
     },
     {
      "id": "mario-and-luigi-superstar-saga",
@@ -3024,12 +3024,12 @@
      "id": "super-mario-land",
      "name": "Super Mario Land",
      "img": null,
-     "hours": 0.1,
+     "hours": 0.2,
      "est": false,
      "first": "2013-07-20",
-     "last": "2014-11-07",
+     "last": "2022-11-30",
      "family_play": false,
-     "on": "3DS"
+     "on": "3DS, RetroAchievements"
     },
     {
      "id": "donkey-kong",
@@ -3082,16 +3082,16 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-10-29"
+   "date": "2026-12-12"
   },
   "have": false,
   "on": null,
   "elsewhere": {
    "games": 15,
-   "hours": 134,
+   "hours": 136,
    "est": false,
    "first": "2014-10-22",
-   "last": "2026-10-29",
+   "last": "2026-12-12",
    "top": "Switch Online SNES",
    "top_id": "switch-online-snes",
    "rows": [
@@ -3154,34 +3154,34 @@
      "id": "donkey-kong-country",
      "name": "Donkey Kong Country",
      "img": null,
-     "hours": 5.6,
+     "hours": 7.2,
      "est": false,
      "first": "2015-02-26",
-     "last": "2018-05-20",
+     "last": "2022-12-11",
      "family_play": false,
-     "on": "3DS, Wii U"
+     "on": "3DS, RetroAchievements, Wii U"
     },
     {
      "id": "the-legend-of-zelda-a-link-to-the-past",
      "name": "The Legend of Zelda: A Link to the Past",
      "img": null,
-     "hours": 3.8,
+     "hours": 4.6,
      "est": false,
      "first": "2015-03-18",
-     "last": "2018-02-23",
+     "last": "2026-12-12",
      "family_play": false,
-     "on": "3DS, Wii U"
+     "on": "3DS, RetroAchievements, Wii U"
     },
     {
      "id": "super-mario-kart",
      "name": "Super Mario Kart",
      "img": null,
-     "hours": 2.4,
+     "hours": 2.6,
      "est": false,
      "first": "2015-02-22",
-     "last": "2018-10-09",
+     "last": "2025-05-04",
      "family_play": false,
-     "on": "3DS, Wii U"
+     "on": "3DS, RetroAchievements, Wii U"
     },
     {
      "id": "donkey-kong-country-3-dixie-kong-s-double-trouble",
@@ -3313,23 +3313,34 @@
      "id": "super-mario-bros",
      "name": "Super Mario Bros.",
      "img": null,
-     "hours": 2.1,
+     "hours": 2.3,
      "est": false,
      "first": "2013-04-26",
-     "last": "2018-07-04",
+     "last": "2025-04-23",
      "family_play": false,
-     "on": "3DS, Wii U"
+     "on": "3DS, RetroAchievements, Wii U"
     },
     {
      "id": "super-mario-bros-3",
      "name": "Super Mario Bros. 3",
      "img": null,
-     "hours": 0.9,
+     "hours": 1.1,
      "est": false,
      "first": "2014-09-20",
-     "last": "2018-07-04",
+     "last": "2025-05-04",
      "family_play": false,
-     "on": "3DS, Wii U"
+     "on": "3DS, RetroAchievements, Wii U"
+    },
+    {
+     "id": "mike-tyson-s-punch-out-punch-out-featuring-mr-dream",
+     "name": "Mike Tyson's Punch-Out!! + Punch-Out!! Featuring Mr. Dream",
+     "img": null,
+     "hours": 0.8,
+     "est": false,
+     "first": "2014-09-20",
+     "last": "2022-12-11",
+     "family_play": false,
+     "on": "3DS, RetroAchievements, Wii U"
     },
     {
      "id": "mega-man-legacy-collection",
@@ -3341,17 +3352,6 @@
      "last": "2026-05-03",
      "family_play": false,
      "on": "3DS, PS4, Xbox"
-    },
-    {
-     "id": "punch-out-featuring-mr-dream",
-     "name": "Punch-Out!! Featuring Mr. Dream",
-     "img": null,
-     "hours": 0.7,
-     "est": false,
-     "first": "2014-09-20",
-     "last": "2016-08-20",
-     "family_play": false,
-     "on": "3DS, Wii U"
     },
     {
      "id": "contra-anniversary-collection",
@@ -3427,7 +3427,7 @@
   "have": true,
   "on": {
    "games": 83,
-   "hours": 1163,
+   "hours": 1160,
    "est": true,
    "first": "2022-07-08",
    "last": "2026-12-10",
@@ -3768,10 +3768,10 @@
      "id": "rayman-legends-retold",
      "name": "Rayman Legends Retold",
      "img": null,
-     "hours": 8.5,
-     "est": false,
+     "hours": 7.8,
+     "est": true,
      "first": "2026-12-04",
-     "last": "2026-12-07",
+     "last": "2026-12-06",
      "family_play": false,
      "on": "PS5"
     },
@@ -3948,17 +3948,6 @@
      "est": false,
      "first": "2026-03-27",
      "last": "2026-05-03",
-     "family_play": false,
-     "on": "PS5"
-    },
-    {
-     "id": "rayman-origins",
-     "name": "Rayman Origins",
-     "img": null,
-     "hours": 3.1,
-     "est": true,
-     "first": "2026-12-07",
-     "last": "2026-12-07",
      "family_play": false,
      "on": "PS5"
     },
@@ -4150,6 +4139,17 @@
      "on": "PS5"
     },
     {
+     "id": "rayman-origins",
+     "name": "Rayman Origins",
+     "img": null,
+     "hours": 0.7,
+     "est": true,
+     "first": "2026-12-07",
+     "last": "2026-12-07",
+     "family_play": false,
+     "on": "PS5"
+    },
+    {
      "id": "star-wars-outlaws",
      "name": "Star Wars Outlaws",
      "img": null,
@@ -4180,7 +4180,7 @@
      "first": "2023-10-22",
      "last": "2023-10-22",
      "family_play": false,
-     "on": "PS5, PS5,PSPC"
+     "on": "PS5"
     },
     {
      "id": "yooka-replaylee",
@@ -4323,7 +4323,7 @@
      "first": "2022-07-08",
      "last": "2022-07-08",
      "family_play": false,
-     "on": "PS5, PS5,PSPC"
+     "on": "PS5"
     },
     {
      "id": "nba-the-run",
@@ -6130,15 +6130,15 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2025-02-09"
+   "date": "2016-12-18"
   },
   "have": false,
   "on": {
-   "games": 23,
-   "hours": 127,
+   "games": 16,
+   "hours": 126,
    "est": true,
    "first": "2012-02-27",
-   "last": "2025-02-09",
+   "last": "2016-12-18",
    "top": "FIFA Football",
    "top_id": "fifa-football",
    "rows": [
@@ -6157,7 +6157,7 @@
      "id": "rayman-origins",
      "name": "Rayman Origins",
      "img": null,
-     "hours": 21.7,
+     "hours": 21.1,
      "est": true,
      "first": "2012-03-10",
      "last": "2016-04-19",
@@ -6317,83 +6317,6 @@
      "last": "2012-05-10",
      "family_play": false,
      "on": "Vita"
-    },
-    {
-     "id": "bastion",
-     "name": "Bastion",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2015-04-11",
-     "last": "2015-04-11",
-     "family_play": false,
-     "on": "Vita,PS4"
-    },
-    {
-     "id": "danganronpa-v3-killing-harmony",
-     "name": "Danganronpa V3: Killing Harmony",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2017-10-01",
-     "last": "2017-11-10",
-     "family_play": false,
-     "on": "Vita,PS4"
-    },
-    {
-     "id": "grim-fandango",
-     "name": "Grim Fandango Remastered",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2015-02-01",
-     "last": "2015-02-01",
-     "family_play": false,
-     "on": "Vita,PS4"
-    },
-    {
-     "id": "persona-5-dancing-in-starlight",
-     "name": "Persona 5: Dancing in Starlight",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2025-02-09",
-     "last": "2025-02-09",
-     "family_play": false,
-     "on": "Vita,PS4"
-    },
-    {
-     "id": "secret-of-mana",
-     "name": "Secret of Mana (2018)",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2021-06-08",
-     "last": "2021-06-08",
-     "family_play": false,
-     "on": "Vita,PS4"
-    },
-    {
-     "id": "steamworld-dig",
-     "name": "SteamWorld Dig",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2014-11-09",
-     "last": "2014-11-09",
-     "family_play": false,
-     "on": "Vita,PS4"
-    },
-    {
-     "id": "super-meat-boy",
-     "name": "Super Meat Boy",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2015-10-12",
-     "last": "2015-10-12",
-     "family_play": false,
-     "on": "Vita,PS4"
     }
    ],
    "family_play": false
@@ -6414,15 +6337,15 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2017-12-30"
+   "date": "2016-06-25"
   },
   "have": false,
   "on": {
-   "games": 80,
+   "games": 72,
    "hours": 642,
    "est": true,
    "first": "2008-09-27",
-   "last": "2017-12-30",
+   "last": "2016-06-25",
    "top": "Burnout Paradise",
    "top_id": "burnout-paradise",
    "rows": [
@@ -6474,7 +6397,7 @@
      "id": "rayman-origins",
      "name": "Rayman Origins",
      "img": null,
-     "hours": 24.8,
+     "hours": 24.1,
      "est": true,
      "first": "2012-08-07",
      "last": "2012-12-16",
@@ -7170,9 +7093,9 @@
      "hours": 0.8,
      "est": true,
      "first": "2012-10-13",
-     "last": "2015-01-04",
+     "last": "2012-10-13",
      "family_play": false,
-     "on": "PS3,Vita, PS3,Vita,PS4"
+     "on": "PS3,Vita"
     },
     {
      "id": "the-wolf-among-us",
@@ -7208,50 +7131,6 @@
      "on": "PS3"
     },
     {
-     "id": "amplitude",
-     "name": "Amplitude",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2016-01-09",
-     "last": "2016-01-09",
-     "family_play": false,
-     "on": "PS3,PS4"
-    },
-    {
-     "id": "destiny",
-     "name": "Destiny",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2014-09-09",
-     "last": "2014-09-10",
-     "family_play": false,
-     "on": "PS3,PS4"
-    },
-    {
-     "id": "fez",
-     "name": "Fez",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2014-03-26",
-     "last": "2014-03-29",
-     "family_play": false,
-     "on": "PS3,Vita,PS4"
-    },
-    {
-     "id": "oddworld-new-n-tasty",
-     "name": "Oddworld: New 'n' Tasty",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2014-07-26",
-     "last": "2014-07-26",
-     "family_play": false,
-     "on": "PS3,Vita,PS4"
-    },
-    {
      "id": "okami-hd",
      "name": "Okami HD",
      "img": null,
@@ -7261,50 +7140,6 @@
      "last": "2012-11-10",
      "family_play": false,
      "on": "PS3,PS4"
-    },
-    {
-     "id": "persona-5-royal",
-     "name": "Persona 5 + Royal",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2017-12-26",
-     "last": "2017-12-30",
-     "family_play": false,
-     "on": "PS3,PS4"
-    },
-    {
-     "id": "shovel-knight-treasure-trove",
-     "name": "Shovel Knight: Treasure Trove",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2015-05-17",
-     "last": "2016-05-11",
-     "family_play": false,
-     "on": "PS3,Vita,PS4"
-    },
-    {
-     "id": "super-mega-baseball",
-     "name": "Super Mega Baseball",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2015-01-13",
-     "last": "2015-01-30",
-     "family_play": false,
-     "on": "PS3,PS4"
-    },
-    {
-     "id": "velocity-2x",
-     "name": "Velocity 2X",
-     "img": null,
-     "hours": null,
-     "est": false,
-     "first": "2014-09-02",
-     "last": "2014-09-02",
-     "family_play": false,
-     "on": "PS3,Vita,PS4"
     }
    ],
    "family_play": false
@@ -7490,7 +7325,7 @@
   "have": false,
   "on": {
    "games": 110,
-   "hours": 340,
+   "hours": 339,
    "est": true,
    "first": "2020-11-09",
    "last": "2025-05-12",
@@ -7611,7 +7446,7 @@
      "id": "rayman-origins",
      "name": "Rayman Origins",
      "img": null,
-     "hours": 9.3,
+     "hours": 9.1,
      "est": true,
      "first": "2020-12-08",
      "last": "2020-12-13",

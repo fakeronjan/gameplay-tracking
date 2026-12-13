@@ -27,13 +27,14 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      # PlayStation, Steam, and Nintendo play history. Xbox, Switch screenshots,
+      # PlayStation, Steam, Nintendo, and RetroAchievements play history. Xbox, Switch screenshots,
       # and Miiverse are frozen imports built locally by build_frozen.py.
-      - name: Fetch PlayStation, Steam, and Nintendo
+      - name: Fetch PlayStation, Steam, Nintendo, and RetroAchievements
         env:
           PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
           STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
           NINTENDO_SESSION_TOKEN: ${{ secrets.NINTENDO_SESSION_TOKEN }}
+          RA_API_KEY: ${{ secrets.RA_API_KEY }}
           PSN_NPSSO_EXPIRES: ${{ vars.PSN_NPSSO_EXPIRES }}
           NINTENDO_TOKEN_EXPIRES: ${{ vars.NINTENDO_TOKEN_EXPIRES }}
         run: python update.py

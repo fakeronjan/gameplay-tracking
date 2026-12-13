@@ -338,6 +338,21 @@ def entries_and_unlocks(cfg=None):
                         "total": ach.get("total"),
                         "art": f"https://cdn.cloudflare.steamstatic.com/steam/apps/{appid}/header.jpg"}
 
+    # RetroAchievements (emulated play): its own platform, never the original console (Ronjan 2026-12-12)
+    for gid, g in (load("retroachievements.json")["games"].items() if (DATA / "retroachievements.json").exists() else []):
+        eid = f"ra:{gid}"
+        days = [et_day(a["earned"]) for a in g["earned"]]
+        if g["last_played"]:
+            days.append(et_day(g["last_played"]))
+        for a in g["earned"]:
+            # Both modes count (Ronjan 2026-12-12); a hardcore unlock shows "Hardcore" as its type
+            unlocks.append({"entry": eid, "name": a["name"], "detail": a["detail"],
+                            "kind": "hardcore" if a["hardcore"] else "achievement",
+                            "rarity": a["rarity"], "earned": a["earned"], "icon": a["icon"]})
+        entries[eid] = {"family": "RetroAchievements", "platform": "RetroAchievements", "console": g["console"],
+                        "name": g["name"], "days": days, "minutes": g["minutes"], "earned": len(g["earned"]),
+                        "total": g["total"], "art": g.get("art")}
+
     for name, g in load("switch.json")["games"].items():
         entries[f"switch:{g['ids'][0]}"] = {"family": "Nintendo", "platform": ", ".join(g.get("consoles", ["Switch"])), "name": name,
                                      "days": [c["time"][:10] for c in g["captures"]], "minutes": None,
@@ -700,16 +715,26 @@ def build():
     for eid in entries:
         rows[g.find(eid)].append(eid)
     # PSN labels a cross-buy trophy list with every console it covers ("PS3,PS4"). When the game
-    # has a play record on exactly one of those consoles, the list goes on that console's line, so
-    # one copy isn't shown as two (Ronjan 2026-12-12: Persona 5's PS4 and "PS3, PS4" lines)
+    # has a play record on exactly one of those consoles and every trophy falls inside that record's
+    # first-to-last played, the list goes on that console's line, so one copy isn't shown as two
+    # (Ronjan 2026-12-12: Persona 5's PS4 and "PS3, PS4" lines). Trophies outside it were earned on
+    # another console (Okami HD's 2012 PS3 trophies, years before its PS4 record)
     for ids in rows.values():
-        played = {entries[i]["platform"] for i in ids if i.startswith("psn-played:")}
+        records = defaultdict(list)
+        for i in ids:
+            if i.startswith("psn-played:") and entries[i]["days"]:
+                records[entries[i]["platform"]].append((min(entries[i]["days"]), max(entries[i]["days"])))
         for i in ids:
             plats = entries[i]["platform"].split(",")
-            if i.startswith("psn:") and len(plats) > 1:
-                match = played & set(plats)
-                if len(match) == 1:
-                    entries[i]["platform"] = match.pop()
+            if not i.startswith("psn:") or len(plats) < 2 or not entries[i]["days"]:
+                continue
+            match = set(records) & set(plats)
+            if len(match) != 1:
+                continue
+            plat = match.pop()
+            lo, hi = min(entries[i]["days"]), max(entries[i]["days"])
+            if any(first <= lo and hi <= last for first, last in records[plat]):
+                entries[i]["platform"] = plat
     # The release played, when it's an upgrade or one part of an "A + B" game (config/release_titles.json)
     titles = json.loads((HERE / "config" / "release_titles.json").read_text())["titles"]
     unknown = sorted(set(titles) - set(entries))
@@ -816,7 +841,7 @@ def build():
             or display_name([{**entries[i], "id": i} for i in ids])
         game_id = re.sub(r"[^a-z0-9]+", "-", key(name)).strip("-") or min(ids)
         mins = [e["minutes"] for e in es if e["minutes"]]
-        rank = {"switch": 0, "nintendo": 0.5, "psn": 1, "xbox": 2, "psn-played": 3, "miiverse": 4, "steam": 5, "ios": 6, "gc": 6.2, "meta": 6.5, "blog": 7, "camera": 8}
+        rank = {"switch": 0, "nintendo": 0.5, "psn": 1, "xbox": 2, "psn-played": 3, "miiverse": 4, "steam": 5, "ios": 6, "gc": 6.2, "meta": 6.5, "blog": 7, "camera": 8, "ra": 9}
         arts = sorted((rank[i.split(":")[0]], entries[i]["art"]) for i in ids if entries[i].get("art"))
         games.append({
             "id": game_id, "name": name, "art": arts[0][1] if arts else None,
