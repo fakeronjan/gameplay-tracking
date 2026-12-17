@@ -246,5 +246,13 @@
   "name": "Metroid: Zero Mission",
   "platform": "ra",
   "time": "2026-12-13T03:23:30Z"
+ },
+ {
+  "id": "01006a800016e000",
+  "minutes_delta": 41,
+  "minutes_total": 25773,
+  "name": "Super Smash Bros. Ultimate",
+  "platform": "nintendo",
+  "time": "2026-12-17T10:43:21Z"
  }
 ]

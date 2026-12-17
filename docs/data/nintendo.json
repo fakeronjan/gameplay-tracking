@@ -1332,12 +1332,12 @@
    "platform": "Switch"
   },
   "01006a800016e000": {
-   "days_played": 451,
+   "days_played": 452,
    "family_play": true,
    "first_played": "2018-12-08T00:04:03Z",
    "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/67e9794abb1d43eda8f96f07c4612ece_512",
-   "last_played": "2026-11-28T22:59:17Z",
-   "minutes": 25732,
+   "last_played": "2026-12-16T22:18:49Z",
+   "minutes": 25773,
    "name": "Super Smash Bros. Ultimate",
    "platform": "Switch"
   },
@@ -1915,7 +1915,7 @@
    "days_played": 13,
    "family_play": false,
    "first_played": "2019-08-31T20:25:42Z",
-   "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/4575cbdd9fdd411c9bd7e705cb97232a_512",
+   "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/49b260e55fd14da495fb9fa438c2c68f_512",
    "last_played": "2023-07-05T22:26:05Z",
    "minutes": 222,
    "name": "Minecraft for Nintendo Switch",
@@ -2172,5 +2172,5 @@
    "platform": "Switch 2"
   }
  },
- "updated": "2026-12-16T21:55:22Z"
+ "updated": "2026-12-17T10:43:21Z"
 }
