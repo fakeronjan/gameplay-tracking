@@ -4,12 +4,13 @@
   "name": "Super Smash Bros. Ultimate",
   "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/67e9794abb1d43eda8f96f07c4612ece_512",
   "first": "2018-12-07",
-  "last": "2026-12-16",
+  "last": "2026-12-18",
   "days": [
    "2018-12-07",
    "2026-11-25",
    "2026-11-28",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-18"
   ],
   "families": [
    "Nintendo"
@@ -19,13 +20,14 @@
     "2018-12-07",
     "2026-11-25",
     "2026-11-28",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-18"
    ]
   },
   "days_by_platform": {
-   "Nintendo|Switch|": 452
+   "Nintendo|Switch|": 453
   },
-  "days_played": 452,
+  "days_played": 453,
   "spans": [
    [
     "2018-12-07",
@@ -45,11 +47,11 @@
     "family": "Nintendo",
     "platform": "Switch",
     "name": "Super Smash Bros. Ultimate",
-    "minutes": 25773,
+    "minutes": 25774,
     "earned": null,
     "total": null,
     "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/67e9794abb1d43eda8f96f07c4612ece_512",
-    "days_played": 452,
+    "days_played": 453,
     "family_play": true,
     "span": [
      "2018-12-07",
@@ -445,10 +447,11 @@
     "day_minutes": {
      "2026-11-25": 54,
      "2026-11-28": 94,
-     "2026-12-16": 42
+     "2026-12-16": 42,
+     "2026-12-18": 1
     },
     "first": "2018-12-07",
-    "last": "2026-12-16"
+    "last": "2026-12-18"
    }
   ],
   "released": "2018-12-07",
@@ -456,6 +459,94 @@
    "super-smash-bros"
   ],
   "img": "img/g/a94439f6bfae6d11.webp"
+ },
+ {
+  "id": "madden-nfl-27",
+  "name": "Madden NFL 27",
+  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR55851_00/ac0576f2-81aa-476b-8176-7b40a9249404.png",
+  "first": "2026-08-13",
+  "last": "2026-12-18",
+  "days": [
+   "2026-08-13",
+   "2026-08-16",
+   "2026-08-28",
+   "2026-09-04",
+   "2026-12-18"
+  ],
+  "families": [
+   "PlayStation"
+  ],
+  "days_by_family": {
+   "PlayStation": [
+    "2026-08-13",
+    "2026-08-16",
+    "2026-08-28",
+    "2026-09-04",
+    "2026-12-18"
+   ]
+  },
+  "days_by_platform": {
+   "PlayStation|PS5|": 5
+  },
+  "days_played": 5,
+  "spans": [
+   [
+    "2026-08-13",
+    "2026-12-18",
+    "PlayStation"
+   ]
+  ],
+  "family_play": false,
+  "timeline_always": false,
+  "hours": 13.5,
+  "hours_estimated": false,
+  "estimated_from": [],
+  "sessions": 12,
+  "entries": [
+   {
+    "id": "psn-played:PPSA32904_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Madden NFL 27",
+    "minutes": 812,
+    "sessions": 12,
+    "earned": null,
+    "total": null,
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0319/ade29beabeee19397b478452ce70b913aeb69cec536366b3.png",
+    "modeled_hours": {
+     "2026-08": 516.8,
+     "2026-09": 180.2,
+     "2026-11": 25.0,
+     "2026-12": 90.0
+    },
+    "span": [
+     "2026-08-13",
+     "2026-12-18"
+    ],
+    "first": "2026-08-13",
+    "last": "2026-12-18"
+   },
+   {
+    "id": "psn:NPWR55851_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Madden NFL 27",
+    "minutes": null,
+    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR55851_00/ac0576f2-81aa-476b-8176-7b40a9249404.png",
+    "earned": 5,
+    "total": 25,
+    "first": "2026-08-13",
+    "last": "2026-09-04",
+    "earned_by_year": {
+     "2026": 5
+    }
+   }
+  ],
+  "released": "2026-08-06",
+  "series": [
+   "madden-nfl"
+  ],
+  "img": "img/g/2f63219becf51e0a.webp"
  },
  {
   "id": "the-legend-of-zelda-a-link-to-the-past",
@@ -1445,94 +1536,6 @@
    "metroid"
   ],
   "img": "img/g/734e05bc08585f4d.webp"
- },
- {
-  "id": "madden-nfl-27",
-  "name": "Madden NFL 27",
-  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR55851_00/ac0576f2-81aa-476b-8176-7b40a9249404.png",
-  "first": "2026-08-13",
-  "last": "2026-12-10",
-  "days": [
-   "2026-08-13",
-   "2026-08-16",
-   "2026-08-28",
-   "2026-09-04",
-   "2026-12-10"
-  ],
-  "families": [
-   "PlayStation"
-  ],
-  "days_by_family": {
-   "PlayStation": [
-    "2026-08-13",
-    "2026-08-16",
-    "2026-08-28",
-    "2026-09-04",
-    "2026-12-10"
-   ]
-  },
-  "days_by_platform": {
-   "PlayStation|PS5|": 5
-  },
-  "days_played": 5,
-  "spans": [
-   [
-    "2026-08-13",
-    "2026-12-10",
-    "PlayStation"
-   ]
-  ],
-  "family_play": false,
-  "timeline_always": false,
-  "hours": 13.0,
-  "hours_estimated": false,
-  "estimated_from": [],
-  "sessions": 11,
-  "entries": [
-   {
-    "id": "psn-played:PPSA32904_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Madden NFL 27",
-    "minutes": 781,
-    "sessions": 11,
-    "earned": null,
-    "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0319/ade29beabeee19397b478452ce70b913aeb69cec536366b3.png",
-    "modeled_hours": {
-     "2026-08": 516.8,
-     "2026-09": 180.2,
-     "2026-11": 25.0,
-     "2026-12": 59.0
-    },
-    "span": [
-     "2026-08-13",
-     "2026-12-10"
-    ],
-    "first": "2026-08-13",
-    "last": "2026-12-10"
-   },
-   {
-    "id": "psn:NPWR55851_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Madden NFL 27",
-    "minutes": null,
-    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR55851_00/ac0576f2-81aa-476b-8176-7b40a9249404.png",
-    "earned": 5,
-    "total": 25,
-    "first": "2026-08-13",
-    "last": "2026-09-04",
-    "earned_by_year": {
-     "2026": 5
-    }
-   }
-  ],
-  "released": "2026-08-06",
-  "series": [
-   "madden-nfl"
-  ],
-  "img": "img/g/2f63219becf51e0a.webp"
  },
  {
   "id": "grand-theft-auto-vi",
@@ -17632,7 +17635,7 @@
     "sessions": 1,
     "earned": null,
     "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1600/8daccda6a564a67707c9a4cec367d81eae04251eb6df4868.png",
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
     "first": "2018-04-29",
     "last": "2018-04-29"
    },
@@ -17645,7 +17648,7 @@
     "sessions": 12,
     "earned": null,
     "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1600/8daccda6a564a67707c9a4cec367d81eae04251eb6df4868.png",
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
     "modeled_hours": {
      "2024-01": 138.0,
      "2024-02": 52.1,

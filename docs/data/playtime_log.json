@@ -254,5 +254,21 @@
   "name": "Super Smash Bros. Ultimate",
   "platform": "nintendo",
   "time": "2026-12-17T10:43:21Z"
+ },
+ {
+  "id": "PPSA32904_00",
+  "minutes_delta": 31,
+  "minutes_total": 812,
+  "name": "EA SPORTS™ Madden NFL 27",
+  "platform": "psn",
+  "time": "2026-12-19T10:43:23Z"
+ },
+ {
+  "id": "01006a800016e000",
+  "minutes_delta": 1,
+  "minutes_total": 25774,
+  "name": "Super Smash Bros. Ultimate",
+  "platform": "nintendo",
+  "time": "2026-12-19T10:43:23Z"
  }
 ]

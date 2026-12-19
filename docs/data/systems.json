@@ -213,7 +213,7 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-12-16"
+   "date": "2026-12-18"
   },
   "have": true,
   "on": {
@@ -221,7 +221,7 @@
    "hours": 2436,
    "est": false,
    "first": "2017-03-04",
-   "last": "2026-12-16",
+   "last": "2026-12-18",
    "top": "Animal Crossing: New Horizons",
    "top_id": "animal-crossing-new-horizons",
    "rows": [
@@ -243,7 +243,7 @@
      "hours": 429.6,
      "est": false,
      "first": "2018-12-07",
-     "last": "2026-12-16",
+     "last": "2026-12-18",
      "family_play": true,
      "on": "Switch"
     },
@@ -3422,15 +3422,15 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-12-10"
+   "date": "2026-12-18"
   },
   "have": true,
   "on": {
    "games": 83,
-   "hours": 1160,
+   "hours": 1161,
    "est": true,
    "first": "2022-07-08",
-   "last": "2026-12-10",
+   "last": "2026-12-18",
    "top": "EA Sports College Football 25",
    "top_id": "ea-sports-college-football-25",
    "rows": [
@@ -3688,6 +3688,17 @@
      "on": "PS5"
     },
     {
+     "id": "madden-nfl-27",
+     "name": "Madden NFL 27",
+     "img": null,
+     "hours": 13.5,
+     "est": false,
+     "first": "2026-08-13",
+     "last": "2026-12-18",
+     "family_play": false,
+     "on": "PS5"
+    },
+    {
      "id": "mlb-the-show-24",
      "name": "MLB The Show 24",
      "img": null,
@@ -3695,17 +3706,6 @@
      "est": false,
      "first": "2024-03-15",
      "last": "2024-04-13",
-     "family_play": false,
-     "on": "PS5"
-    },
-    {
-     "id": "madden-nfl-27",
-     "name": "Madden NFL 27",
-     "img": null,
-     "hours": 13.0,
-     "est": false,
-     "first": "2026-08-13",
-     "last": "2026-12-10",
      "family_play": false,
      "on": "PS5"
     },
