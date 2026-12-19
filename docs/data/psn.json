@@ -1379,7 +1379,7 @@
    "category": "ps4_game",
    "concept_id": 228748,
    "first_played": "2018-04-30T02:00:17.120000Z",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1600/8daccda6a564a67707c9a4cec367d81eae04251eb6df4868.png",
    "last_played": "2018-04-30T02:00:17.120000Z",
    "minutes": 21,
    "name": "Fortnite",
@@ -2067,7 +2067,7 @@
    "category": "ps5_native_game",
    "concept_id": 228748,
    "first_played": "2024-01-12T02:22:30.220000Z",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1600/8daccda6a564a67707c9a4cec367d81eae04251eb6df4868.png",
    "last_played": "2026-02-16T00:47:12.780000Z",
    "minutes": 456,
    "name": "Fortnite",
@@ -2599,10 +2599,10 @@
    "concept_id": 10005126,
    "first_played": "2023-03-04T19:50:32.900000Z",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3005/IsX7DgPyVdZJf1ZGGNhB1RrI.png",
-   "last_played": "2025-07-06T19:40:57.320000Z",
-   "minutes": 6316,
+   "last_played": "2026-12-19T15:01:36.180000Z",
+   "minutes": 6367,
    "name": "OCTOPATH TRAVELER II PS4＆PS5",
-   "play_count": 75,
+   "play_count": 76,
    "trophy_lists": [
     "NPWR29560_00"
    ]
@@ -3033,10 +3033,10 @@
    "concept_id": 10014094,
    "first_played": "2025-12-23T01:49:55.650000Z",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0607/71e29053cde091e8856b70f9cb8766d0312f1330414a24fb.png",
-   "last_played": "2025-12-26T17:53:26.120000Z",
-   "minutes": 1216,
+   "last_played": "2026-12-19T15:26:30.440000Z",
+   "minutes": 1241,
    "name": "OCTOPATH TRAVELER 0 PS4 & PS5",
-   "play_count": 12,
+   "play_count": 14,
    "trophy_lists": [
     "NPWR49974_00"
    ]
@@ -34071,5 +34071,5 @@
    ]
   }
  },
- "updated": "2026-12-19T10:43:23Z"
+ "updated": "2026-12-19T17:53:58Z"
 }

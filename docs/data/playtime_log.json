@@ -270,5 +270,21 @@
   "name": "Super Smash Bros. Ultimate",
   "platform": "nintendo",
   "time": "2026-12-19T10:43:23Z"
+ },
+ {
+  "id": "PPSA28492_00",
+  "minutes_delta": 25,
+  "minutes_total": 1241,
+  "name": "OCTOPATH TRAVELER 0 PS4 & PS5",
+  "platform": "psn",
+  "time": "2026-12-19T17:53:58Z"
+ },
+ {
+  "id": "PPSA09797_00",
+  "minutes_delta": 51,
+  "minutes_total": 6367,
+  "name": "OCTOPATH TRAVELER II PS4＆PS5",
+  "platform": "psn",
+  "time": "2026-12-19T17:53:58Z"
  }
 ]
