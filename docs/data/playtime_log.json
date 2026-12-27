@@ -286,5 +286,45 @@
   "name": "OCTOPATH TRAVELER II PS4＆PS5",
   "platform": "psn",
   "time": "2026-12-19T17:53:58Z"
+ },
+ {
+  "id": "0400c3f00006e000",
+  "minutes_delta": 17,
+  "minutes_total": 642,
+  "name": "Mario Kart World",
+  "platform": "nintendo",
+  "time": "2026-12-27T18:35:22Z"
+ },
+ {
+  "id": "0100000000010000",
+  "minutes_delta": 5,
+  "minutes_total": 8167,
+  "name": "SUPER MARIO ODYSSEY",
+  "platform": "nintendo",
+  "time": "2026-12-27T18:35:22Z"
+ },
+ {
+  "id": "01003da010e8a000",
+  "minutes_delta": 1,
+  "minutes_total": 8094,
+  "name": "Miitopia",
+  "platform": "nintendo",
+  "time": "2026-12-27T18:35:22Z"
+ },
+ {
+  "id": "01006a800016e000",
+  "minutes_delta": 857,
+  "minutes_total": 26631,
+  "name": "Super Smash Bros. Ultimate",
+  "platform": "nintendo",
+  "time": "2026-12-27T18:35:22Z"
+ },
+ {
+  "id": "228",
+  "minutes_delta": 6,
+  "minutes_total": 26,
+  "name": "Super Mario World",
+  "platform": "ra",
+  "time": "2026-12-27T18:35:22Z"
  }
 ]

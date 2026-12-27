@@ -449,7 +449,7 @@
      "icon": "https://media.retroachievements.org/Badge/46598.png",
      "id": "2253",
      "name": "I is for Icky Iggy",
-     "rarity": 61.8
+     "rarity": 61.7
     },
     {
      "detail": "Collect a feather",
@@ -468,12 +468,21 @@
      "id": "45906",
      "name": "Color by Yoshi - Green",
      "rarity": 13.9
+    },
+    {
+     "detail": "Beat Bowser and save the princess",
+     "earned": "2026-12-27T16:11:41Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/46760.png",
+     "id": "2275",
+     "name": "Bowser Disposer",
+     "rarity": 16.5
     }
    ],
    "icon": "https://media.retroachievements.org/Images/126558.png",
-   "last_award": "2026-12-13T03:08:55+00:00",
-   "last_played": "2026-12-13T03:09:40Z",
-   "minutes": 20,
+   "last_award": "2026-12-27T16:11:41+00:00",
+   "last_played": "2026-12-27T16:15:21Z",
+   "minutes": 26,
    "name": "Super Mario World",
    "parent": null,
    "total": 89
@@ -525,7 +534,7 @@
      "icon": "https://media.retroachievements.org/Badge/272735.png",
      "id": "2286",
      "name": "Mushroom Cup 50cc Flawless",
-     "rarity": 59.5
+     "rarity": 59.6
     },
     {
      "detail": "Win the Mushroom Cup on 50cc or higher",
@@ -534,14 +543,15 @@
      "icon": "https://media.retroachievements.org/Badge/272736.png",
      "id": "4192",
      "name": "Mushroom Cup 50cc Gold",
-     "rarity": 84.1
+     "rarity": 84.2
     }
    ],
    "icon": "https://media.retroachievements.org/Images/069326.png",
    "last_award": "2025-05-04T15:58:45+00:00",
-   "last_played": "2025-05-04T15:58:56Z",
+   "last_played": "2026-12-27T16:04:57Z",
    "minutes": 12,
    "name": "Super Mario Kart",
+   "parent": null,
    "total": 47
   },
   "337": {
@@ -1150,7 +1160,7 @@
      "icon": "https://media.retroachievements.org/Badge/03359.png",
      "id": "2900",
      "name": "Blubber Yoshi Buddy Bumper",
-     "rarity": 56.8
+     "rarity": 56.7
     },
     {
      "detail": "Defeat Poochy and clear Stage 3 of Vs. mode",
@@ -1159,7 +1169,7 @@
      "icon": "https://media.retroachievements.org/Badge/03360.png",
      "id": "2902",
      "name": "Here, Fetch These Blocks!",
-     "rarity": 54.1
+     "rarity": 53.9
     },
     {
      "detail": "Defeat Flying Wiggler and clear Stage 4 of Vs. mode",
@@ -1168,7 +1178,7 @@
      "icon": "https://media.retroachievements.org/Badge/03363.png",
      "id": "2904",
      "name": "Butterfly Strokes",
-     "rarity": 52.4
+     "rarity": 52.3
     },
     {
      "detail": "Defeat Froggy and clear Stage 5 of Vs. mode",
@@ -1186,7 +1196,7 @@
      "icon": "https://media.retroachievements.org/Badge/03367.png",
      "id": "2908",
      "name": "Don't Singe Your Eyebrows!",
-     "rarity": 49.4
+     "rarity": 49.3
     },
     {
      "detail": "Defeat Lunge Fish and clear Stage 7 of Vs. mode",
@@ -1195,7 +1205,7 @@
      "icon": "https://media.retroachievements.org/Badge/03369.png",
      "id": "2910",
      "name": "We're Friends, Not Food",
-     "rarity": 47.8
+     "rarity": 47.7
     },
     {
      "detail": "Defeat Raphael the Raven and clear Stage 8 of Vs. mode",
@@ -1204,7 +1214,7 @@
      "icon": "https://media.retroachievements.org/Badge/03371.png",
      "id": "2912",
      "name": "Raised Stakes in Space",
-     "rarity": 46.2
+     "rarity": 46.1
     },
     {
      "detail": "Defeat Hookbill the Koopa and clear Stage 9 of Vs. mode",
@@ -1213,7 +1223,7 @@
      "icon": "https://media.retroachievements.org/Badge/03373.png",
      "id": "2914",
      "name": "Falling Shell Over Heels",
-     "rarity": 43.7
+     "rarity": 43.6
     },
     {
      "detail": "Defeat Naval Piranha and clear Stage 10 of Vs. mode",
@@ -1222,7 +1232,7 @@
      "icon": "https://media.retroachievements.org/Badge/03375.png",
      "id": "2916",
      "name": "Liquid-Cooled Power Plant",
-     "rarity": 41.5
+     "rarity": 41.4
     },
     {
      "detail": "Defeat Kamek and clear Stage 11 of Vs. mode on Normal difficulty or higher",
@@ -1236,9 +1246,10 @@
    ],
    "icon": "https://media.retroachievements.org/Images/159348.png",
    "last_award": "2022-12-01T02:56:38+00:00",
-   "last_played": "2025-05-04T15:32:34Z",
+   "last_played": "2026-12-27T16:00:51Z",
    "minutes": 19,
    "name": "Tetris Attack",
+   "parent": null,
    "total": 50
   },
   "9390": {
@@ -1264,5 +1275,5 @@
    "total": 84
   }
  },
- "updated": "2026-12-27T10:43:16Z"
+ "updated": "2026-12-27T18:35:22Z"
 }

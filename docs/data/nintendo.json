@@ -822,12 +822,12 @@
    "platform": "Wii U"
   },
   "0100000000010000": {
-   "days_played": 169,
+   "days_played": 170,
    "family_play": false,
    "first_played": "2017-10-27T10:55:46Z",
    "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/d920d555d77d4118b982de6438ba3ac2_512",
-   "last_played": "2026-09-04T10:51:21Z",
-   "minutes": 8162,
+   "last_played": "2026-12-27T01:41:07Z",
+   "minutes": 8167,
    "name": "SUPER MARIO ODYSSEY",
    "platform": "Switch"
   },
@@ -1142,12 +1142,12 @@
    "platform": "Switch"
   },
   "01003da010e8a000": {
-   "days_played": 137,
+   "days_played": 138,
    "family_play": true,
    "first_played": "2021-06-03T22:29:10Z",
    "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/962bff7dc4de4973bc182656e57607ab_512",
-   "last_played": "2026-10-17T17:58:51Z",
-   "minutes": 8093,
+   "last_played": "2026-12-26T15:43:43Z",
+   "minutes": 8094,
    "name": "Miitopia",
    "platform": "Switch"
   },
@@ -1332,12 +1332,12 @@
    "platform": "Switch"
   },
   "01006a800016e000": {
-   "days_played": 453,
+   "days_played": 458,
    "family_play": true,
    "first_played": "2018-12-08T00:04:03Z",
    "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/67e9794abb1d43eda8f96f07c4612ece_512",
-   "last_played": "2026-12-19T01:07:30Z",
-   "minutes": 25774,
+   "last_played": "2026-12-25T14:19:25Z",
+   "minutes": 26631,
    "name": "Super Smash Bros. Ultimate",
    "platform": "Switch"
   },
@@ -2152,12 +2152,12 @@
    "platform": "Switch 2"
   },
   "0400c3f00006e000": {
-   "days_played": 17,
+   "days_played": 18,
    "family_play": false,
    "first_played": "2025-06-08T01:02:16Z",
    "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/973f4f7dcce244589e21d8ec7980ed2e_512",
-   "last_played": "2026-11-14T00:58:01Z",
-   "minutes": 625,
+   "last_played": "2026-12-27T01:58:33Z",
+   "minutes": 642,
    "name": "Mario Kart World",
    "platform": "Switch 2"
   },
@@ -2172,5 +2172,5 @@
    "platform": "Switch 2"
   }
  },
- "updated": "2026-12-27T10:43:16Z"
+ "updated": "2026-12-27T18:35:22Z"
 }
