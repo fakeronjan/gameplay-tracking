@@ -7256,16 +7256,16 @@
   "launched": "1995-09-09",
   "last": {
    "kind": "played",
-   "date": "2021-05-16"
+   "date": "2026-12-27"
   },
   "have": false,
   "on": null,
   "elsewhere": {
    "games": 3,
-   "hours": 64,
+   "hours": 67,
    "est": true,
    "first": "2007-03-21",
-   "last": "2021-05-16",
+   "last": "2026-12-27",
    "top": "Final Fantasy VII",
    "top_id": "final-fantasy-vii",
    "rows": [
@@ -7284,12 +7284,12 @@
      "id": "castlevania-symphony-of-the-night",
      "name": "Castlevania: Symphony of the Night",
      "img": null,
-     "hours": 13.4,
+     "hours": 16.6,
      "est": true,
      "first": "2007-03-21",
-     "last": "2021-05-16",
+     "last": "2026-12-27",
      "family_play": false,
-     "on": "360, Xbox"
+     "on": "360, RetroAchievements, Xbox, iOS"
     },
     {
      "id": "castlevania-requiem-symphony-of-the-night-and-rondo-of-blood",
@@ -7883,6 +7883,17 @@
      "on": "Xbox"
     },
     {
+     "id": "castlevania-symphony-of-the-night",
+     "name": "Castlevania: Symphony of the Night",
+     "img": null,
+     "hours": 0.8,
+     "est": true,
+     "first": "2020-11-09",
+     "last": "2021-05-16",
+     "family_play": false,
+     "on": "Xbox"
+    },
+    {
      "id": "fallout-new-vegas",
      "name": "Fallout: New Vegas",
      "img": null,
@@ -7956,17 +7967,6 @@
      "est": false,
      "first": "2021-10-31",
      "last": "2021-10-31",
-     "family_play": false,
-     "on": "Xbox"
-    },
-    {
-     "id": "castlevania-symphony-of-the-night",
-     "name": "Castlevania: Symphony of the Night",
-     "img": null,
-     "hours": 0.7,
-     "est": true,
-     "first": "2020-11-09",
-     "last": "2021-05-16",
      "family_play": false,
      "on": "Xbox"
     },
@@ -8731,7 +8731,7 @@
      "id": "castlevania-symphony-of-the-night",
      "name": "Castlevania: Symphony of the Night",
      "img": null,
-     "hours": 1.2,
+     "hours": 1.3,
      "est": true,
      "first": "2019-02-19",
      "last": "2020-11-08",
@@ -9014,7 +9014,7 @@
   "have": false,
   "on": {
    "games": 69,
-   "hours": 450,
+   "hours": 451,
    "est": true,
    "first": "2006-03-30",
    "last": "2012-05-08",
@@ -9146,7 +9146,7 @@
      "id": "castlevania-symphony-of-the-night",
      "name": "Castlevania: Symphony of the Night",
      "img": null,
-     "hours": 11.5,
+     "hours": 12.3,
      "est": true,
      "first": "2007-03-21",
      "last": "2007-06-20",
