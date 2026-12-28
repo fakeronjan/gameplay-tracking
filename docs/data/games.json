@@ -1450,8 +1450,8 @@
     "platform": "Switch",
     "name": "Super Mario Odyssey",
     "minutes": 8167,
-    "earned": null,
-    "total": null,
+    "earned": 40,
+    "total": 61,
     "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/d920d555d77d4118b982de6438ba3ac2_512",
     "days_played": 170,
     "family_play": false,
@@ -1906,7 +1906,13 @@
      "2026-12-26": 5
     },
     "first": "2017-10-27",
-    "last": "2026-12-26"
+    "last": "2026-12-26",
+    "earned_by_year": {
+     "2017": 28,
+     "2018": 33,
+     "2019": 37,
+     "2020": 40
+    }
    },
    {
     "id": "switch:8AEDFF741E2D23FBED39474178692DAF",
@@ -4989,8 +4995,8 @@
     "platform": "Switch, Switch 2",
     "name": "Animal Crossing: New Horizons",
     "minutes": 29026,
-    "earned": null,
-    "total": null,
+    "earned": 218,
+    "total": 310,
     "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/05dc24cb6815433c83a05c0f1d6717c8_512",
     "days_played": 414,
     "family_play": true,
@@ -5329,7 +5335,15 @@
      "2026-11-08": 13
     },
     "first": "2020-03-20",
-    "last": "2026-11-08"
+    "last": "2026-11-08",
+    "earned_by_year": {
+     "2020": 119,
+     "2021": 126,
+     "2022": 214,
+     "2023": 216,
+     "2024": 217,
+     "2026": 218
+    }
    },
    {
     "id": "switch:02CB906EA538A35643C1E1484C4B947D",
