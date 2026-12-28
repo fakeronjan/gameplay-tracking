@@ -34,6 +34,7 @@ SIZES = {"t": 320, "f": 960}
 def main():
     names = json.loads((HERE / "config" / "switch_game_names.json").read_text())
     overrides = json.loads((HERE / "config" / "switch_overrides.json").read_text())["file_overrides"]
+    achievement_shots = set(json.loads((HERE / "config" / "achievement_shots.json").read_text())["files"])
 
     shots = defaultdict(list)  # first screenshot game id of the row -> [(stamp, file)]
     for f in sorted(ARCHIVE.rglob("*.jpg")):
@@ -41,7 +42,7 @@ def main():
         if not m:
             continue
         game_id = overrides.get(f.name, {}).get("game_id", m.group(2))
-        if names[game_id].get("exclude"):
+        if names[game_id].get("exclude") or f.name in achievement_shots:  # achievement list reads
             continue
         shots[game_id].append((m.group(1), f))
 
@@ -153,6 +154,9 @@ def add_blog():
     return dict(out)
 
 
+ACHIEVEMENT_SHOTS = set(json.loads((HERE / "config" / "achievement_shots.json").read_text())["files"])
+
+
 def add_ios(gallery):
     """iOS galleries: the picks in config/ios_gallery.json, each one checked by Ronjan before it
     went public (2026-11-18; up to 24 per game, picked across its dates like the others, with
@@ -163,6 +167,7 @@ def add_ios(gallery):
         if game.startswith("_"):  # notes, like _excluded (turned down, with why)
             continue
         caps = {c["file"]: c for c in ios[game]["captures"]}
+        files = [f for f in files if f not in ACHIEVEMENT_SHOTS]
         missing = [f for f in files if f not in caps]
         if missing:
             raise SystemExit(f"config/ios_gallery.json: {game} picks aren't {game} screenshots: {missing}")

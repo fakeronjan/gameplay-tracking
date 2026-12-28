@@ -89,6 +89,7 @@ SWITCH_FILE = re.compile(r"(\d{14})\d\d-([0-9A-F]{32})(L?)\.(jpg|mp4)")
 def build_switch():
     names = json.loads((CONFIG / "switch_game_names.json").read_text())
     file_overrides = json.loads((CONFIG / "switch_overrides.json").read_text())["file_overrides"]
+    achievement_shots = set(json.loads((CONFIG / "achievement_shots.json").read_text())["files"])
     games = defaultdict(lambda: {"captures": [], "ids": set(), "consoles": set()})
     dropped, unrecognized, unnamed = 0, [], defaultdict(int)
     for f in sorted(SWITCH_DIR.rglob("*")):
@@ -104,7 +105,7 @@ def build_switch():
             unnamed[game_id] += 1
             continue
         info = names[game_id]
-        if info.get("exclude"):
+        if info.get("exclude") or f.name in achievement_shots:  # an achievement list read, not play
             dropped += 1
             continue
         name = info.get("display") or info["name"]
