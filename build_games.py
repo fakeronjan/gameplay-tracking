@@ -478,7 +478,7 @@ def entries_and_unlocks(cfg=None):
         for a, t in tiers:
             if t["earned"]:
                 unlocks.append({"entry": eid, "name": f"{a['name']} ({t['tier']})" if len(a["tiers"]) > 1 else a["name"],
-                                "detail": "", "kind": "achievement", "rarity": None, "earned": t["earned"], "icon": None})
+                                "detail": "", "kind": "achievement", "rarity": None, "earned": t["earned"], "icon": t.get("icon")})
         e["earned"] = sum(1 for _, t in tiers if t["earned"])
         e["total"] = len(tiers)
 
