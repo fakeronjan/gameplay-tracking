@@ -326,5 +326,21 @@
   "name": "Super Mario World",
   "platform": "ra",
   "time": "2026-12-27T18:35:22Z"
+ },
+ {
+  "id": "01003da010e8a000",
+  "minutes_delta": 1,
+  "minutes_total": 8095,
+  "name": "Miitopia",
+  "platform": "nintendo",
+  "time": "2026-12-28T01:34:15Z"
+ },
+ {
+  "id": "11240",
+  "minutes_delta": 15,
+  "minutes_total": 15,
+  "name": "Castlevania: Symphony of the Night",
+  "platform": "ra",
+  "time": "2026-12-28T01:34:15Z"
  }
 ]

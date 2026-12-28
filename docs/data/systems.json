@@ -213,7 +213,7 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-12-26"
+   "date": "2026-12-27"
   },
   "have": true,
   "on": {
@@ -221,7 +221,7 @@
    "hours": 2450,
    "est": false,
    "first": "2017-03-04",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "top": "Animal Crossing: New Horizons",
    "top_id": "animal-crossing-new-horizons",
    "rows": [
@@ -276,7 +276,7 @@
      "hours": 134.9,
      "est": false,
      "first": "2021-06-03",
-     "last": "2026-12-26",
+     "last": "2026-12-27",
      "family_play": true,
      "on": "Switch"
     },
@@ -482,10 +482,10 @@
      "id": "retro-bowl",
      "name": "Retro Bowl",
      "img": null,
-     "hours": 24.2,
+     "hours": 24.1,
      "est": false,
      "first": "2022-07-30",
-     "last": "2026-11-24",
+     "last": "2022-09-27",
      "family_play": false,
      "on": "Switch"
     },
@@ -7256,16 +7256,16 @@
   "launched": "1995-09-09",
   "last": {
    "kind": "played",
-   "date": "2020-10-23"
+   "date": "2021-05-16"
   },
   "have": false,
   "on": null,
   "elsewhere": {
    "games": 3,
-   "hours": 51,
+   "hours": 64,
    "est": true,
-   "first": "2015-12-23",
-   "last": "2020-10-23",
+   "first": "2007-03-21",
+   "last": "2021-05-16",
    "top": "Final Fantasy VII",
    "top_id": "final-fantasy-vii",
    "rows": [
@@ -7281,6 +7281,17 @@
      "on": "PS4"
     },
     {
+     "id": "castlevania-symphony-of-the-night",
+     "name": "Castlevania: Symphony of the Night",
+     "img": null,
+     "hours": 13.4,
+     "est": true,
+     "first": "2007-03-21",
+     "last": "2021-05-16",
+     "family_play": false,
+     "on": "360, Xbox"
+    },
+    {
      "id": "castlevania-requiem-symphony-of-the-night-and-rondo-of-blood",
      "name": "Castlevania Requiem: Symphony of the Night & Rondo of Blood",
      "img": null,
@@ -7290,17 +7301,6 @@
      "last": "2020-04-05",
      "family_play": false,
      "on": "PS4"
-    },
-    {
-     "id": "castlevania-symphony-of-the-night-2",
-     "name": "Castlevania: Symphony of the Night",
-     "img": null,
-     "hours": 0.8,
-     "est": true,
-     "first": "2020-03-08",
-     "last": "2020-10-23",
-     "family_play": false,
-     "on": "iOS"
     }
    ],
    "family_play": false

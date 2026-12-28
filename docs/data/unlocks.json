@@ -1,5 +1,16 @@
 [
  {
+  "entry": "ra:11240",
+  "name": "What is a Man?",
+  "detail": "Defeat Dracula in the prologue ",
+  "kind": "achievement",
+  "rarity": 90.0,
+  "earned": "2026-12-28T00:43:06Z",
+  "icon": "https://media.retroachievements.org/Badge/89059.png",
+  "game": "castlevania-symphony-of-the-night-2",
+  "img": "img/u/2f34b3a28d6eb934.webp"
+ },
+ {
   "entry": "ra:228",
   "name": "Bowser Disposer",
   "detail": "Beat Bowser and save the princess",

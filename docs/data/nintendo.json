@@ -1142,12 +1142,12 @@
    "platform": "Switch"
   },
   "01003da010e8a000": {
-   "days_played": 138,
+   "days_played": 139,
    "family_play": true,
    "first_played": "2021-06-03T22:29:10Z",
    "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/962bff7dc4de4973bc182656e57607ab_512",
-   "last_played": "2026-12-26T15:43:43Z",
-   "minutes": 8094,
+   "last_played": "2026-12-27T15:28:29Z",
+   "minutes": 8095,
    "name": "Miitopia",
    "platform": "Switch"
   },
@@ -2172,5 +2172,5 @@
    "platform": "Switch 2"
   }
  },
- "updated": "2026-12-27T18:35:22Z"
+ "updated": "2026-12-28T01:34:15Z"
 }

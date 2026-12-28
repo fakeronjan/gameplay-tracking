@@ -1,5 +1,27 @@
 {
  "games": {
+  "11240": {
+   "art": "https://retroachievements.org/Images/072390.png",
+   "console": "PlayStation",
+   "earned": [
+    {
+     "detail": "Defeat Dracula in the prologue ",
+     "earned": "2026-12-28T00:43:06Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/89059.png",
+     "id": "82635",
+     "name": "What is a Man?",
+     "rarity": 90.0
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/085764.png",
+   "last_award": "2026-12-28T00:43:06+00:00",
+   "last_played": "2026-12-28T00:51:15Z",
+   "minutes": 15,
+   "name": "Castlevania: Symphony of the Night",
+   "parent": null,
+   "total": 105
+  },
   "1446": {
    "art": "https://retroachievements.org/Images/013238.png",
    "console": "NES/Famicom",
@@ -1275,5 +1297,5 @@
    "total": 84
   }
  },
- "updated": "2026-12-27T18:35:22Z"
+ "updated": "2026-12-28T01:34:15Z"
 }
