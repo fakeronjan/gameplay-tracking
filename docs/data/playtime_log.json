@@ -342,5 +342,21 @@
   "name": "Castlevania: Symphony of the Night",
   "platform": "ra",
   "time": "2026-12-28T01:34:15Z"
+ },
+ {
+  "id": "01006f8002326000",
+  "minutes_delta": 3,
+  "minutes_total": 29029,
+  "name": "Animal Crossing: New Horizons",
+  "platform": "nintendo",
+  "time": "2026-12-28T10:43:13Z"
+ },
+ {
+  "id": "0100000000010000",
+  "minutes_delta": 3,
+  "minutes_total": 8170,
+  "name": "SUPER MARIO ODYSSEY",
+  "platform": "nintendo",
+  "time": "2026-12-28T10:43:13Z"
  }
 ]

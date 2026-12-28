@@ -822,12 +822,12 @@
    "platform": "Wii U"
   },
   "0100000000010000": {
-   "days_played": 170,
+   "days_played": 171,
    "family_play": false,
    "first_played": "2017-10-27T10:55:46Z",
    "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/d920d555d77d4118b982de6438ba3ac2_512",
-   "last_played": "2026-12-27T01:41:07Z",
-   "minutes": 8167,
+   "last_played": "2026-12-28T01:57:27Z",
+   "minutes": 8170,
    "name": "SUPER MARIO ODYSSEY",
    "platform": "Switch"
   },
@@ -1362,12 +1362,12 @@
    "platform": "Switch"
   },
   "01006f8002326000": {
-   "days_played": 414,
+   "days_played": 415,
    "family_play": true,
    "first_played": "2020-03-20T10:23:18Z",
    "image": "https://atum-img-lp1.cdn.nintendo.net/i/c/05dc24cb6815433c83a05c0f1d6717c8_512",
-   "last_played": "2026-11-08T22:26:43Z",
-   "minutes": 29026,
+   "last_played": "2026-12-28T02:00:50Z",
+   "minutes": 29029,
    "name": "Animal Crossing: New Horizons",
    "platform": "Switch, Switch 2"
   },
@@ -2172,5 +2172,5 @@
    "platform": "Switch 2"
   }
  },
- "updated": "2026-12-28T02:15:14Z"
+ "updated": "2026-12-28T10:43:13Z"
 }
