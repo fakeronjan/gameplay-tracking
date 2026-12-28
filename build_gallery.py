@@ -410,7 +410,10 @@ def add_playstation(gallery):
         pick = min(named, key=gap) if named else None
         if not pick:
             near = [u for u in cands if gap(u) <= 120]
-            pick = near[0] if len(near) == 1 else None
+            # Two trophies close together: the capture follows the one it shows, so take the
+            # latest earned at or before it (Rayman Legends Retold, 19 seconds apart, 2026-12-28)
+            before = [u for u in near if datetime.fromisoformat(u["earned"].replace("Z", "+00:00")).timestamp() <= t]
+            pick = near[0] if len(near) == 1 else max(before, key=lambda u: u["earned"]) if before else None
         if not pick:
             unmatched += 1
             continue
