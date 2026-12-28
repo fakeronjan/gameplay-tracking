@@ -162,6 +162,10 @@
   [
    "nintendo:000400000006eb00",
    "ra:1489"
+  ],
+  [
+   "xbox:thesurfshop19:1480656967",
+   "gc:Castlevania: Symphony of the Night"
   ]
  ],
  "split": [
@@ -402,14 +406,15 @@
   "ra:2016": "Teenage Mutant Ninja Turtles (NES) (Ronjan 2026-12-12)",
   "ra:1458": "Batman: The Video Game (Ronjan 2026-12-12)"
  },
- "_old_ids": "Game page ids a row used to have (a merge or rename changes its id): old links redirect to the row (2026-11-18). Retro Bowl and Retro Bowl College split back into two rows 2026-11-24 (Ronjan: the merge mixed two achievement lists); the merged id redirects to Retro Bowl.",
+ "_old_ids": "Game page ids a row used to have (a merge or rename changes its id): old links redirect to the row (2026-11-18). Retro Bowl and Retro Bowl College split back into two rows 2026-11-24 (Ronjan: the merge mixed two achievement lists); the merged id redirects to Retro Bowl. Castlevania: Symphony of the Night's iOS row joined its Xbox row 2026-12-28 (the Xbox lists name it \"Castlevania: SOTN\", so names never matched).",
  "old_ids": {
   "pok-mon-let-s-go-pikachu": "pok-mon-let-s-go-pikachu-eevee",
   "pok-mon-let-s-go-eevee": "pok-mon-let-s-go-pikachu-eevee",
   "retro-bowl-retro-bowl-college": "retro-bowl",
   "ace-attorney-trilogy-hd": "phoenix-wright-ace-attorney-trilogy",
   "punch-out-featuring-mr-dream": "mike-tyson-s-punch-out-punch-out-featuring-mr-dream",
-  "tmnt-1989-arcade": "teenage-mutant-ninja-turtles"
+  "tmnt-1989-arcade": "teenage-mutant-ninja-turtles",
+  "castlevania-symphony-of-the-night-2": "castlevania-symphony-of-the-night"
  },
  "_play_record_lists": "Play records Sony counts another game's time under without linking its trophy list. Each logged day's minutes go to the games with unlocks that day; days with none stay with the record's own game (Ronjan 2026-12-12: no fully clean way to separate, unlocks decide).",
  "play_record_lists": {
