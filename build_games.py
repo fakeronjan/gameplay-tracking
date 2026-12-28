@@ -16,6 +16,7 @@ import json
 import math
 import re
 from collections import defaultdict
+from difflib import SequenceMatcher
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -961,11 +962,52 @@ def build():
         for m in members:
             by_name[m].setdefault("series", []).append(sid)
     (DATA / "series.json").write_text(json.dumps(series, indent=1, ensure_ascii=False) + "\n")
+    ra_unmatched(games, cfg)
     (DATA / "games.json").write_text(json.dumps(games, indent=1, ensure_ascii=False) + "\n")
     (DATA / "unlocks.json").write_text(json.dumps(unlocks, indent=1, ensure_ascii=False) + "\n")
     multi = sum(1 for r in games if len(r["families"]) > 1)
     print(f"games: {len(games)} rows from {len(entries)} entries ({multi} on more than one platform family); "
           f"{len(unlocks)} unlocks")
+
+
+STOP = {"the", "a", "an", "of", "and", "to", "in", "on", "for", "game", "video"}
+
+
+def ra_unmatched(games, cfg):
+    """RetroAchievements games that joined no other platform's game (Ronjan 2026-12-27): a running
+    list of question marks, each with the closest names already on the page. A game leaves the list
+    once it's merged (config merge) or confirmed a new game (config ra_new). The monthly checklist
+    email shows the list."""
+    confirmed = set(cfg.get("ra_new", {}))
+    on_page = {e["id"] for r in games for e in r["entries"]}
+    stale = sorted(confirmed - on_page)
+    if stale:
+        raise SystemExit(f"config/game_merges.json ra_new names entries that aren't on the page: {stale}")
+    others = [r for r in games if not all(e["id"].startswith("ra:") for e in r["entries"])]
+    out = []
+    for r in games:
+        ids = [e["id"] for e in r["entries"]]
+        if not all(i.startswith("ra:") for i in ids) or set(ids) & confirmed:
+            continue
+        k = key(r["name"])
+        words = set(k.split()) - STOP
+        scored = []
+        for o in others:
+            ok = key(o["name"])
+            owords = set(ok.split()) - STOP
+            # share of this game's words found in the other name ("Batman" in "Batman: Arkham Asylum")
+            overlap = len(words & owords) / len(words) if words else 0
+            ratio = SequenceMatcher(None, k, ok).ratio()
+            score = max(ratio, overlap)
+            if score >= 0.6:  # ties go to the closer spelling: "Tetris (Game Boy)" before "Puyo Puyo Tetris"
+                scored.append((round(score, 2), round(ratio, 2), o["name"], o["id"]))
+        scored.sort(key=lambda x: (-x[0], -x[1], x[2]))
+        out.append({"entries": ids, "name": r["name"],
+                    "console": next((e.get("console") for e in r["entries"] if e.get("console")), None),
+                    "first": r["first"],
+                    "closest": [{"name": n, "id": i, "score": sc} for sc, _, n, i in scored[:3]]})
+    (DATA / "ra_unmatched.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
+    print(f"retroachievements: {len(out)} game(s) matched nothing on the page and aren't confirmed new")
 
 
 if __name__ == "__main__":

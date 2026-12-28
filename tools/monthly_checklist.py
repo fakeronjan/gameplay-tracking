@@ -6,6 +6,7 @@ Pulls the repo, then checks:
   - PSN and Nintendo token expiry (repo variables)
   - games new since last month's email: series candidates, possible other versions,
     missing art or release date, names worth a look
+  - RetroAchievements games that matched nothing on the page (running list until resolved)
   - the daily update's runs over the past month
 and emails Ronjan a checklist. Gmail app password is finance-monitor's Keychain entry.
 
@@ -170,6 +171,21 @@ def new_game_items(games, known, series_cfg, release):
     return out, [g["id"] for g in games]
 
 
+def ra_item():
+    """RetroAchievements games that matched nothing on the page (build_games.ra_unmatched). They stay
+    on the list every month until merged or confirmed new in config/game_merges.json ra_new."""
+    path = ROOT / "docs/data/ra_unmatched.json"
+    flagged = json.loads(path.read_text()) if path.exists() else []
+    if not flagged:
+        return ("ok", "RetroAchievements matches", "every RetroAchievements game matches a game on the page or is confirmed new")
+    parts = []
+    for g in flagged:
+        close = ", ".join(c["name"] for c in g["closest"])
+        parts.append(f"{g['name']} ({g['console']}): " + (f"closest {close}" if close else "nothing close"))
+    return ("todo", "RetroAchievements matches",
+            "same game as one already on the page, or a new game? Ask Claude to merge or confirm: " + "; ".join(parts))
+
+
 # ---- pipeline ----------------------------------------------------------------------------
 def pipeline_item(today):
     since = (today - timedelta(days=31)).isoformat()
@@ -251,6 +267,7 @@ def main():
     known = set(state.get("known_ids") or [g["id"] for g in games])
     new_items, ids = new_game_items(games, known, series_cfg, release)
     items += new_items
+    items.append(ra_item())
     items.append(pipeline_item(today))
 
     head, page, text = render(items, month)
