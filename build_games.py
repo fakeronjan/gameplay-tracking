@@ -391,8 +391,18 @@ def entries_and_unlocks(cfg=None):
         if day >= start:
             for tid, m in games.items():
                 day_log[tid][day] = m
+    # Days a game was opened only to read its achievement list don't count as play (Ronjan 2026-12-27)
+    check_days = json.loads((HERE / "config" / "achievement_shots.json").read_text())["check_days"]
     for tid, t in load("nintendo.json")["titles"].items():
         eid = f"nintendo:{tid}"
+        t = dict(t)
+        skip = set(check_days.get(eid, {}))
+        if skip:
+            unlogged = sorted(skip - set(day_log.get(tid, {})))
+            if unlogged:  # a check day outside the daily log would silently change nothing
+                raise SystemExit(f"config/achievement_shots.json check_days: {eid} has no logged play on {unlogged}")
+            t["days_played"] -= len(skip)
+            t["minutes"] = (t["minutes"] or 0) - sum(day_log[tid].pop(d) for d in skip)
         # 3DS and Wii U records are whole days stamped midnight UTC: the day as is, no time zone shift
         whole_day = t["platform"] in ("3DS", "Wii U")
         first, last = ((t[k][:10] if whole_day else et_day(t[k])) if t[k] else None for k in ("first_played", "last_played"))

@@ -1,5 +1,5 @@
 {
- "_about": "Screenshots taken only to read an in-game achievement list (Ronjan 2026-12-27). They stay in the archives but stay off the galleries and don't count as days played. Add each capture session here when it's read into config/ios_achievements.json.",
+ "_about": "Achievement-list hygiene (Ronjan 2026-12-27). files: screenshots taken only to read an in-game achievement list; they stay in the archives but stay off the galleries and don't count as days played. check_days: days a game was opened only to read its achievement list, keyed by entry id; that day and its minutes don't count as play (Nintendo daily log). Add both for every capture session read into an achievement list.",
  "files": {
   "2026112417454400-F71343E393314FD6E37E8D19DA678A69.jpg": "Retro Bowl (Switch) Hall of Fame, 2026-11-24",
   "2026112417454900-F71343E393314FD6E37E8D19DA678A69.jpg": "Retro Bowl (Switch) Hall of Fame, 2026-11-24",
@@ -10,5 +10,10 @@
   "2026112417460200-F71343E393314FD6E37E8D19DA678A69.jpg": "Retro Bowl (Switch) Hall of Fame, 2026-11-24",
   "2026112417460400-F71343E393314FD6E37E8D19DA678A69.jpg": "Retro Bowl (Switch) Hall of Fame, 2026-11-24",
   "2026112417460600-F71343E393314FD6E37E8D19DA678A69.jpg": "Retro Bowl (Switch) Hall of Fame, 2026-11-24"
+ },
+ "check_days": {
+  "nintendo:0100c5b016e30000": {
+   "2026-11-24": "Retro Bowl (Switch) Hall of Fame read, 2 minutes"
+  }
  }
 }
