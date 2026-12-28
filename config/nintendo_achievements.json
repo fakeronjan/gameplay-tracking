@@ -1,0 +1,2258 @@
+{
+ "_about": "In-game achievement lists on Nintendo games, read from Ronjan's screenshots (Nintendo has no API; Ronjan 2026-12-27). Each earned tier is one unlock, named 'Name (tier)' when the achievement has more than one tier, like Ocarina of Time's Zelda Notes medals; the list's total counts every tier, earned or not. Super Mario Odyssey: Toadette's achievements (Power Moon List, Mushroom Kingdom 44-104); a date is the day the moon was collected from Toadette, who appears only after the ending, so the 11/11/2017 batch means 'earned by'. Animal Crossing: New Horizons: Nook Miles achievements, one card per achievement, each stamp a tier with its date. Readings: local/nintendo_achievements/. Capture files are in config/achievement_shots.json.",
+ "lists": {
+  "nintendo:0100000000010000": {
+   "captured": "2026-12-27",
+   "unit": "achievements",
+   "source": "40 Power Moon List captures 12/27/2026 8:56-8:57 PM, one per earned achievement; unearned names read greyed from the list",
+   "achievements": [
+    {
+     "name": "Rescue Princess Peach",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-11-11"
+      }
+     ]
+    },
+    {
+     "name": "Achieve World Peace",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-11-11"
+      }
+     ]
+    },
+    {
+     "name": "Power Moon Knight",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-11-11"
+      }
+     ]
+    },
+    {
+     "name": "Power Moon Wizard",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Power Moon Ruler",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2020-06-03"
+      }
+     ]
+    },
+    {
+     "name": "Regional Coin Shopper",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Flat Moon Finder",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Flat Moon Fanatic",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2019-10-27"
+      }
+     ]
+    },
+    {
+     "name": "Treasure Chest Hunter",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2019-10-27"
+      }
+     ]
+    },
+    {
+     "name": "Super Treasure Chest Hunter",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Note-Collecting World Tour",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-11-11"
+      }
+     ]
+    },
+    {
+     "name": "Note-Collecting Space Tour",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2020-06-10"
+      }
+     ]
+    },
+    {
+     "name": "Timer Challenge Amateur",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Timer Challenge Professional",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Captain Toad Meeter",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2018-01-01"
+      }
+     ]
+    },
+    {
+     "name": "Captain Toad Greeter",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Touring with Princess Peach",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Globe-Trotting with Princess Peach",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Master Sheep Herder",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Gaga for Goombette",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Lakitu Fishing Trip",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Flower-Growing Guru",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Flower-Growing Sage",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Running with Rabbits",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Racing with Rabbits",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2019-10-27"
+      }
+     ]
+    },
+    {
+     "name": "Ground Pound Instructor",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-31"
+      }
+     ]
+    },
+    {
+     "name": "Ground Pound Professor",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Rad Hatter",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-31"
+      }
+     ]
+    },
+    {
+     "name": "Super Rad Hatter",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Traveling-Bird Herder",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2019-10-27"
+      }
+     ]
+    },
+    {
+     "name": "Wearing It Well!",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-11-11"
+      }
+     ]
+    },
+    {
+     "name": "Wearing It Great!",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Wearing It Perfect!",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Hat-Seeking Missile",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Music Maestro",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Art Enthusiast",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Art Investigator",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Slots Machine",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2020-05-21"
+      }
+     ]
+    },
+    {
+     "name": "Koopa Freerunning MVP",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Koopa Freerunning Hall of Famer",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Supernaturally Sure-Footed",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Quizmaster",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Souvenir Sampler",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Souvenir Sleuth",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Souvenir Savant",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Capturing Novice",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-11-11"
+      }
+     ]
+    },
+    {
+     "name": "Capturing Apprentice",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-11-11"
+      }
+     ]
+    },
+    {
+     "name": "Capturing Master",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Hat Maven",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-11-11"
+      }
+     ]
+    },
+    {
+     "name": "Hat Icon",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2018-03-31"
+      }
+     ]
+    },
+    {
+     "name": "Fashion Maven",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-11-11"
+      }
+     ]
+    },
+    {
+     "name": "Fashion Icon",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2018-03-31"
+      }
+     ]
+    },
+    {
+     "name": "Moon Rock Liberator",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-31"
+      }
+     ]
+    },
+    {
+     "name": "World Warper",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Checkpoint Flagger",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-11-11"
+      }
+     ]
+    },
+    {
+     "name": "Checkpoint Flag Enthusiast",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2018-01-01"
+      }
+     ]
+    },
+    {
+     "name": "Loaded with Coins",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-11-11"
+      }
+     ]
+    },
+    {
+     "name": "Rolling in Coins",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-30"
+      }
+     ]
+    },
+    {
+     "name": "Swimming in Coins",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-31"
+      }
+     ]
+    },
+    {
+     "name": "Jump! Jump! Jump!",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2018-03-11"
+      }
+     ]
+    },
+    {
+     "name": "Fly, Cappy, Fly!",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": "2017-12-31"
+      }
+     ]
+    }
+   ]
+  },
+  "nintendo:01006f8002326000": {
+   "captured": "2026-12-27",
+   "unit": "achievements",
+   "source": "90 Nook Miles card captures 12/27/2026 8:59-9:00 PM, one per achievement",
+   "achievements": [
+    {
+     "name": "Cerseilani Miles!",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-20"
+      }
+     ]
+    },
+    {
+     "name": "Angling for Perfection!",
+     "tiers": [
+      {
+       "tier": "10",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": "100",
+       "earned": "2020-04-02"
+      },
+      {
+       "tier": "500",
+       "earned": "2020-05-09"
+      },
+      {
+       "tier": "2,000",
+       "earned": "2022-06-12"
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Island Ichthyologist",
+     "tiers": [
+      {
+       "tier": "10",
+       "earned": "2020-03-22"
+      },
+      {
+       "tier": "20",
+       "earned": "2020-03-31"
+      },
+      {
+       "tier": "40",
+       "earned": "2020-05-07"
+      },
+      {
+       "tier": "60",
+       "earned": "2022-06-10"
+      },
+      {
+       "tier": "80",
+       "earned": "2022-12-01"
+      }
+     ]
+    },
+    {
+     "name": "Island Togetherness",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-20"
+      },
+      {
+       "tier": "10",
+       "earned": "2020-04-30"
+      },
+      {
+       "tier": "20",
+       "earned": "2022-07-31"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "You've Got the Bug",
+     "tiers": [
+      {
+       "tier": "10",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": "100",
+       "earned": "2020-04-01"
+      },
+      {
+       "tier": "500",
+       "earned": "2020-05-27"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Bugs Don't Bug Me",
+     "tiers": [
+      {
+       "tier": "10",
+       "earned": "2020-03-22"
+      },
+      {
+       "tier": "20",
+       "earned": "2020-04-04"
+      },
+      {
+       "tier": "40",
+       "earned": "2020-05-11"
+      },
+      {
+       "tier": "60",
+       "earned": "2022-07-01"
+      },
+      {
+       "tier": "80",
+       "earned": "2022-09-04"
+      }
+     ]
+    },
+    {
+     "name": "Have a Nice DIY!",
+     "tiers": [
+      {
+       "tier": "10",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": "50",
+       "earned": "2020-03-25"
+      },
+      {
+       "tier": "100",
+       "earned": "2020-04-10"
+      },
+      {
+       "tier": "150",
+       "earned": "2020-07-05"
+      },
+      {
+       "tier": "200",
+       "earned": "2022-05-03"
+      }
+     ]
+    },
+    {
+     "name": "Deep Dive",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2021-02-20"
+      },
+      {
+       "tier": "50",
+       "earned": "2022-04-03"
+      },
+      {
+       "tier": "250",
+       "earned": "2022-05-24"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Underwater Understudy",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2021-02-20"
+      },
+      {
+       "tier": "10",
+       "earned": "2022-04-01"
+      },
+      {
+       "tier": "20",
+       "earned": "2022-05-22"
+      },
+      {
+       "tier": "30",
+       "earned": "2022-07-03"
+      },
+      {
+       "tier": "40",
+       "earned": "2024-03-01"
+      }
+     ]
+    },
+    {
+     "name": "DIY Tools",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": "50",
+       "earned": "2020-04-02"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "DIY Furniture",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2020-03-23"
+      },
+      {
+       "tier": "50",
+       "earned": "2020-04-04"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Furniture Freshener",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Rough-hewn",
+     "tiers": [
+      {
+       "tier": "20",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": "100",
+       "earned": "2020-03-22"
+      },
+      {
+       "tier": "500",
+       "earned": "2020-03-28"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Writing a Cookbook?",
+     "tiers": [
+      {
+       "tier": "10",
+       "earned": "2022-04-20"
+      },
+      {
+       "tier": "30",
+       "earned": "2022-05-03"
+      },
+      {
+       "tier": "50",
+       "earned": "2023-06-04"
+      }
+     ]
+    },
+    {
+     "name": "Mmm-Mmm-Miles!",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2022-05-03"
+      },
+      {
+       "tier": "30",
+       "earned": "2022-05-24"
+      },
+      {
+       "tier": "100",
+       "earned": "2022-06-17"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Trashed Tools",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": "20",
+       "earned": "2020-03-25"
+      },
+      {
+       "tier": "50",
+       "earned": "2020-04-12"
+      },
+      {
+       "tier": "100",
+       "earned": "2022-04-13"
+      },
+      {
+       "tier": "200",
+       "earned": "2022-07-10"
+      }
+     ]
+    },
+    {
+     "name": "Bona Fide Bone Finder!",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-22"
+      }
+     ]
+    },
+    {
+     "name": "Fossil Assessment",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2020-03-22"
+      },
+      {
+       "tier": "30",
+       "earned": "2020-03-31"
+      },
+      {
+       "tier": "100",
+       "earned": "2020-04-22"
+      },
+      {
+       "tier": "300",
+       "earned": "2022-04-03"
+      },
+      {
+       "tier": "500",
+       "earned": "2022-05-20"
+      }
+     ]
+    },
+    {
+     "name": "Nice to Meet You, Gyroid!",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2022-04-21"
+      }
+     ]
+    },
+    {
+     "name": "Gyroid Getter",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2022-04-23"
+      },
+      {
+       "tier": "15",
+       "earned": "2022-05-04"
+      },
+      {
+       "tier": "20",
+       "earned": "2022-05-23"
+      }
+     ]
+    },
+    {
+     "name": "Greedy Weeder",
+     "tiers": [
+      {
+       "tier": "50",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": "200",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": "1,000",
+       "earned": "2020-03-28"
+      },
+      {
+       "tier": "2,000",
+       "earned": "2021-01-30"
+      },
+      {
+       "tier": "3,000",
+       "earned": "2022-09-17"
+      }
+     ]
+    },
+    {
+     "name": "Flower Power",
+     "tiers": [
+      {
+       "tier": "10",
+       "earned": "2020-04-23"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Flower Tender",
+     "tiers": [
+      {
+       "tier": "10",
+       "earned": "2020-03-22"
+      },
+      {
+       "tier": "50",
+       "earned": "2020-04-23"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Tomorrow's Trees Today",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Pick of the Bunch",
+     "tiers": [
+      {
+       "tier": "20",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": "100",
+       "earned": "2020-03-22"
+      },
+      {
+       "tier": "500",
+       "earned": "2020-04-16"
+      },
+      {
+       "tier": "1,000",
+       "earned": "2021-02-20"
+      },
+      {
+       "tier": "3,000",
+       "earned": "2022-06-02"
+      }
+     ]
+    },
+    {
+     "name": "Fruit Roots",
+     "tiers": [
+      {
+       "tier": "Cherry",
+       "earned": "2020-04-17"
+      },
+      {
+       "tier": "Orange",
+       "earned": "2020-04-14"
+      },
+      {
+       "tier": "Pear",
+       "earned": "2020-04-17"
+      },
+      {
+       "tier": "Peach",
+       "earned": "2020-04-17"
+      },
+      {
+       "tier": "Apple",
+       "earned": "2020-04-16"
+      },
+      {
+       "tier": "Coconut",
+       "earned": "2020-04-16"
+      }
+     ]
+    },
+    {
+     "name": "Shrubbery Hubbubbery",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-04-23"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Sprout Out Loud",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2022-05-05"
+      },
+      {
+       "tier": "20",
+       "earned": "2022-05-19"
+      },
+      {
+       "tier": "50",
+       "earned": "2022-05-29"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Executive Producer",
+     "tiers": [
+      {
+       "tier": "10",
+       "earned": "2022-05-05"
+      },
+      {
+       "tier": "50",
+       "earned": "2022-05-15"
+      },
+      {
+       "tier": "150",
+       "earned": "2022-05-27"
+      },
+      {
+       "tier": "500",
+       "earned": "2022-06-06"
+      },
+      {
+       "tier": "1,000",
+       "earned": "2022-06-17"
+      }
+     ]
+    },
+    {
+     "name": "Go Ahead. Be Shellfish!",
+     "tiers": [
+      {
+       "tier": "10",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": "50",
+       "earned": "2020-03-22"
+      },
+      {
+       "tier": "200",
+       "earned": "2020-04-19"
+      },
+      {
+       "tier": "500",
+       "earned": "2022-04-21"
+      },
+      {
+       "tier": "1,000",
+       "earned": "2022-05-16"
+      }
+     ]
+    },
+    {
+     "name": "Clam and Collected",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2020-03-26"
+      },
+      {
+       "tier": "20",
+       "earned": "2020-04-13"
+      },
+      {
+       "tier": "50",
+       "earned": "2022-06-12"
+      },
+      {
+       "tier": "100",
+       "earned": "2022-12-01"
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Trash Fishin'",
+     "tiers": [
+      {
+       "tier": "3",
+       "earned": "2020-03-23"
+      },
+      {
+       "tier": "10",
+       "earned": "2020-04-10"
+      },
+      {
+       "tier": "20",
+       "earned": "2020-04-19"
+      }
+     ]
+    },
+    {
+     "name": "Cast Master",
+     "tiers": [
+      {
+       "tier": "10",
+       "earned": "2020-03-23"
+      },
+      {
+       "tier": "50",
+       "earned": "2020-03-30"
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Dream House",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-22"
+      },
+      {
+       "tier": "2",
+       "earned": "2020-03-25"
+      },
+      {
+       "tier": "5",
+       "earned": "2020-05-24"
+      },
+      {
+       "tier": "6",
+       "earned": "2022-05-01"
+      },
+      {
+       "tier": "7",
+       "earned": "2022-06-07"
+      }
+     ]
+    },
+    {
+     "name": "Decorated Decorator",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-04-12"
+      }
+     ]
+    },
+    {
+     "name": "Hoard Reward",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": "15",
+       "earned": "2020-03-29"
+      },
+      {
+       "tier": "30",
+       "earned": "2020-04-05"
+      },
+      {
+       "tier": "100",
+       "earned": "2022-07-04"
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Good Things in Store!",
+     "tiers": [
+      {
+       "tier": "20",
+       "earned": "2020-04-02"
+      },
+      {
+       "tier": "50",
+       "earned": "2020-04-16"
+      },
+      {
+       "tier": "100",
+       "earned": "2021-02-15"
+      },
+      {
+       "tier": "200",
+       "earned": "2022-05-04"
+      },
+      {
+       "tier": "300",
+       "earned": "2022-05-14"
+      }
+     ]
+    },
+    {
+     "name": "Remarkable Remodeler",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2022-04-28"
+      },
+      {
+       "tier": "3",
+       "earned": "2022-06-23"
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Smile Isle",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-28"
+      },
+      {
+       "tier": "10",
+       "earned": "2022-04-01"
+      },
+      {
+       "tier": "50",
+       "earned": "2022-09-02"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Reaction Ruler",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-25"
+      },
+      {
+       "tier": "10",
+       "earned": "2020-04-16"
+      },
+      {
+       "tier": "20",
+       "earned": "2020-12-25"
+      },
+      {
+       "tier": "30",
+       "earned": "2021-02-13"
+      },
+      {
+       "tier": "42",
+       "earned": "2022-03-25"
+      }
+     ]
+    },
+    {
+     "name": "Island Shutterbug",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-21"
+      }
+     ]
+    },
+    {
+     "name": "Edit Credit",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-20"
+      }
+     ]
+    },
+    {
+     "name": "NookPhone Life",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-21"
+      }
+     ]
+    },
+    {
+     "name": "That's One Smart Phone",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2022-06-06"
+      }
+     ]
+    },
+    {
+     "name": "Shop to It",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-11-26"
+      },
+      {
+       "tier": "20",
+       "earned": "2022-04-04"
+      },
+      {
+       "tier": "50",
+       "earned": "2022-04-29"
+      },
+      {
+       "tier": "100",
+       "earned": "2022-06-01"
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Growing Collection",
+     "tiers": [
+      {
+       "tier": "100",
+       "earned": "2020-03-30"
+      },
+      {
+       "tier": "200",
+       "earned": "2020-04-18"
+      },
+      {
+       "tier": "300",
+       "earned": "2020-11-08"
+      },
+      {
+       "tier": "400",
+       "earned": "2022-04-01"
+      },
+      {
+       "tier": "500",
+       "earned": "2022-04-17"
+      }
+     ]
+    },
+    {
+     "name": "Nook Miles for Miles!",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": "50",
+       "earned": "2020-04-01"
+      },
+      {
+       "tier": "200",
+       "earned": "2021-03-07"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "First-Time Buyer",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-21"
+      }
+     ]
+    },
+    {
+     "name": "Seller of Unwanted Stuff",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-21"
+      }
+     ]
+    },
+    {
+     "name": "Moving Fees Paid!",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-21"
+      }
+     ]
+    },
+    {
+     "name": "Bell Ringer",
+     "tiers": [
+      {
+       "tier": "5,000",
+       "earned": "2020-03-25"
+      },
+      {
+       "tier": "50,000",
+       "earned": "2020-04-13"
+      },
+      {
+       "tier": "500,000",
+       "earned": "2022-04-09"
+      },
+      {
+       "tier": "2,000,000",
+       "earned": "2022-07-01"
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Miles for Stalkholders",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-29"
+      }
+     ]
+    },
+    {
+     "name": "Cornering the Stalk Market",
+     "tiers": [
+      {
+       "tier": "1,000",
+       "earned": "2022-06-06"
+      },
+      {
+       "tier": "10,000",
+       "earned": "2022-06-06"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "No More Loan Payments!",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-24"
+      }
+     ]
+    },
+    {
+     "name": "Bulletin-Board Benefit",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-29"
+      }
+     ]
+    },
+    {
+     "name": "Popular Pen Pal",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2022-04-11"
+      },
+      {
+       "tier": "20",
+       "earned": "2022-04-22"
+      },
+      {
+       "tier": "50",
+       "earned": "2022-05-17"
+      },
+      {
+       "tier": "100",
+       "earned": "2022-07-06"
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Flea Flicker",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-04-06"
+      },
+      {
+       "tier": "5",
+       "earned": "2022-07-03"
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Cicada Memories",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2022-07-02"
+      }
+     ]
+    },
+    {
+     "name": "Taking the Sting Out",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-05-17"
+      }
+     ]
+    },
+    {
+     "name": "Faint of Heart",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-21"
+      }
+     ]
+    },
+    {
+     "name": "Faked Out!",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2022-05-14"
+      }
+     ]
+    },
+    {
+     "name": "Lost Treasure",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-04-02"
+      }
+     ]
+    },
+    {
+     "name": "It's Raining Treasure!",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2020-04-02"
+      },
+      {
+       "tier": "20",
+       "earned": "2020-04-11"
+      },
+      {
+       "tier": "50",
+       "earned": "2022-05-02"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Fun with Fences",
+     "tiers": [
+      {
+       "tier": "20",
+       "earned": "2020-04-23"
+      }
+     ]
+    },
+    {
+     "name": "Wishes Come True",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2022-04-16"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Exterior Decorator",
+     "tiers": [
+      {
+       "tier": "10",
+       "earned": "2020-03-25"
+      }
+     ]
+    },
+    {
+     "name": "Cerseilani Icons",
+     "tiers": [
+      {
+       "tier": "Flag",
+       "earned": "2020-04-03"
+      },
+      {
+       "tier": "Tune",
+       "earned": "2020-04-03"
+      }
+     ]
+    },
+    {
+     "name": "Island Designer",
+     "tiers": [
+      {
+       "tier": "Path",
+       "earned": "2022-04-19"
+      },
+      {
+       "tier": "River",
+       "earned": "2022-04-19"
+      },
+      {
+       "tier": "Cliff",
+       "earned": "2022-04-19"
+      }
+     ]
+    },
+    {
+     "name": "Wispy Island Secrets",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-04-18"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Gulliver's Travails",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-22"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "K.K. Mania",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2022-04-19"
+      },
+      {
+       "tier": "10",
+       "earned": "2022-07-24"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "True Patron of the Arts",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-12-28"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "You Otter Know",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2022-04-01"
+      },
+      {
+       "tier": "10",
+       "earned": "2022-06-10"
+      },
+      {
+       "tier": "20",
+       "earned": "2022-09-01"
+      }
+     ]
+    },
+    {
+     "name": "Set Sail for Adventure",
+     "tiers": [
+      {
+       "tier": "3",
+       "earned": "2022-04-22"
+      },
+      {
+       "tier": "10",
+       "earned": "2022-05-04"
+      },
+      {
+       "tier": "20",
+       "earned": "2023-05-21"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Come Home to the Roost",
+     "tiers": [
+      {
+       "tier": "5",
+       "earned": "2022-04-28"
+      },
+      {
+       "tier": "10",
+       "earned": "2022-05-03"
+      },
+      {
+       "tier": "20",
+       "earned": "2022-05-16"
+      },
+      {
+       "tier": "30",
+       "earned": "2022-05-26"
+      },
+      {
+       "tier": "50",
+       "earned": "2022-06-16"
+      }
+     ]
+    },
+    {
+     "name": "Stretch to Refresh!",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Decorate a Hotel Room",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2026-02-09"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "DIY Goods Wanted!",
+     "tiers": [
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "True Friends",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-04-17"
+      },
+      {
+       "tier": "2",
+       "earned": "2020-04-18"
+      },
+      {
+       "tier": "3",
+       "earned": "2020-04-21"
+      }
+     ]
+    },
+    {
+     "name": "Birthday Celebration",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-04-22"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Happy Birthday!",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2022-08-19"
+      }
+     ]
+    },
+    {
+     "name": "Fishing Tourney!",
+     "tiers": [
+      {
+       "tier": "1st",
+       "earned": "2020-04-11"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Making a Change",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-04-10"
+      }
+     ]
+    },
+    {
+     "name": "First Custom Design!",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-20"
+      }
+     ]
+    },
+    {
+     "name": "Paydirt!",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-22"
+      }
+     ]
+    },
+    {
+     "name": "Shady Shakedown",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-21"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Golden Milestone",
+     "tiers": [
+      {
+       "tier": "Net",
+       "earned": "2022-10-10"
+      },
+      {
+       "tier": "Rod",
+       "earned": "2022-12-02"
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    },
+    {
+     "name": "Island and Yourland",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-03-29"
+      },
+      {
+       "tier": "5",
+       "earned": "2020-04-17"
+      },
+      {
+       "tier": "10",
+       "earned": "2022-04-11"
+      }
+     ]
+    },
+    {
+     "name": "Host the Most",
+     "tiers": [
+      {
+       "tier": "1",
+       "earned": "2020-04-02"
+      },
+      {
+       "tier": "5",
+       "earned": "2020-04-17"
+      },
+      {
+       "tier": "10",
+       "earned": "2020-04-17"
+      }
+     ]
+    },
+    {
+     "name": "Active Island Resident",
+     "tiers": [
+      {
+       "tier": "3",
+       "earned": "2020-03-23"
+      },
+      {
+       "tier": "20",
+       "earned": "2020-04-09"
+      },
+      {
+       "tier": "50",
+       "earned": "2020-05-12"
+      },
+      {
+       "tier": "100",
+       "earned": "2022-04-26"
+      },
+      {
+       "tier": null,
+       "earned": null
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

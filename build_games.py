@@ -393,10 +393,12 @@ def entries_and_unlocks(cfg=None):
                 day_log[tid][day] = m
     # Days a game was opened only to read its achievement list don't count as play (Ronjan 2026-12-27)
     check_days = json.loads((HERE / "config" / "achievement_shots.json").read_text())["check_days"]
+    last_logged = max((d for days in day_log.values() for d in days), default="")
     for tid, t in load("nintendo.json")["titles"].items():
         eid = f"nintendo:{tid}"
         t = dict(t)
-        skip = set(check_days.get(eid, {}))
+        # A day the daily log hasn't reached yet (today's check) applies once it's logged
+        skip = {d for d in check_days.get(eid, {}) if d <= last_logged}
         if skip:
             unlogged = sorted(skip - set(day_log.get(tid, {})))
             if unlogged:  # a check day outside the daily log would silently change nothing
@@ -466,6 +468,22 @@ def entries_and_unlocks(cfg=None):
         e["earned"] = sum(1 for m in zn["medals"] for t in m["tiers"] if t["earned"])
         e["total"] = 4 * len(zn["medals"])
         e["unlock_unit"] = "medals"
+
+    # In-game achievement lists on Nintendo games, read from screenshots (config/nintendo_achievements.json,
+    # Ronjan 2026-12-27): each earned tier is an unlock, like the Zelda Notes medals, and the total
+    # counts every tier, earned or not
+    n_ach = json.loads((HERE / "config" / "nintendo_achievements.json").read_text())
+    for eid, lst in n_ach["lists"].items():
+        e = entries.get(eid)
+        if e is None:
+            raise SystemExit(f"config/nintendo_achievements.json names {eid}, which has no play record")
+        tiers = [(a, t) for a in lst["achievements"] for t in a["tiers"]]
+        for a, t in tiers:
+            if t["earned"]:
+                unlocks.append({"entry": eid, "name": f"{a['name']} ({t['tier']})" if len(a["tiers"]) > 1 else a["name"],
+                                "detail": "", "kind": "achievement", "rarity": None, "earned": t["earned"], "icon": None})
+        e["earned"] = sum(1 for _, t in tiers if t["earned"])
+        e["total"] = len(tiers)
 
     posts, art = defaultdict(list), {}
     for p in load("miiverse.json")["posts"]:
