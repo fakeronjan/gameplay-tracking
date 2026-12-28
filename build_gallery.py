@@ -114,10 +114,14 @@ def add_camera(gallery):
     for s in cfg["shots"]:
         u = s["uuid"]
         src = sorted(PHOTOS.glob(f"{u[0]}/{u}_1_10[25]_c.jpeg")) or sorted(PHOTOS.glob(f"masters/{u[0]}/{u}_4_5005_c.jpeg"))
-        if not src:
-            raise SystemExit(f"config/camera_shots.json: no Photos preview for {u}")
         name = f"cam-{u[:13].lower()}.webp"
-        save_webp(src[-1], name)
+        # Photos can drop a preview it can rebuild from iCloud (3BF0B1F7, 2026-12-28); the
+        # saved webps are enough then
+        built = all((OUT / kind / name).exists() for kind in SIZES)
+        if not src and not built:
+            raise SystemExit(f"config/camera_shots.json: no Photos preview for {u}")
+        if not built:
+            save_webp(src[-1], name)
         by_game[s["game"]].append({"time": s["time"][:19], "img": name, **({"tall": True} if s.get("tall") else {})})
     for game, shots in by_game.items():
         gallery[f"camera:{game}"] = {"game": game, "total": len(shots), "shots": sorted(shots, key=lambda x: x["time"])}
