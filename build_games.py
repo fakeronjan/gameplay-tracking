@@ -365,6 +365,12 @@ def entries_and_unlocks(cfg=None):
                         "name": g["name"], "days": days, "minutes": g["minutes"], "earned": len(g["earned"]),
                         "total": g["total"], "art": g.get("art")}
 
+    # Play days only camera photos show (config/camera_shots.json play_days, Ronjan 2026-12-28)
+    for eid, days in json.loads((HERE / "config" / "camera_shots.json").read_text()).get("play_days", {}).items():
+        if eid not in entries:
+            raise SystemExit(f"config/camera_shots.json play_days names {eid}, which has no play record")
+        entries[eid]["days"] += days
+
     for name, g in load("switch.json")["games"].items():
         entries[f"switch:{g['ids'][0]}"] = {"family": "Nintendo", "platform": ", ".join(g.get("consoles", ["Switch"])), "name": name,
                                      "days": [c["time"][:10] for c in g["captures"]], "minutes": None,

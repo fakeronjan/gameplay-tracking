@@ -4203,6 +4203,36 @@
    "uuid": "B2709FF7-8DC3-4AF3-9FF7-52507D269F1B",
    "game": "The Legend of Zelda: Ocarina of Time (Switch 2)",
    "time": "2026-11-05T13:44:12"
+  },
+  {
+   "uuid": "15F615A9-9CE2-4979-BC4F-BF7E30E464AD",
+   "game": "Metroid: Zero Mission",
+   "time": "2026-12-25T18:19:04"
+  },
+  {
+   "uuid": "27B0A131-15AB-48A9-BA10-C31F5FE12052",
+   "game": "Metroid: Zero Mission",
+   "time": "2026-12-25T18:21:46"
+  },
+  {
+   "uuid": "82EFE387-446C-4CC5-8E3E-71B769ABC0E7",
+   "game": "Metroid: Zero Mission",
+   "time": "2026-12-25T18:19:29"
+  },
+  {
+   "uuid": "CF7A8CF2-48F8-4262-9482-17C4EE75543D",
+   "game": "Super Mario World",
+   "time": "2026-12-21T13:34:18"
+  },
+  {
+   "uuid": "E025C574-9B04-49F4-8D25-139CF0F12F67",
+   "game": "Super Mario World",
+   "time": "2026-12-21T13:34:43"
+  },
+  {
+   "uuid": "EC117FB9-51CE-491E-ADBE-D38299BCD178",
+   "game": "Metroid: Zero Mission",
+   "time": "2026-12-25T18:22:22"
   }
  ],
  "camera_only_rows": [
@@ -4258,5 +4288,14 @@
   "ios-20210704_124035_f23a61b3.webp",
   "ios-20210821_100528_117049d4.webp",
   "ios-20210828_102739_3f440af0.webp"
- ]
+ ],
+ "_play_days": "Days a game was played that no platform logged, shown by camera photos (Ronjan 2026-12-28: the Thor handheld was offline on the cruise, so RetroAchievements has no record). Keyed by the entry id the day belongs to.",
+ "play_days": {
+  "ra:228": [
+   "2026-12-21"
+  ],
+  "ra:534": [
+   "2026-12-25"
+  ]
+ }
 }
