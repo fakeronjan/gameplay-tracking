@@ -12,12 +12,48 @@
      "id": "82635",
      "name": "What is a Man?",
      "rarity": 90.0
+    },
+    {
+     "detail": "Defeat Gaibon and Slogra in the Alchemy Laboratory with Alucard",
+     "earned": "2026-12-29T00:32:05Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/89860.png",
+     "id": "82637",
+     "name": "Demonic Duo",
+     "rarity": 52.2
+    },
+    {
+     "detail": "Defeat the Doppleganger10 in the Outer Wall with Alucard",
+     "earned": "2026-12-29T00:52:11Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/89865.png",
+     "id": "82643",
+     "name": "Shadow in the Mirror",
+     "rarity": 39.7
+    },
+    {
+     "detail": "Acquire the Jewel of Open from the master librarian",
+     "earned": "2026-12-29T01:03:56Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/89062.png",
+     "id": "82646",
+     "name": "Magical Key",
+     "rarity": 34.8
+    },
+    {
+     "detail": "Find the Leap Stone",
+     "earned": "2026-12-29T01:45:03Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/89068.png",
+     "id": "82655",
+     "name": "Black Wings",
+     "rarity": 30.5
     }
    ],
    "icon": "https://media.retroachievements.org/Images/085764.png",
-   "last_award": "2026-12-28T00:43:06+00:00",
-   "last_played": "2026-12-28T00:51:15Z",
-   "minutes": 15,
+   "last_award": "2026-12-29T01:45:03+00:00",
+   "last_played": "2026-12-29T02:05:09Z",
+   "minutes": 126,
    "name": "Castlevania: Symphony of the Night",
    "parent": null,
    "total": 105
@@ -1297,5 +1333,5 @@
    "total": 84
   }
  },
- "updated": "2026-12-28T23:30:21Z"
+ "updated": "2026-12-29T10:43:17Z"
 }

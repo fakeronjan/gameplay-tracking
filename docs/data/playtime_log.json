@@ -358,5 +358,13 @@
   "name": "SUPER MARIO ODYSSEY",
   "platform": "nintendo",
   "time": "2026-12-28T10:43:13Z"
+ },
+ {
+  "id": "11240",
+  "minutes_delta": 111,
+  "minutes_total": 126,
+  "name": "Castlevania: Symphony of the Night",
+  "platform": "ra",
+  "time": "2026-12-29T10:43:17Z"
  }
 ]

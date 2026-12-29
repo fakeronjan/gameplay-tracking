@@ -7256,16 +7256,16 @@
   "launched": "1995-09-09",
   "last": {
    "kind": "played",
-   "date": "2026-12-27"
+   "date": "2026-12-28"
   },
   "have": false,
   "on": null,
   "elsewhere": {
    "games": 3,
-   "hours": 67,
+   "hours": 69,
    "est": true,
    "first": "2007-03-21",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "top": "Final Fantasy VII",
    "top_id": "final-fantasy-vii",
    "rows": [
@@ -7284,10 +7284,10 @@
      "id": "castlevania-symphony-of-the-night",
      "name": "Castlevania: Symphony of the Night",
      "img": null,
-     "hours": 16.6,
+     "hours": 18.5,
      "est": true,
      "first": "2007-03-21",
-     "last": "2026-12-27",
+     "last": "2026-12-28",
      "family_play": false,
      "on": "360, RetroAchievements, Xbox, iOS"
     },

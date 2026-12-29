@@ -1,6 +1,50 @@
 [
  {
   "entry": "ra:11240",
+  "name": "Black Wings",
+  "detail": "Find the Leap Stone",
+  "kind": "achievement",
+  "rarity": 30.5,
+  "earned": "2026-12-29T01:45:03Z",
+  "icon": "https://media.retroachievements.org/Badge/89068.png",
+  "game": "castlevania-symphony-of-the-night",
+  "img": "img/u/799ff55671d79088.webp"
+ },
+ {
+  "entry": "ra:11240",
+  "name": "Magical Key",
+  "detail": "Acquire the Jewel of Open from the master librarian",
+  "kind": "achievement",
+  "rarity": 34.8,
+  "earned": "2026-12-29T01:03:56Z",
+  "icon": "https://media.retroachievements.org/Badge/89062.png",
+  "game": "castlevania-symphony-of-the-night",
+  "img": "img/u/d1529c8642f48f45.webp"
+ },
+ {
+  "entry": "ra:11240",
+  "name": "Shadow in the Mirror",
+  "detail": "Defeat the Doppleganger10 in the Outer Wall with Alucard",
+  "kind": "achievement",
+  "rarity": 39.7,
+  "earned": "2026-12-29T00:52:11Z",
+  "icon": "https://media.retroachievements.org/Badge/89865.png",
+  "game": "castlevania-symphony-of-the-night",
+  "img": "img/u/d30140030aea3469.webp"
+ },
+ {
+  "entry": "ra:11240",
+  "name": "Demonic Duo",
+  "detail": "Defeat Gaibon and Slogra in the Alchemy Laboratory with Alucard",
+  "kind": "achievement",
+  "rarity": 52.2,
+  "earned": "2026-12-29T00:32:05Z",
+  "icon": "https://media.retroachievements.org/Badge/89860.png",
+  "game": "castlevania-symphony-of-the-night",
+  "img": "img/u/1c34579ae7717067.webp"
+ },
+ {
+  "entry": "ra:11240",
   "name": "What is a Man?",
   "detail": "Defeat Dracula in the prologue ",
   "kind": "achievement",
