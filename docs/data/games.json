@@ -1,5 +1,91 @@
 [
  {
+  "id": "octopath-traveler-0",
+  "name": "Octopath Traveler 0",
+  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/87145103-0116-453c-999c-bf3691b9e647.png",
+  "first": "2025-12-22",
+  "last": "2026-12-29",
+  "days": [
+   "2025-12-22",
+   "2025-12-24",
+   "2025-12-25",
+   "2025-12-26",
+   "2026-12-29"
+  ],
+  "families": [
+   "PlayStation"
+  ],
+  "days_by_family": {
+   "PlayStation": [
+    "2025-12-22",
+    "2025-12-24",
+    "2025-12-25",
+    "2025-12-26",
+    "2026-12-29"
+   ]
+  },
+  "days_by_platform": {
+   "PlayStation|PS5|": 5
+  },
+  "days_played": 5,
+  "spans": [
+   [
+    "2025-12-22",
+    "2026-12-29",
+    "PlayStation"
+   ]
+  ],
+  "family_play": true,
+  "timeline_always": false,
+  "hours": 23.5,
+  "hours_estimated": false,
+  "estimated_from": [],
+  "sessions": 15,
+  "entries": [
+   {
+    "id": "psn-played:PPSA28492_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Octopath Traveler 0",
+    "minutes": 1412,
+    "sessions": 15,
+    "earned": null,
+    "total": null,
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0607/71e29053cde091e8856b70f9cb8766d0312f1330414a24fb.png",
+    "modeled_hours": {
+     "2025-12": 1216.0,
+     "2026-12": 196.0
+    },
+    "span": [
+     "2025-12-22",
+     "2026-12-29"
+    ],
+    "first": "2025-12-22",
+    "last": "2026-12-29"
+   },
+   {
+    "id": "psn:NPWR49974_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Octopath Traveler 0",
+    "minutes": null,
+    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/87145103-0116-453c-999c-bf3691b9e647.png",
+    "earned": 13,
+    "total": 37,
+    "first": "2025-12-22",
+    "last": "2025-12-26",
+    "earned_by_year": {
+     "2025": 13
+    }
+   }
+  ],
+  "released": "2025-12-04",
+  "series": [
+   "octopath-traveler"
+  ],
+  "img": "img/g/017c479bf024de12.webp"
+ },
+ {
   "id": "castlevania-symphony-of-the-night",
   "name": "Castlevania: Symphony of the Night",
   "art": "http://store-images.s-microsoft.com/image/apps.63753.69915219740150452.61c57a66-fc91-4bc8-ad7d-78892f9d50a2.11a44c1c-2ec7-4f5a-a010-4eb453a0e9f7",
@@ -3159,92 +3245,6 @@
    "octopath-traveler"
   ],
   "img": "img/g/a6eb37464b88482f.webp"
- },
- {
-  "id": "octopath-traveler-0",
-  "name": "Octopath Traveler 0",
-  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/87145103-0116-453c-999c-bf3691b9e647.png",
-  "first": "2025-12-22",
-  "last": "2026-12-19",
-  "days": [
-   "2025-12-22",
-   "2025-12-24",
-   "2025-12-25",
-   "2025-12-26",
-   "2026-12-19"
-  ],
-  "families": [
-   "PlayStation"
-  ],
-  "days_by_family": {
-   "PlayStation": [
-    "2025-12-22",
-    "2025-12-24",
-    "2025-12-25",
-    "2025-12-26",
-    "2026-12-19"
-   ]
-  },
-  "days_by_platform": {
-   "PlayStation|PS5|": 5
-  },
-  "days_played": 5,
-  "spans": [
-   [
-    "2025-12-22",
-    "2026-12-19",
-    "PlayStation"
-   ]
-  ],
-  "family_play": true,
-  "timeline_always": false,
-  "hours": 20.7,
-  "hours_estimated": false,
-  "estimated_from": [],
-  "sessions": 14,
-  "entries": [
-   {
-    "id": "psn-played:PPSA28492_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Octopath Traveler 0",
-    "minutes": 1241,
-    "sessions": 14,
-    "earned": null,
-    "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0607/71e29053cde091e8856b70f9cb8766d0312f1330414a24fb.png",
-    "modeled_hours": {
-     "2025-12": 1216.0,
-     "2026-12": 25.0
-    },
-    "span": [
-     "2025-12-22",
-     "2026-12-19"
-    ],
-    "first": "2025-12-22",
-    "last": "2026-12-19"
-   },
-   {
-    "id": "psn:NPWR49974_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Octopath Traveler 0",
-    "minutes": null,
-    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/87145103-0116-453c-999c-bf3691b9e647.png",
-    "earned": 13,
-    "total": 37,
-    "first": "2025-12-22",
-    "last": "2025-12-26",
-    "earned_by_year": {
-     "2025": 13
-    }
-   }
-  ],
-  "released": "2025-12-04",
-  "series": [
-   "octopath-traveler"
-  ],
-  "img": "img/g/017c479bf024de12.webp"
  },
  {
   "id": "madden-nfl-27",

@@ -3033,10 +3033,10 @@
    "concept_id": 10014094,
    "first_played": "2025-12-23T01:49:55.650000Z",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0607/71e29053cde091e8856b70f9cb8766d0312f1330414a24fb.png",
-   "last_played": "2026-12-19T15:26:30.440000Z",
-   "minutes": 1241,
+   "last_played": "2026-12-30T01:37:04.750000Z",
+   "minutes": 1412,
    "name": "OCTOPATH TRAVELER 0 PS4 & PS5",
-   "play_count": 14,
+   "play_count": 15,
    "trophy_lists": [
     "NPWR49974_00"
    ]
@@ -32876,7 +32876,7 @@
     "silver": 0
    },
    "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/87145103-0116-453c-999c-bf3691b9e647.png",
-   "last_updated": "2025-12-26T17:43:59Z",
+   "last_updated": "2026-12-30T01:13:56Z",
    "name": "OCTOPATH TRAVELER 0",
    "platform": "PS5",
    "progress": 18,
@@ -32889,7 +32889,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/d7837682-7567-4ffb-b1dd-fe3bee03d871.png",
      "id": 1,
      "name": "First Break",
-     "rarity": 94.5,
+     "rarity": 94.2,
      "type": "bronze"
     },
     {
@@ -32899,7 +32899,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/c50689f1-3a63-4e17-bf8b-09c421418c18.png",
      "id": 2,
      "name": "Max Boost",
-     "rarity": 91.2,
+     "rarity": 90.7,
      "type": "bronze"
     },
     {
@@ -32909,7 +32909,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/d5db99fa-2f20-4ef8-af40-806693e376c7.png",
      "id": 3,
      "name": "A New Skill",
-     "rarity": 89.1,
+     "rarity": 88.5,
      "type": "bronze"
     },
     {
@@ -32919,7 +32919,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/1f4b746a-4bb3-49be-bcba-cfeb9bc61481.png",
      "id": 5,
      "name": "Ring of the Flamebringer",
-     "rarity": 89.5,
+     "rarity": 88.9,
      "type": "bronze"
     },
     {
@@ -32929,7 +32929,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/5fca42b6-04b5-4b00-9d15-ed982ac751e5.png",
      "id": 16,
      "name": "The First Invitation",
-     "rarity": 88.3,
+     "rarity": 87.7,
      "type": "bronze"
     },
     {
@@ -32939,7 +32939,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/2b5a507b-d5a9-42a0-81a2-88a7e38bb537.png",
      "id": 15,
      "name": "The First Construction",
-     "rarity": 87.9,
+     "rarity": 87.3,
      "type": "bronze"
     },
     {
@@ -32949,7 +32949,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/3dfe29a9-4dd0-4ce7-8835-5a648058c9b6.png",
      "id": 17,
      "name": "The Tavern and Hub",
-     "rarity": 86.3,
+     "rarity": 85.6,
      "type": "bronze"
     },
     {
@@ -32959,7 +32959,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/615f492a-25a2-4b77-993b-50a42ce964bb.png",
      "id": 18,
      "name": "Freshly Grown Vegetables",
-     "rarity": 81.5,
+     "rarity": 80.8,
      "type": "bronze"
     },
     {
@@ -32969,7 +32969,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/0cb49075-d044-4767-8ee6-a8514228d8fd.png",
      "id": 4,
      "name": "Octopath Battler",
-     "rarity": 76.6,
+     "rarity": 75.9,
      "type": "bronze"
     },
     {
@@ -32979,7 +32979,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/c2056bfc-aee5-4dad-86e9-411678251907.png",
      "id": 8,
      "name": "Ring of the Prince of Thieves",
-     "rarity": 73.6,
+     "rarity": 72.9,
      "type": "bronze"
     },
     {
@@ -32989,7 +32989,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/e3717076-fab7-497c-af85-c1fe1f7ae792.png",
      "id": 6,
      "name": "Ring of the Huntress",
-     "rarity": 73.3,
+     "rarity": 72.6,
      "type": "bronze"
     },
     {
@@ -32999,7 +32999,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/dea436a9-e0a4-4884-83fb-61b804244f85.png",
      "id": 7,
      "name": "Ring of the Thunderblade",
-     "rarity": 73.4,
+     "rarity": 72.6,
      "type": "bronze"
     },
     {
@@ -33009,7 +33009,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/c142cb31-e5dd-49ba-b52d-6b0ce2a50a44.png",
      "id": 19,
      "name": "A Dependable Merchant",
-     "rarity": 66.6,
+     "rarity": 65.9,
      "type": "bronze"
     }
    ]
@@ -34071,5 +34071,5 @@
    ]
   }
  },
- "updated": "2026-12-29T20:57:16Z"
+ "updated": "2026-12-30T10:43:16Z"
 }

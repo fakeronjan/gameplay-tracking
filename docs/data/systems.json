@@ -3422,15 +3422,15 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-12-19"
+   "date": "2026-12-29"
   },
   "have": true,
   "on": {
    "games": 83,
-   "hours": 1162,
+   "hours": 1165,
    "est": true,
    "first": "2022-07-08",
-   "last": "2026-12-19",
+   "last": "2026-12-29",
    "top": "EA Sports College Football 25",
    "top_id": "ea-sports-college-football-25",
    "rows": [
@@ -3567,6 +3567,17 @@
      "on": "PS5"
     },
     {
+     "id": "octopath-traveler-0",
+     "name": "Octopath Traveler 0",
+     "img": null,
+     "hours": 23.5,
+     "est": false,
+     "first": "2025-12-22",
+     "last": "2026-12-29",
+     "family_play": true,
+     "on": "PS5"
+    },
+    {
      "id": "lego-star-wars-the-skywalker-saga",
      "name": "LEGO Star Wars: The Skywalker Saga",
      "img": null,
@@ -3597,17 +3608,6 @@
      "first": "2025-03-09",
      "last": "2025-04-05",
      "family_play": false,
-     "on": "PS5"
-    },
-    {
-     "id": "octopath-traveler-0",
-     "name": "Octopath Traveler 0",
-     "img": null,
-     "hours": 20.7,
-     "est": false,
-     "first": "2025-12-22",
-     "last": "2026-12-19",
-     "family_play": true,
      "on": "PS5"
     },
     {
