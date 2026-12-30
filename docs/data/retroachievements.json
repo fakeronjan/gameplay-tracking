@@ -1,5 +1,85 @@
 {
  "games": {
+  "10073": {
+   "art": "https://retroachievements.org/Images/066357.png",
+   "console": "Nintendo 64",
+   "earned": [
+    {
+     "detail": "Complete the Dam mission on Agent",
+     "earned": "2026-12-30T14:54:22Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/487603.png",
+     "id": "93423",
+     "name": "Arkangelsk Dam [A]",
+     "rarity": 84.6
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/022585.png",
+   "last_award": "2026-12-30T14:54:22+00:00",
+   "last_played": "2026-12-30T14:55:02Z",
+   "minutes": 8,
+   "name": "GoldenEye 007",
+   "parent": null,
+   "total": 141
+  },
+  "10210": {
+   "art": "https://retroachievements.org/Images/065117.png",
+   "console": "Nintendo 64",
+   "earned": [
+    {
+     "detail": "In Spiral Mountain collect all the 1up trophies in a single life and without playing Bottle's Puzzle Minigame.",
+     "earned": "2026-12-30T15:10:52Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/234658.png",
+     "id": "211943",
+     "name": "In Spiral Mountain, Fields Are Green",
+     "rarity": 41.8
+    },
+    {
+     "detail": "Collect all Hollow Honeycombs in Spiral Mountain",
+     "earned": "2026-12-30T15:12:25Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/152438.png",
+     "id": "51073",
+     "name": "Spiral Mountain",
+     "rarity": 78.7
+    },
+    {
+     "detail": "Transform into Termite Banjo in Mumbo's Mountain",
+     "earned": "2026-12-30T15:35:02Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/152439.png",
+     "id": "48919",
+     "name": "Banjo the Termite",
+     "rarity": 82.8
+    },
+    {
+     "detail": "In Mumbo's Mountain collect all the 1up trophies in a single life.",
+     "earned": "2026-12-30T15:37:33Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/234659.png",
+     "id": "211944",
+     "name": "Surrounded by Sea",
+     "rarity": 67.6
+    },
+    {
+     "detail": "Open the 50 note door",
+     "earned": "2026-12-30T15:40:03Z",
+     "hardcore": false,
+     "icon": "https://media.retroachievements.org/Badge/234652.png",
+     "id": "211937",
+     "name": "Banjo",
+     "rarity": 71.4
+    }
+   ],
+   "icon": "https://media.retroachievements.org/Images/091553.png",
+   "last_award": "2026-12-30T15:40:03+00:00",
+   "last_played": "2026-12-30T15:42:25Z",
+   "minutes": 46,
+   "name": "Banjo-Kazooie",
+   "parent": null,
+   "total": 60
+  },
   "11240": {
    "art": "https://retroachievements.org/Images/072390.png",
    "console": "PlayStation",
@@ -1333,5 +1413,5 @@
    "total": 84
   }
  },
- "updated": "2026-12-30T10:43:16Z"
+ "updated": "2026-12-30T20:26:10Z"
 }

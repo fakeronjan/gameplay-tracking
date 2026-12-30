@@ -374,5 +374,29 @@
   "name": "OCTOPATH TRAVELER 0 PS4 & PS5",
   "platform": "psn",
   "time": "2026-12-30T10:43:16Z"
+ },
+ {
+  "id": "PPSA18286_00",
+  "minutes_delta": 1,
+  "minutes_total": 207,
+  "name": "OCTOPATH TRAVELER PS4＆PS5",
+  "platform": "psn",
+  "time": "2026-12-30T20:26:10Z"
+ },
+ {
+  "id": "10210",
+  "minutes_delta": 46,
+  "minutes_total": 46,
+  "name": "Banjo-Kazooie",
+  "platform": "ra",
+  "time": "2026-12-30T20:26:10Z"
+ },
+ {
+  "id": "10073",
+  "minutes_delta": 8,
+  "minutes_total": 8,
+  "name": "GoldenEye 007",
+  "platform": "ra",
+  "time": "2026-12-30T20:26:10Z"
  }
 ]

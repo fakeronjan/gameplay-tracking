@@ -2742,16 +2742,16 @@
   "launched": "1996-09-29",
   "last": {
    "kind": "played",
-   "date": "2026-09-06"
+   "date": "2026-12-30"
   },
   "have": false,
   "on": null,
   "elsewhere": {
    "games": 9,
-   "hours": 33,
+   "hours": 34,
    "est": true,
    "first": "2015-04-01",
-   "last": "2026-09-06",
+   "last": "2026-12-30",
    "top": "Switch Online Nintendo 64",
    "top_id": "switch-online-nintendo-64",
    "rows": [
@@ -2800,6 +2800,17 @@
      "on": "Wii U"
     },
     {
+     "id": "banjo-kazooie",
+     "name": "Banjo-Kazooie",
+     "img": null,
+     "hours": 1.5,
+     "est": true,
+     "first": "2016-02-14",
+     "last": "2026-12-30",
+     "family_play": false,
+     "on": "RetroAchievements, Xbox"
+    },
+    {
      "id": "the-legend-of-zelda-ocarina-of-time",
      "name": "The Legend of Zelda: Ocarina of Time (N64)",
      "img": null,
@@ -2809,17 +2820,6 @@
      "last": "2020-02-02",
      "family_play": false,
      "on": "Wii U"
-    },
-    {
-     "id": "banjo-kazooie",
-     "name": "Banjo-Kazooie",
-     "img": null,
-     "hours": 0.8,
-     "est": true,
-     "first": "2016-02-14",
-     "last": "2020-11-13",
-     "family_play": false,
-     "on": "Xbox"
     },
     {
      "id": "banjo-tooie",
@@ -2847,12 +2847,12 @@
      "id": "goldeneye-007",
      "name": "GoldenEye 007 (1997)",
      "img": null,
-     "hours": 0.1,
+     "hours": 0.2,
      "est": false,
      "first": "2023-01-29",
-     "last": "2023-01-29",
+     "last": "2026-12-30",
      "family_play": false,
-     "on": "Xbox"
+     "on": "RetroAchievements, Xbox"
     }
    ],
    "family_play": false
@@ -3422,7 +3422,7 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   },
   "have": true,
   "on": {
@@ -3430,7 +3430,7 @@
    "hours": 1165,
    "est": true,
    "first": "2022-07-08",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "top": "EA Sports College Football 25",
    "top_id": "ea-sports-college-football-25",
    "rows": [
@@ -3463,7 +3463,7 @@
      "hours": 108.2,
      "est": false,
      "first": "2023-02-11",
-     "last": "2026-12-19",
+     "last": "2026-12-30",
      "family_play": false,
      "on": "PS5"
     },
@@ -3933,10 +3933,10 @@
      "id": "octopath-traveler",
      "name": "Octopath Traveler",
      "img": null,
-     "hours": 3.4,
+     "hours": 3.5,
      "est": false,
      "first": "2024-07-27",
-     "last": "2024-07-30",
+     "last": "2026-12-30",
      "family_play": false,
      "on": "PS5"
     },

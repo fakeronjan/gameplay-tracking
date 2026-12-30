@@ -2599,10 +2599,10 @@
    "concept_id": 10005126,
    "first_played": "2023-03-04T19:50:32.900000Z",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3005/IsX7DgPyVdZJf1ZGGNhB1RrI.png",
-   "last_played": "2026-12-19T15:01:36.180000Z",
+   "last_played": "2026-12-30T14:25:41.440000Z",
    "minutes": 6367,
    "name": "OCTOPATH TRAVELER II PS4＆PS5",
-   "play_count": 76,
+   "play_count": 77,
    "trophy_lists": [
     "NPWR29560_00"
    ]
@@ -2788,10 +2788,10 @@
    "concept_id": 10009066,
    "first_played": "2024-07-27T18:30:28.280000Z",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/0205/755f66e01ccc5a73558e7cecff799c7ce451ed362c9346a7.png",
-   "last_played": "2024-07-31T00:23:32.540000Z",
-   "minutes": 206,
+   "last_played": "2026-12-30T14:24:57.380000Z",
+   "minutes": 207,
    "name": "OCTOPATH TRAVELER PS4＆PS5",
-   "play_count": 4,
+   "play_count": 5,
    "trophy_lists": [
     "NPWR39867_00"
    ]
@@ -34071,5 +34071,5 @@
    ]
   }
  },
- "updated": "2026-12-30T10:43:16Z"
+ "updated": "2026-12-30T20:26:10Z"
 }

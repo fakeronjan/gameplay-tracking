@@ -1,5 +1,71 @@
 [
  {
+  "entry": "ra:10210",
+  "name": "Banjo",
+  "detail": "Open the 50 note door",
+  "kind": "achievement",
+  "rarity": 71.4,
+  "earned": "2026-12-30T15:40:03Z",
+  "icon": "https://media.retroachievements.org/Badge/234652.png",
+  "game": "banjo-kazooie",
+  "img": "img/u/436ed7ddcd3d9006.webp"
+ },
+ {
+  "entry": "ra:10210",
+  "name": "Surrounded by Sea",
+  "detail": "In Mumbo's Mountain collect all the 1up trophies in a single life.",
+  "kind": "achievement",
+  "rarity": 67.6,
+  "earned": "2026-12-30T15:37:33Z",
+  "icon": "https://media.retroachievements.org/Badge/234659.png",
+  "game": "banjo-kazooie",
+  "img": "img/u/4aacec9f3408a0cf.webp"
+ },
+ {
+  "entry": "ra:10210",
+  "name": "Banjo the Termite",
+  "detail": "Transform into Termite Banjo in Mumbo's Mountain",
+  "kind": "achievement",
+  "rarity": 82.8,
+  "earned": "2026-12-30T15:35:02Z",
+  "icon": "https://media.retroachievements.org/Badge/152439.png",
+  "game": "banjo-kazooie",
+  "img": "img/u/6ec27cf583dcb267.webp"
+ },
+ {
+  "entry": "ra:10210",
+  "name": "Spiral Mountain",
+  "detail": "Collect all Hollow Honeycombs in Spiral Mountain",
+  "kind": "achievement",
+  "rarity": 78.7,
+  "earned": "2026-12-30T15:12:25Z",
+  "icon": "https://media.retroachievements.org/Badge/152438.png",
+  "game": "banjo-kazooie",
+  "img": "img/u/b2050ebd9e5ca17b.webp"
+ },
+ {
+  "entry": "ra:10210",
+  "name": "In Spiral Mountain, Fields Are Green",
+  "detail": "In Spiral Mountain collect all the 1up trophies in a single life and without playing Bottle's Puzzle Minigame.",
+  "kind": "achievement",
+  "rarity": 41.8,
+  "earned": "2026-12-30T15:10:52Z",
+  "icon": "https://media.retroachievements.org/Badge/234658.png",
+  "game": "banjo-kazooie",
+  "img": "img/u/c7466f81dbd01fa8.webp"
+ },
+ {
+  "entry": "ra:10073",
+  "name": "Arkangelsk Dam [A]",
+  "detail": "Complete the Dam mission on Agent",
+  "kind": "achievement",
+  "rarity": 84.6,
+  "earned": "2026-12-30T14:54:22Z",
+  "icon": "https://media.retroachievements.org/Badge/487603.png",
+  "game": "goldeneye-007",
+  "img": "img/u/04b626de1644c469.webp"
+ },
+ {
   "entry": "ra:11240",
   "name": "Black Wings",
   "detail": "Find the Leap Stone",

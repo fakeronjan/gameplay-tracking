@@ -1,5 +1,803 @@
 [
  {
+  "id": "octopath-traveler-ii",
+  "name": "Octopath Traveler II",
+  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29560_00/45317ab9-c524-47ed-bc6d-4ec7e2ec8e43.png",
+  "first": "2023-02-11",
+  "last": "2026-12-30",
+  "days": [
+   "2023-02-11",
+   "2023-02-14",
+   "2023-03-04",
+   "2023-03-05",
+   "2023-03-11",
+   "2023-03-26",
+   "2023-04-01",
+   "2023-04-02",
+   "2023-04-03",
+   "2023-04-04",
+   "2023-04-05",
+   "2023-04-16",
+   "2023-04-19",
+   "2023-04-22",
+   "2026-03-21",
+   "2026-12-30"
+  ],
+  "families": [
+   "PlayStation",
+   "Steam"
+  ],
+  "days_by_family": {
+   "PlayStation": [
+    "2023-02-11",
+    "2023-02-14",
+    "2023-03-04",
+    "2023-03-05",
+    "2023-03-11",
+    "2023-03-26",
+    "2023-04-01",
+    "2023-04-02",
+    "2023-04-03",
+    "2023-04-04",
+    "2023-04-05",
+    "2023-04-16",
+    "2023-04-19",
+    "2023-04-22",
+    "2026-12-30"
+   ],
+   "Steam": [
+    "2026-03-21"
+   ]
+  },
+  "days_by_platform": {
+   "PlayStation|PS5|": 15,
+   "Steam|PC|": 1
+  },
+  "days_played": 16,
+  "spans": [
+   [
+    "2023-02-11",
+    "2023-02-14",
+    "PlayStation"
+   ],
+   [
+    "2023-03-04",
+    "2026-12-30",
+    "PlayStation"
+   ]
+  ],
+  "family_play": false,
+  "timeline_always": false,
+  "hours": 108.4,
+  "hours_estimated": false,
+  "estimated_from": [],
+  "sessions": 79,
+  "entries": [
+   {
+    "id": "psn-played:PPSA10805_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Octopath Traveler II",
+    "minutes": 128,
+    "sessions": 2,
+    "earned": null,
+    "total": null,
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3005/IsX7DgPyVdZJf1ZGGNhB1RrI.png",
+    "modeled_hours": {
+     "2023-02": 128.0
+    },
+    "span": [
+     "2023-02-11",
+     "2023-02-14"
+    ],
+    "first": "2023-02-11",
+    "last": "2023-02-14"
+   },
+   {
+    "id": "psn-played:PPSA09797_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Octopath Traveler II",
+    "minutes": 6367,
+    "sessions": 77,
+    "earned": null,
+    "total": null,
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3005/IsX7DgPyVdZJf1ZGGNhB1RrI.png",
+    "modeled_hours": {
+     "2023-03": 2375.9,
+     "2023-04": 2323.2,
+     "2023-05": 479.3,
+     "2023-06": 83.0,
+     "2023-07": 34.8,
+     "2023-08": 23.4,
+     "2023-09": 17.4,
+     "2023-10": 14.1,
+     "2023-11": 10.8,
+     "2023-12": 8.9,
+     "2024-01": 7.1,
+     "2024-02": 5.3,
+     "2024-03": 4.6,
+     "2024-04": 3.7,
+     "2024-05": 3.2,
+     "2024-06": 2.6,
+     "2024-07": 2.3,
+     "2024-08": 2.0,
+     "2024-09": 1.7,
+     "2024-10": 1.6,
+     "2024-11": 1.4,
+     "2024-12": 1.3,
+     "2025-01": 1.2,
+     "2025-02": 1.1,
+     "2025-03": 1.3,
+     "2025-04": 2.6,
+     "2025-05": 15.9,
+     "2025-06": 126.4,
+     "2025-07": 246.0,
+     "2025-08": 31.3,
+     "2025-09": 4.2,
+     "2025-10": 1.3,
+     "2025-11": 1.0,
+     "2025-12": 1.0,
+     "2026-01": 0.9,
+     "2026-02": 0.8,
+     "2026-03": 0.9,
+     "2026-04": 0.9,
+     "2026-05": 0.9,
+     "2026-06": 0.9,
+     "2026-07": 0.9,
+     "2026-08": 1.0,
+     "2026-09": 1.5,
+     "2026-10": 6.6,
+     "2026-11": 49.0,
+     "2026-12": 461.8
+    },
+    "span": [
+     "2023-03-04",
+     "2026-12-30"
+    ],
+    "first": "2023-03-04",
+    "last": "2026-12-30"
+   },
+   {
+    "id": "psn:NPWR29560_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Octopath Traveler II",
+    "minutes": null,
+    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29560_00/45317ab9-c524-47ed-bc6d-4ec7e2ec8e43.png",
+    "earned": 27,
+    "total": 33,
+    "first": "2023-03-04",
+    "last": "2023-04-22",
+    "earned_by_year": {
+     "2023": 27
+    }
+   },
+   {
+    "id": "steam:1971650",
+    "family": "Steam",
+    "platform": "PC",
+    "name": "Octopath Traveler II",
+    "minutes": 7,
+    "earned": 0,
+    "total": 33,
+    "art": "https://cdn.cloudflare.steamstatic.com/steam/apps/1971650/header.jpg",
+    "first": "2026-03-21",
+    "last": "2026-03-21"
+   }
+  ],
+  "released": "2023-02-24",
+  "series": [
+   "octopath-traveler"
+  ],
+  "img": "img/g/a6eb37464b88482f.webp"
+ },
+ {
+  "id": "octopath-traveler",
+  "name": "Octopath Traveler",
+  "art": "https://img-eshop.cdn.nintendo.net/i/f38062570be139c883707da030a5ae16e645369c64f8628445fa47e40e5b6e18.jpg",
+  "first": "2018-07-13",
+  "last": "2026-12-30",
+  "days": [
+   "2018-07-13",
+   "2018-07-22",
+   "2018-07-29",
+   "2018-08-04",
+   "2021-03-26",
+   "2021-04-11",
+   "2021-04-12",
+   "2021-04-15",
+   "2021-04-25",
+   "2021-05-09",
+   "2021-05-16",
+   "2021-12-06",
+   "2021-12-26",
+   "2022-03-12",
+   "2023-01-27",
+   "2023-03-18",
+   "2023-03-26",
+   "2023-04-30",
+   "2024-07-27",
+   "2024-07-30",
+   "2026-12-30"
+  ],
+  "families": [
+   "Nintendo",
+   "PlayStation",
+   "Steam",
+   "Xbox"
+  ],
+  "days_by_family": {
+   "Nintendo": [
+    "2018-07-13",
+    "2018-07-22",
+    "2018-07-29",
+    "2018-08-04",
+    "2022-03-12"
+   ],
+   "PlayStation": [
+    "2024-07-27",
+    "2024-07-30",
+    "2026-12-30"
+   ],
+   "Steam": [
+    "2023-03-18",
+    "2023-03-26",
+    "2023-04-30"
+   ],
+   "Xbox": [
+    "2021-03-26",
+    "2021-04-11",
+    "2021-04-12",
+    "2021-04-15",
+    "2021-04-25",
+    "2021-05-09",
+    "2021-05-16",
+    "2021-12-06",
+    "2021-12-26",
+    "2023-01-27"
+   ]
+  },
+  "days_by_platform": {
+   "PlayStation|PS5|": 3,
+   "Xbox|Xbox|fakeronjan": 10,
+   "Steam|PC|": 3,
+   "Nintendo|Switch|": 11
+  },
+  "days_played": 27,
+  "spans": [
+   [
+    "2018-07-13",
+    "2022-03-12",
+    "Nintendo"
+   ],
+   [
+    "2021-03-26",
+    "2023-01-27",
+    "Xbox"
+   ],
+   [
+    "2023-03-18",
+    "2023-04-30",
+    "Steam"
+   ],
+   [
+    "2024-07-27",
+    "2026-12-30",
+    "PlayStation"
+   ]
+  ],
+  "family_play": false,
+  "timeline_always": false,
+  "hours": 47.3,
+  "hours_estimated": false,
+  "estimated_from": [],
+  "sessions": 5,
+  "entries": [
+   {
+    "id": "nintendo:010057d006492000",
+    "family": "Nintendo",
+    "platform": "Switch",
+    "name": "Octopath Traveler",
+    "minutes": 695,
+    "earned": null,
+    "total": null,
+    "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/c61fc3517ac5489da8c7b90a5b969b1f_512",
+    "days_played": 11,
+    "family_play": false,
+    "span": [
+     "2018-07-13",
+     "2022-03-12"
+    ],
+    "span_days": 11,
+    "modeled": {
+     "2018-07": [
+      5.27,
+      332.9
+     ],
+     "2018-08": [
+      3.34,
+      210.9
+     ],
+     "2018-09": [
+      0.43,
+      27.4
+     ],
+     "2018-10": [
+      0.18,
+      11.2
+     ],
+     "2018-11": [
+      0.12,
+      7.3
+     ],
+     "2018-12": [
+      0.09,
+      5.7
+     ],
+     "2019-01": [
+      0.07,
+      4.5
+     ],
+     "2019-02": [
+      0.05,
+      3.2
+     ],
+     "2019-03": [
+      0.04,
+      2.8
+     ],
+     "2019-04": [
+      0.03,
+      2.2
+     ],
+     "2019-05": [
+      0.03,
+      1.8
+     ],
+     "2019-06": [
+      0.02,
+      1.4
+     ],
+     "2019-07": [
+      0.02,
+      1.2
+     ],
+     "2019-08": [
+      0.02,
+      0.9
+     ],
+     "2019-09": [
+      0.01,
+      0.8
+     ],
+     "2019-10": [
+      0.01,
+      0.7
+     ],
+     "2019-11": [
+      0.01,
+      0.5
+     ],
+     "2019-12": [
+      0.01,
+      0.5
+     ],
+     "2020-01": [
+      0.01,
+      0.4
+     ],
+     "2020-02": [
+      0.01,
+      0.4
+     ],
+     "2020-03": [
+      0.01,
+      0.3
+     ],
+     "2020-04": [
+      0.0,
+      0.3
+     ],
+     "2020-05": [
+      0.0,
+      0.3
+     ],
+     "2020-06": [
+      0.0,
+      0.3
+     ],
+     "2020-07": [
+      0.0,
+      0.3
+     ],
+     "2020-08": [
+      0.0,
+      0.3
+     ],
+     "2020-09": [
+      0.0,
+      0.2
+     ],
+     "2020-10": [
+      0.0,
+      0.2
+     ],
+     "2020-11": [
+      0.0,
+      0.2
+     ],
+     "2020-12": [
+      0.0,
+      0.2
+     ],
+     "2021-01": [
+      0.0,
+      0.2
+     ],
+     "2021-02": [
+      0.0,
+      0.2
+     ],
+     "2021-03": [
+      0.0,
+      0.2
+     ],
+     "2021-04": [
+      0.0,
+      0.2
+     ],
+     "2021-05": [
+      0.0,
+      0.2
+     ],
+     "2021-06": [
+      0.0,
+      0.2
+     ],
+     "2021-07": [
+      0.0,
+      0.2
+     ],
+     "2021-08": [
+      0.0,
+      0.2
+     ],
+     "2021-09": [
+      0.0,
+      0.2
+     ],
+     "2021-10": [
+      0.0,
+      0.2
+     ],
+     "2021-11": [
+      0.0,
+      0.2
+     ],
+     "2021-12": [
+      0.0,
+      0.3
+     ],
+     "2022-01": [
+      0.01,
+      0.7
+     ],
+     "2022-02": [
+      0.06,
+      3.9
+     ],
+     "2022-03": [
+      1.08,
+      68.4
+     ]
+    },
+    "day_minutes": {},
+    "first": "2018-07-13",
+    "last": "2022-03-12"
+   },
+   {
+    "id": "switch:93C1C73A3BAF9123A15B9B24886B634B",
+    "family": "Nintendo",
+    "platform": "Switch",
+    "name": "Octopath Traveler",
+    "minutes": null,
+    "earned": null,
+    "total": null,
+    "art": "https://img-eshop.cdn.nintendo.net/i/f38062570be139c883707da030a5ae16e645369c64f8628445fa47e40e5b6e18.jpg",
+    "captures": 8,
+    "first": "2018-07-22",
+    "last": "2018-08-04"
+   },
+   {
+    "id": "xbox:fakeronjan:1718697574",
+    "family": "Xbox",
+    "platform": "Xbox",
+    "name": "Octopath Traveler",
+    "minutes": 1861,
+    "earned": 26,
+    "total": 0,
+    "gamertag": "fakeronjan",
+    "art": "http://store-images.s-microsoft.com/image/apps.18141.13539010844025035.cd25451c-c47c-45c8-b378-724488a9e769.8071ec1d-5580-4953-94a4-08c603c7e808",
+    "modeled_hours": {
+     "2021-03": 117.6,
+     "2021-04": 677.7,
+     "2021-05": 385.9,
+     "2021-06": 73.2,
+     "2021-07": 21.1,
+     "2021-08": 12.2,
+     "2021-09": 9.6,
+     "2021-10": 14.6,
+     "2021-11": 68.0,
+     "2021-12": 201.5,
+     "2022-01": 66.8,
+     "2022-02": 9.5,
+     "2022-03": 3.5,
+     "2022-04": 2.2,
+     "2022-05": 1.9,
+     "2022-06": 1.6,
+     "2022-07": 1.4,
+     "2022-08": 1.3,
+     "2022-09": 1.2,
+     "2022-10": 1.4,
+     "2022-11": 3.6,
+     "2022-12": 25.1,
+     "2023-01": 160.3
+    },
+    "span": [
+     "2021-03-26",
+     "2023-01-27"
+    ],
+    "first": "2021-03-26",
+    "last": "2023-01-27"
+   },
+   {
+    "id": "steam:921570",
+    "family": "Steam",
+    "platform": "PC",
+    "name": "Octopath Traveler",
+    "minutes": 75,
+    "earned": 9,
+    "total": 88,
+    "art": "https://cdn.cloudflare.steamstatic.com/steam/apps/921570/header.jpg",
+    "modeled_hours": {
+     "2023-03": 29.9,
+     "2023-04": 45.1
+    },
+    "span": [
+     "2023-03-18",
+     "2023-04-30"
+    ],
+    "first": "2023-03-18",
+    "last": "2023-04-30",
+    "earned_by_year": {
+     "2023": 9
+    }
+   },
+   {
+    "id": "psn-played:PPSA18286_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Octopath Traveler",
+    "minutes": 207,
+    "sessions": 5,
+    "earned": null,
+    "total": null,
+    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202405/0205/755f66e01ccc5a73558e7cecff799c7ce451ed362c9346a7.png",
+    "modeled_hours": {
+     "2024-07": 206.0,
+     "2026-12": 1.0
+    },
+    "span": [
+     "2024-07-27",
+     "2026-12-30"
+    ],
+    "first": "2024-07-27",
+    "last": "2026-12-30"
+   },
+   {
+    "id": "psn:NPWR39867_00",
+    "family": "PlayStation",
+    "platform": "PS5",
+    "name": "Octopath Traveler",
+    "minutes": null,
+    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39867_00/99ef71d1-0c56-48a6-94de-fd083db01381.png",
+    "earned": 5,
+    "total": 29,
+    "first": "2024-07-27",
+    "last": "2024-07-30",
+    "earned_by_year": {
+     "2024": 5
+    }
+   }
+  ],
+  "released": "2018-07-13",
+  "series": [
+   "octopath-traveler"
+  ],
+  "img": "img/g/309beb2471f27eaa.webp"
+ },
+ {
+  "id": "goldeneye-007",
+  "name": "GoldenEye 007 (1997)",
+  "art": "http://store-images.s-microsoft.com/image/apps.2158.14024294433653017.40ef41ab-6f85-4460-bdee-079089b18040.e7489875-412a-4040-bcf2-d2c176752478",
+  "first": "2023-01-29",
+  "last": "2026-12-30",
+  "days": [
+   "2023-01-29",
+   "2026-12-30"
+  ],
+  "families": [
+   "RetroAchievements",
+   "Xbox"
+  ],
+  "days_by_family": {
+   "RetroAchievements": [
+    "2026-12-30"
+   ],
+   "Xbox": [
+    "2023-01-29"
+   ]
+  },
+  "days_by_platform": {
+   "Xbox|Xbox|fakeronjan": 1,
+   "RetroAchievements|RetroAchievements|": 1
+  },
+  "days_played": 2,
+  "spans": [],
+  "family_play": false,
+  "timeline_always": false,
+  "hours": 0.2,
+  "hours_estimated": false,
+  "estimated_from": [],
+  "sessions": null,
+  "entries": [
+   {
+    "id": "xbox:fakeronjan:1766089184",
+    "family": "Xbox",
+    "platform": "Xbox",
+    "name": "GoldenEye 007",
+    "minutes": 7,
+    "earned": 1,
+    "total": 0,
+    "gamertag": "fakeronjan",
+    "art": "http://store-images.s-microsoft.com/image/apps.2158.14024294433653017.40ef41ab-6f85-4460-bdee-079089b18040.e7489875-412a-4040-bcf2-d2c176752478",
+    "first": "2023-01-29",
+    "last": "2023-01-29"
+   },
+   {
+    "id": "ra:10073",
+    "family": "RetroAchievements",
+    "platform": "RetroAchievements",
+    "console": "Nintendo 64",
+    "name": "GoldenEye 007",
+    "minutes": 8,
+    "earned": 1,
+    "total": 141,
+    "art": "https://retroachievements.org/Images/066357.png",
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "earned_by_year": {
+     "2026": 1
+    }
+   }
+  ],
+  "released": "1997-08-25",
+  "img": "img/g/c58cf0219e57fdb6.webp"
+ },
+ {
+  "id": "banjo-kazooie",
+  "name": "Banjo-Kazooie",
+  "art": "http://store-images.s-microsoft.com/image/apps.42360.70668741340697734.d1a736f4-760d-4e5c-a935-8dc9dea7b7b5.ca50d422-db1e-49b3-8069-210d5cbe2268",
+  "first": "2016-02-14",
+  "last": "2026-12-30",
+  "days": [
+   "2016-02-14",
+   "2020-11-13",
+   "2026-12-30"
+  ],
+  "families": [
+   "RetroAchievements",
+   "Xbox"
+  ],
+  "days_by_family": {
+   "RetroAchievements": [
+    "2026-12-30"
+   ],
+   "Xbox": [
+    "2016-02-14",
+    "2020-11-13"
+   ]
+  },
+  "days_by_platform": {
+   "Xbox|Xbox|fakeronjan": 2,
+   "RetroAchievements|RetroAchievements|": 1
+  },
+  "days_played": 3,
+  "spans": [
+   [
+    "2016-02-14",
+    "2020-11-13",
+    "Xbox"
+   ]
+  ],
+  "family_play": false,
+  "timeline_always": false,
+  "hours": 1.5,
+  "hours_estimated": true,
+  "estimated_from": [],
+  "sessions": null,
+  "entries": [
+   {
+    "id": "xbox:fakeronjan:1480657236",
+    "family": "Xbox",
+    "platform": "Xbox",
+    "name": "Banjo-Kazooie",
+    "minutes": 45,
+    "earned": 3,
+    "total": 12,
+    "gamertag": "fakeronjan",
+    "art": "http://store-images.s-microsoft.com/image/apps.42360.70668741340697734.d1a736f4-760d-4e5c-a935-8dc9dea7b7b5.ca50d422-db1e-49b3-8069-210d5cbe2268",
+    "estimated": true,
+    "modeled_hours": {
+     "2016-02": 11.7,
+     "2016-03": 6.7,
+     "2016-04": 2.3,
+     "2016-05": 1.5,
+     "2016-06": 1.1,
+     "2016-07": 0.9,
+     "2016-08": 0.7,
+     "2016-09": 0.5,
+     "2016-10": 0.4,
+     "2016-11": 0.3,
+     "2016-12": 0.3,
+     "2017-01": 0.2,
+     "2017-02": 0.2,
+     "2017-03": 0.1,
+     "2017-04": 0.1,
+     "2017-05": 0.1,
+     "2017-06": 0.1,
+     "2017-07": 0.1,
+     "2017-08": 0.1,
+     "2020-08": 0.1,
+     "2020-09": 0.7,
+     "2020-10": 5.8,
+     "2020-11": 10.0
+    },
+    "span": [
+     "2016-02-14",
+     "2020-11-13"
+    ],
+    "first": "2016-02-14",
+    "last": "2020-11-13",
+    "earned_by_year": {
+     "2016": 3
+    }
+   },
+   {
+    "id": "ra:10210",
+    "family": "RetroAchievements",
+    "platform": "RetroAchievements",
+    "console": "Nintendo 64",
+    "name": "Banjo-Kazooie",
+    "minutes": 46,
+    "earned": 5,
+    "total": 60,
+    "art": "https://retroachievements.org/Images/065117.png",
+    "first": "2026-12-30",
+    "last": "2026-12-30",
+    "earned_by_year": {
+     "2026": 5
+    }
+   }
+  ],
+  "released": "1998-06-29",
+  "series": [
+   "banjo-kazooie"
+  ],
+  "img": "img/g/c9bfa46f1d38689b.webp"
+ },
+ {
   "id": "octopath-traveler-0",
   "name": "Octopath Traveler 0",
   "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49974_00/87145103-0116-453c-999c-bf3691b9e647.png",
@@ -3068,183 +3866,6 @@
    "metroid"
   ],
   "img": "img/g/734e05bc08585f4d.webp"
- },
- {
-  "id": "octopath-traveler-ii",
-  "name": "Octopath Traveler II",
-  "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29560_00/45317ab9-c524-47ed-bc6d-4ec7e2ec8e43.png",
-  "first": "2023-02-11",
-  "last": "2026-12-19",
-  "days": [
-   "2023-02-11",
-   "2023-02-14",
-   "2023-03-04",
-   "2023-03-05",
-   "2023-03-11",
-   "2023-03-26",
-   "2023-04-01",
-   "2023-04-02",
-   "2023-04-03",
-   "2023-04-04",
-   "2023-04-05",
-   "2023-04-16",
-   "2023-04-19",
-   "2023-04-22",
-   "2026-03-21",
-   "2026-12-19"
-  ],
-  "families": [
-   "PlayStation",
-   "Steam"
-  ],
-  "days_by_family": {
-   "PlayStation": [
-    "2023-02-11",
-    "2023-02-14",
-    "2023-03-04",
-    "2023-03-05",
-    "2023-03-11",
-    "2023-03-26",
-    "2023-04-01",
-    "2023-04-02",
-    "2023-04-03",
-    "2023-04-04",
-    "2023-04-05",
-    "2023-04-16",
-    "2023-04-19",
-    "2023-04-22",
-    "2026-12-19"
-   ],
-   "Steam": [
-    "2026-03-21"
-   ]
-  },
-  "days_by_platform": {
-   "PlayStation|PS5|": 15,
-   "Steam|PC|": 1
-  },
-  "days_played": 16,
-  "spans": [
-   [
-    "2023-02-11",
-    "2023-02-14",
-    "PlayStation"
-   ],
-   [
-    "2023-03-04",
-    "2026-12-19",
-    "PlayStation"
-   ]
-  ],
-  "family_play": false,
-  "timeline_always": false,
-  "hours": 108.4,
-  "hours_estimated": false,
-  "estimated_from": [],
-  "sessions": 78,
-  "entries": [
-   {
-    "id": "psn-played:PPSA10805_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Octopath Traveler II",
-    "minutes": 128,
-    "sessions": 2,
-    "earned": null,
-    "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3005/IsX7DgPyVdZJf1ZGGNhB1RrI.png",
-    "modeled_hours": {
-     "2023-02": 128.0
-    },
-    "span": [
-     "2023-02-11",
-     "2023-02-14"
-    ],
-    "first": "2023-02-11",
-    "last": "2023-02-14"
-   },
-   {
-    "id": "psn-played:PPSA09797_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Octopath Traveler II",
-    "minutes": 6367,
-    "sessions": 76,
-    "earned": null,
-    "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3005/IsX7DgPyVdZJf1ZGGNhB1RrI.png",
-    "modeled_hours": {
-     "2023-03": 2546.3,
-     "2023-04": 2489.8,
-     "2023-05": 514.2,
-     "2023-06": 89.5,
-     "2023-07": 38.0,
-     "2023-08": 25.8,
-     "2023-09": 19.3,
-     "2023-10": 15.8,
-     "2023-11": 12.2,
-     "2023-12": 10.1,
-     "2024-01": 8.2,
-     "2024-02": 6.3,
-     "2024-03": 5.6,
-     "2024-04": 4.6,
-     "2024-05": 4.0,
-     "2024-06": 3.4,
-     "2024-07": 3.1,
-     "2024-08": 2.7,
-     "2024-09": 2.4,
-     "2024-10": 2.3,
-     "2024-11": 2.1,
-     "2024-12": 2.0,
-     "2025-01": 1.9,
-     "2025-02": 1.7,
-     "2025-03": 2.2,
-     "2025-04": 5.4,
-     "2025-05": 35.6,
-     "2025-06": 287.8,
-     "2025-07": 173.8,
-     "2026-12": 51.0
-    },
-    "span": [
-     "2023-03-04",
-     "2026-12-19"
-    ],
-    "first": "2023-03-04",
-    "last": "2026-12-19"
-   },
-   {
-    "id": "psn:NPWR29560_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Octopath Traveler II",
-    "minutes": null,
-    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29560_00/45317ab9-c524-47ed-bc6d-4ec7e2ec8e43.png",
-    "earned": 27,
-    "total": 33,
-    "first": "2023-03-04",
-    "last": "2023-04-22",
-    "earned_by_year": {
-     "2023": 27
-    }
-   },
-   {
-    "id": "steam:1971650",
-    "family": "Steam",
-    "platform": "PC",
-    "name": "Octopath Traveler II",
-    "minutes": 7,
-    "earned": 0,
-    "total": 33,
-    "art": "https://cdn.cloudflare.steamstatic.com/steam/apps/1971650/header.jpg",
-    "first": "2026-03-21",
-    "last": "2026-03-21"
-   }
-  ],
-  "released": "2023-02-24",
-  "series": [
-   "octopath-traveler"
-  ],
-  "img": "img/g/a6eb37464b88482f.webp"
  },
  {
   "id": "madden-nfl-27",
@@ -28238,428 +28859,6 @@
   "img": "img/g/fb37999269d90ef7.webp"
  },
  {
-  "id": "octopath-traveler",
-  "name": "Octopath Traveler",
-  "art": "https://img-eshop.cdn.nintendo.net/i/f38062570be139c883707da030a5ae16e645369c64f8628445fa47e40e5b6e18.jpg",
-  "first": "2018-07-13",
-  "last": "2024-07-30",
-  "days": [
-   "2018-07-13",
-   "2018-07-22",
-   "2018-07-29",
-   "2018-08-04",
-   "2021-03-26",
-   "2021-04-11",
-   "2021-04-12",
-   "2021-04-15",
-   "2021-04-25",
-   "2021-05-09",
-   "2021-05-16",
-   "2021-12-06",
-   "2021-12-26",
-   "2022-03-12",
-   "2023-01-27",
-   "2023-03-18",
-   "2023-03-26",
-   "2023-04-30",
-   "2024-07-27",
-   "2024-07-30"
-  ],
-  "families": [
-   "Nintendo",
-   "PlayStation",
-   "Steam",
-   "Xbox"
-  ],
-  "days_by_family": {
-   "Nintendo": [
-    "2018-07-13",
-    "2018-07-22",
-    "2018-07-29",
-    "2018-08-04",
-    "2022-03-12"
-   ],
-   "PlayStation": [
-    "2024-07-27",
-    "2024-07-30"
-   ],
-   "Steam": [
-    "2023-03-18",
-    "2023-03-26",
-    "2023-04-30"
-   ],
-   "Xbox": [
-    "2021-03-26",
-    "2021-04-11",
-    "2021-04-12",
-    "2021-04-15",
-    "2021-04-25",
-    "2021-05-09",
-    "2021-05-16",
-    "2021-12-06",
-    "2021-12-26",
-    "2023-01-27"
-   ]
-  },
-  "days_by_platform": {
-   "PlayStation|PS5|": 2,
-   "Xbox|Xbox|fakeronjan": 10,
-   "Steam|PC|": 3,
-   "Nintendo|Switch|": 11
-  },
-  "days_played": 26,
-  "spans": [
-   [
-    "2018-07-13",
-    "2022-03-12",
-    "Nintendo"
-   ],
-   [
-    "2021-03-26",
-    "2023-01-27",
-    "Xbox"
-   ],
-   [
-    "2023-03-18",
-    "2023-04-30",
-    "Steam"
-   ],
-   [
-    "2024-07-27",
-    "2024-07-30",
-    "PlayStation"
-   ]
-  ],
-  "family_play": false,
-  "timeline_always": false,
-  "hours": 47.3,
-  "hours_estimated": false,
-  "estimated_from": [],
-  "sessions": 4,
-  "entries": [
-   {
-    "id": "nintendo:010057d006492000",
-    "family": "Nintendo",
-    "platform": "Switch",
-    "name": "Octopath Traveler",
-    "minutes": 695,
-    "earned": null,
-    "total": null,
-    "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/c61fc3517ac5489da8c7b90a5b969b1f_512",
-    "days_played": 11,
-    "family_play": false,
-    "span": [
-     "2018-07-13",
-     "2022-03-12"
-    ],
-    "span_days": 11,
-    "modeled": {
-     "2018-07": [
-      5.27,
-      332.9
-     ],
-     "2018-08": [
-      3.34,
-      210.9
-     ],
-     "2018-09": [
-      0.43,
-      27.4
-     ],
-     "2018-10": [
-      0.18,
-      11.2
-     ],
-     "2018-11": [
-      0.12,
-      7.3
-     ],
-     "2018-12": [
-      0.09,
-      5.7
-     ],
-     "2019-01": [
-      0.07,
-      4.5
-     ],
-     "2019-02": [
-      0.05,
-      3.2
-     ],
-     "2019-03": [
-      0.04,
-      2.8
-     ],
-     "2019-04": [
-      0.03,
-      2.2
-     ],
-     "2019-05": [
-      0.03,
-      1.8
-     ],
-     "2019-06": [
-      0.02,
-      1.4
-     ],
-     "2019-07": [
-      0.02,
-      1.2
-     ],
-     "2019-08": [
-      0.02,
-      0.9
-     ],
-     "2019-09": [
-      0.01,
-      0.8
-     ],
-     "2019-10": [
-      0.01,
-      0.7
-     ],
-     "2019-11": [
-      0.01,
-      0.5
-     ],
-     "2019-12": [
-      0.01,
-      0.5
-     ],
-     "2020-01": [
-      0.01,
-      0.4
-     ],
-     "2020-02": [
-      0.01,
-      0.4
-     ],
-     "2020-03": [
-      0.01,
-      0.3
-     ],
-     "2020-04": [
-      0.0,
-      0.3
-     ],
-     "2020-05": [
-      0.0,
-      0.3
-     ],
-     "2020-06": [
-      0.0,
-      0.3
-     ],
-     "2020-07": [
-      0.0,
-      0.3
-     ],
-     "2020-08": [
-      0.0,
-      0.3
-     ],
-     "2020-09": [
-      0.0,
-      0.2
-     ],
-     "2020-10": [
-      0.0,
-      0.2
-     ],
-     "2020-11": [
-      0.0,
-      0.2
-     ],
-     "2020-12": [
-      0.0,
-      0.2
-     ],
-     "2021-01": [
-      0.0,
-      0.2
-     ],
-     "2021-02": [
-      0.0,
-      0.2
-     ],
-     "2021-03": [
-      0.0,
-      0.2
-     ],
-     "2021-04": [
-      0.0,
-      0.2
-     ],
-     "2021-05": [
-      0.0,
-      0.2
-     ],
-     "2021-06": [
-      0.0,
-      0.2
-     ],
-     "2021-07": [
-      0.0,
-      0.2
-     ],
-     "2021-08": [
-      0.0,
-      0.2
-     ],
-     "2021-09": [
-      0.0,
-      0.2
-     ],
-     "2021-10": [
-      0.0,
-      0.2
-     ],
-     "2021-11": [
-      0.0,
-      0.2
-     ],
-     "2021-12": [
-      0.0,
-      0.3
-     ],
-     "2022-01": [
-      0.01,
-      0.7
-     ],
-     "2022-02": [
-      0.06,
-      3.9
-     ],
-     "2022-03": [
-      1.08,
-      68.4
-     ]
-    },
-    "day_minutes": {},
-    "first": "2018-07-13",
-    "last": "2022-03-12"
-   },
-   {
-    "id": "switch:93C1C73A3BAF9123A15B9B24886B634B",
-    "family": "Nintendo",
-    "platform": "Switch",
-    "name": "Octopath Traveler",
-    "minutes": null,
-    "earned": null,
-    "total": null,
-    "art": "https://img-eshop.cdn.nintendo.net/i/f38062570be139c883707da030a5ae16e645369c64f8628445fa47e40e5b6e18.jpg",
-    "captures": 8,
-    "first": "2018-07-22",
-    "last": "2018-08-04"
-   },
-   {
-    "id": "xbox:fakeronjan:1718697574",
-    "family": "Xbox",
-    "platform": "Xbox",
-    "name": "Octopath Traveler",
-    "minutes": 1861,
-    "earned": 26,
-    "total": 0,
-    "gamertag": "fakeronjan",
-    "art": "http://store-images.s-microsoft.com/image/apps.18141.13539010844025035.cd25451c-c47c-45c8-b378-724488a9e769.8071ec1d-5580-4953-94a4-08c603c7e808",
-    "modeled_hours": {
-     "2021-03": 117.6,
-     "2021-04": 677.7,
-     "2021-05": 385.9,
-     "2021-06": 73.2,
-     "2021-07": 21.1,
-     "2021-08": 12.2,
-     "2021-09": 9.6,
-     "2021-10": 14.6,
-     "2021-11": 68.0,
-     "2021-12": 201.5,
-     "2022-01": 66.8,
-     "2022-02": 9.5,
-     "2022-03": 3.5,
-     "2022-04": 2.2,
-     "2022-05": 1.9,
-     "2022-06": 1.6,
-     "2022-07": 1.4,
-     "2022-08": 1.3,
-     "2022-09": 1.2,
-     "2022-10": 1.4,
-     "2022-11": 3.6,
-     "2022-12": 25.1,
-     "2023-01": 160.3
-    },
-    "span": [
-     "2021-03-26",
-     "2023-01-27"
-    ],
-    "first": "2021-03-26",
-    "last": "2023-01-27"
-   },
-   {
-    "id": "steam:921570",
-    "family": "Steam",
-    "platform": "PC",
-    "name": "Octopath Traveler",
-    "minutes": 75,
-    "earned": 9,
-    "total": 88,
-    "art": "https://cdn.cloudflare.steamstatic.com/steam/apps/921570/header.jpg",
-    "modeled_hours": {
-     "2023-03": 29.9,
-     "2023-04": 45.1
-    },
-    "span": [
-     "2023-03-18",
-     "2023-04-30"
-    ],
-    "first": "2023-03-18",
-    "last": "2023-04-30",
-    "earned_by_year": {
-     "2023": 9
-    }
-   },
-   {
-    "id": "psn-played:PPSA18286_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Octopath Traveler",
-    "minutes": 206,
-    "sessions": 4,
-    "earned": null,
-    "total": null,
-    "art": "https://image.api.playstation.com/vulcan/ap/rnd/202405/0205/755f66e01ccc5a73558e7cecff799c7ce451ed362c9346a7.png",
-    "modeled_hours": {
-     "2024-07": 206.0
-    },
-    "span": [
-     "2024-07-27",
-     "2024-07-30"
-    ],
-    "first": "2024-07-27",
-    "last": "2024-07-30"
-   },
-   {
-    "id": "psn:NPWR39867_00",
-    "family": "PlayStation",
-    "platform": "PS5",
-    "name": "Octopath Traveler",
-    "minutes": null,
-    "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR39867_00/99ef71d1-0c56-48a6-94de-fd083db01381.png",
-    "earned": 5,
-    "total": 29,
-    "first": "2024-07-27",
-    "last": "2024-07-30",
-    "earned_by_year": {
-     "2024": 5
-    }
-   }
-  ],
-  "released": "2018-07-13",
-  "series": [
-   "octopath-traveler"
-  ],
-  "img": "img/g/309beb2471f27eaa.webp"
- },
- {
   "id": "mortal-kombat-x",
   "name": "Mortal Kombat X",
   "art": "https://image.api.playstation.com/trophy/np/NPWR07810_00_0054969164A03E16BAADD6EB211B468C189A8ED02D/1C92481E3F14B72FE8ECBC4706B36FABA921AB5E.PNG",
@@ -33692,52 +33891,6 @@
   ],
   "released": "2007-08-30",
   "img": "img/g/02c43b5848e9453c.webp"
- },
- {
-  "id": "goldeneye-007",
-  "name": "GoldenEye 007 (1997)",
-  "art": "http://store-images.s-microsoft.com/image/apps.2158.14024294433653017.40ef41ab-6f85-4460-bdee-079089b18040.e7489875-412a-4040-bcf2-d2c176752478",
-  "first": "2023-01-29",
-  "last": "2023-01-29",
-  "days": [
-   "2023-01-29"
-  ],
-  "families": [
-   "Xbox"
-  ],
-  "days_by_family": {
-   "Xbox": [
-    "2023-01-29"
-   ]
-  },
-  "days_by_platform": {
-   "Xbox|Xbox|fakeronjan": 1
-  },
-  "days_played": 1,
-  "spans": [],
-  "family_play": false,
-  "timeline_always": false,
-  "hours": 0.1,
-  "hours_estimated": false,
-  "estimated_from": [],
-  "sessions": null,
-  "entries": [
-   {
-    "id": "xbox:fakeronjan:1766089184",
-    "family": "Xbox",
-    "platform": "Xbox",
-    "name": "GoldenEye 007",
-    "minutes": 7,
-    "earned": 1,
-    "total": 0,
-    "gamertag": "fakeronjan",
-    "art": "http://store-images.s-microsoft.com/image/apps.2158.14024294433653017.40ef41ab-6f85-4460-bdee-079089b18040.e7489875-412a-4040-bcf2-d2c176752478",
-    "first": "2023-01-29",
-    "last": "2023-01-29"
-   }
-  ],
-  "released": "1997-08-25",
-  "img": "img/g/c58cf0219e57fdb6.webp"
  },
  {
   "id": "rock-band-4",
@@ -47180,96 +47333,6 @@
    "forza-horizon"
   ],
   "img": "img/g/9cf68e8b89c52b03.webp"
- },
- {
-  "id": "banjo-kazooie",
-  "name": "Banjo-Kazooie",
-  "art": "http://store-images.s-microsoft.com/image/apps.42360.70668741340697734.d1a736f4-760d-4e5c-a935-8dc9dea7b7b5.ca50d422-db1e-49b3-8069-210d5cbe2268",
-  "first": "2016-02-14",
-  "last": "2020-11-13",
-  "days": [
-   "2016-02-14",
-   "2020-11-13"
-  ],
-  "families": [
-   "Xbox"
-  ],
-  "days_by_family": {
-   "Xbox": [
-    "2016-02-14",
-    "2020-11-13"
-   ]
-  },
-  "days_by_platform": {
-   "Xbox|Xbox|fakeronjan": 2
-  },
-  "days_played": 2,
-  "spans": [
-   [
-    "2016-02-14",
-    "2020-11-13",
-    "Xbox"
-   ]
-  ],
-  "family_play": false,
-  "timeline_always": false,
-  "hours": 0.8,
-  "hours_estimated": true,
-  "estimated_from": [],
-  "sessions": null,
-  "entries": [
-   {
-    "id": "xbox:fakeronjan:1480657236",
-    "family": "Xbox",
-    "platform": "Xbox",
-    "name": "Banjo-Kazooie",
-    "minutes": 45,
-    "earned": 3,
-    "total": 12,
-    "gamertag": "fakeronjan",
-    "art": "http://store-images.s-microsoft.com/image/apps.42360.70668741340697734.d1a736f4-760d-4e5c-a935-8dc9dea7b7b5.ca50d422-db1e-49b3-8069-210d5cbe2268",
-    "estimated": true,
-    "modeled_hours": {
-     "2016-02": 11.7,
-     "2016-03": 6.7,
-     "2016-04": 2.3,
-     "2016-05": 1.5,
-     "2016-06": 1.1,
-     "2016-07": 0.9,
-     "2016-08": 0.7,
-     "2016-09": 0.5,
-     "2016-10": 0.4,
-     "2016-11": 0.3,
-     "2016-12": 0.3,
-     "2017-01": 0.2,
-     "2017-02": 0.2,
-     "2017-03": 0.1,
-     "2017-04": 0.1,
-     "2017-05": 0.1,
-     "2017-06": 0.1,
-     "2017-07": 0.1,
-     "2017-08": 0.1,
-     "2020-08": 0.1,
-     "2020-09": 0.7,
-     "2020-10": 5.8,
-     "2020-11": 10.0
-    },
-    "span": [
-     "2016-02-14",
-     "2020-11-13"
-    ],
-    "first": "2016-02-14",
-    "last": "2020-11-13",
-    "earned_by_year": {
-     "2016": 3
-    }
-   }
-  ],
-  "released": "1998-06-29",
-  "series": [
-   "banjo-kazooie"
-  ],
-  "img": "img/g/c9bfa46f1d38689b.webp"
  },
  {
   "id": "planet-coaster-console-edition",
