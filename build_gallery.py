@@ -36,6 +36,8 @@ def main():
     overrides = json.loads((HERE / "config" / "switch_overrides.json").read_text())["file_overrides"]
     achievement_shots = set(json.loads((HERE / "config" / "achievement_shots.json").read_text())["files"])
 
+    swap_out = set(json.loads((HERE / "config" / "camera_shots.json").read_text())["gallery_swap_out"])
+
     shots = defaultdict(list)  # first screenshot game id of the row -> [(stamp, file)]
     for f in sorted(ARCHIVE.rglob("*.jpg")):
         m = re.fullmatch(r"(\d{14})\d\d-([0-9A-F]{32})L?\.jpg", f.name)  # Switch 2 adds "L"
@@ -64,6 +66,11 @@ def main():
             rng = random.Random(f"gameplay-tracking:{row}")
             items = [rng.choice(items[i * len(items) // PER_GAME:(i + 1) * len(items) // PER_GAME])
                      for i in range(PER_GAME)]
+            # A turned-down pick gives its place to the game's nearest unused screenshot
+            for bad in [x for x in items if x[1].name in swap_out]:
+                pool = [x for x in by_row[row] if x not in items and x[1].name not in swap_out]
+                items[items.index(bad)] = min(pool, key=lambda x: abs(int(x[0]) - int(bad[0])))
+            items.sort()
         entries = []
         for stamp, f in items:
             name = f"{stamp}-{f.stem.rstrip('L')[-32:-24].lower()}.webp"
