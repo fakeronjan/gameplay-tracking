@@ -5264,9 +5264,9 @@
     "earned": null,
     "total": null,
     "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/28e8fae272fc4a11ab07848881779c60_512",
-    "captures": 40,
+    "captures": 41,
     "first": "2026-11-05",
-    "last": "2026-11-11"
+    "last": "2026-11-13"
    }
   ],
   "versions": [
@@ -15279,6 +15279,7 @@
   "last": "2026-06-07",
   "days": [
    "2026-05-09",
+   "2026-05-16",
    "2026-06-07"
   ],
   "families": [
@@ -15287,6 +15288,7 @@
   "days_by_family": {
    "Nintendo": [
     "2026-05-09",
+    "2026-05-16",
     "2026-06-07"
    ]
   },
@@ -15326,17 +15328,30 @@
     "span_days": 3,
     "modeled": {
      "2026-05": [
-      1.75,
-      128.9
+      2.0,
+      147.3
      ],
      "2026-06": [
-      1.25,
-      92.1
+      1.0,
+      73.7
      ]
     },
     "day_minutes": {},
     "first": "2026-05-09",
     "last": "2026-06-07"
+   },
+   {
+    "id": "switch:34588A6FA5A28514883E5CD9EF173891",
+    "family": "Nintendo",
+    "platform": "Switch 2",
+    "name": "Mixtape",
+    "minutes": null,
+    "earned": null,
+    "total": null,
+    "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/1d23f3d5641e4880b980e139f6c4c12f_512",
+    "captures": 36,
+    "first": "2026-05-16",
+    "last": "2026-05-16"
    }
   ],
   "released": "2026-05-07",

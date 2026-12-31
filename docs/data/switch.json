@@ -4642,6 +4642,161 @@
     "9A9B6E0371D34263D6B6577F9CBA54D5"
    ]
   },
+  "Mixtape": {
+   "art": "https://atum-img-lp1.cdn.nintendo.net/i/c/1d23f3d5641e4880b980e139f6c4c12f_512",
+   "captures": [
+    {
+     "time": "2026-05-16T10:24:05",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T10:24:23",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T10:36:04",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T10:36:07",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T10:36:19",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T10:41:05",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T10:41:09",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:03:04",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:03:49",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:03:51",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:03:52",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:03:53",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:03:56",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:04:19",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:04:47",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:05:12",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:05:18",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:05:29",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:05:50",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:13:37",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:14:37",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:15:01",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:15:29",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:15:39",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:16:30",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:17:15",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:18:37",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:18:41",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:19:47",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:20:09",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:20:15",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:20:20",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:21:22",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:21:26",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:22:02",
+     "video": false
+    },
+    {
+     "time": "2026-05-16T11:24:14",
+     "video": false
+    }
+   ],
+   "consoles": [
+    "Switch 2"
+   ],
+   "ids": [
+    "34588A6FA5A28514883E5CD9EF173891"
+   ]
+  },
   "Mutant Football League: Dynasty Edition": {
    "art": "https://img-eshop.cdn.nintendo.net/i/936f7481bf56ce9a667a054554cb72bf5dee297f9e9a394825886f9c7594f2d9.jpg",
    "captures": [
@@ -12012,6 +12167,10 @@
     },
     {
      "time": "2026-11-11T12:09:38",
+     "video": false
+    },
+    {
+     "time": "2026-11-13T19:09:33",
      "video": false
     }
    ],
