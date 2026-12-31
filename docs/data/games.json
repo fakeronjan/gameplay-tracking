@@ -4,7 +4,7 @@
   "name": "Octopath Traveler II",
   "art": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR29560_00/45317ab9-c524-47ed-bc6d-4ec7e2ec8e43.png",
   "first": "2023-02-11",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "days": [
    "2023-02-11",
    "2023-02-14",
@@ -21,7 +21,7 @@
    "2023-04-19",
    "2023-04-22",
    "2026-03-21",
-   "2026-12-30"
+   "2026-12-31"
   ],
   "families": [
    "PlayStation",
@@ -43,7 +43,7 @@
     "2023-04-16",
     "2023-04-19",
     "2023-04-22",
-    "2026-12-30"
+    "2026-12-31"
    ],
    "Steam": [
     "2026-03-21"
@@ -62,16 +62,16 @@
    ],
    [
     "2023-03-04",
-    "2026-12-30",
+    "2026-12-31",
     "PlayStation"
    ]
   ],
   "family_play": false,
   "timeline_always": false,
-  "hours": 114.8,
+  "hours": 117.0,
   "hours_estimated": false,
   "estimated_from": [],
-  "sessions": 79,
+  "sessions": 80,
   "entries": [
    {
     "id": "psn-played:PPSA10805_00",
@@ -98,8 +98,8 @@
     "family": "PlayStation",
     "platform": "PS5",
     "name": "Octopath Traveler II",
-    "minutes": 6756,
-    "sessions": 77,
+    "minutes": 6885,
+    "sessions": 78,
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/vulcan/ap/rnd/202208/3005/IsX7DgPyVdZJf1ZGGNhB1RrI.png",
@@ -133,14 +133,14 @@
      "2025-05": 35.6,
      "2025-06": 287.8,
      "2025-07": 173.8,
-     "2026-12": 440.0
+     "2026-12": 569.0
     },
     "span": [
      "2023-03-04",
-     "2026-12-30"
+     "2026-12-31"
     ],
     "first": "2023-03-04",
-    "last": "2026-12-30"
+    "last": "2026-12-31"
    },
    {
     "id": "psn:NPWR29560_00",
