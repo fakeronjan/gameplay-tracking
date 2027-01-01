@@ -414,5 +414,21 @@
   "name": "OCTOPATH TRAVELER II PS4＆PS5",
   "platform": "psn",
   "time": "2026-12-31T20:41:24Z"
+ },
+ {
+  "id": "PPSA01547_00",
+  "minutes_delta": 212,
+  "minutes_total": 1066,
+  "name": "Grand Theft Auto VI",
+  "platform": "psn",
+  "time": "2027-01-01T10:43:11Z"
+ },
+ {
+  "id": "PPSA03420_00",
+  "minutes_delta": 27,
+  "minutes_total": 1506,
+  "name": "Grand Theft Auto V (PlayStation®5)",
+  "platform": "psn",
+  "time": "2027-01-01T10:43:11Z"
  }
 ]

@@ -3427,7 +3427,7 @@
   "have": true,
   "on": {
    "games": 83,
-   "hours": 1174,
+   "hours": 1178,
    "est": true,
    "first": "2022-07-08",
    "last": "2026-12-31",
@@ -3559,10 +3559,10 @@
      "id": "grand-theft-auto-v",
      "name": "Grand Theft Auto V",
      "img": null,
-     "hours": 24.6,
+     "hours": 25.1,
      "est": false,
      "first": "2022-07-16",
-     "last": "2026-11-01",
+     "last": "2026-12-31",
      "family_play": false,
      "on": "PS5"
     },
@@ -3607,6 +3607,17 @@
      "est": false,
      "first": "2025-03-09",
      "last": "2025-04-05",
+     "family_play": false,
+     "on": "PS5"
+    },
+    {
+     "id": "grand-theft-auto-vi",
+     "name": "Grand Theft Auto VI",
+     "img": null,
+     "hours": 17.8,
+     "est": false,
+     "first": "2026-11-19",
+     "last": "2026-12-31",
      "family_play": false,
      "on": "PS5"
     },
@@ -3662,17 +3673,6 @@
      "est": false,
      "first": "2024-03-07",
      "last": "2024-05-12",
-     "family_play": false,
-     "on": "PS5"
-    },
-    {
-     "id": "grand-theft-auto-vi",
-     "name": "Grand Theft Auto VI",
-     "img": null,
-     "hours": 14.2,
-     "est": false,
-     "first": "2026-11-19",
-     "last": "2026-12-10",
      "family_play": false,
      "on": "PS5"
     },
