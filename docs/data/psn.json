@@ -2016,10 +2016,10 @@
    "concept_id": 10000730,
    "first_played": "2026-11-19T13:37:53.330000Z",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
-   "last_played": "2027-01-01T02:50:03.530000Z",
-   "minutes": 1066,
+   "last_played": "2027-01-01T19:03:29.790000Z",
+   "minutes": 1170,
    "name": "Grand Theft Auto VI",
-   "play_count": 13,
+   "play_count": 14,
    "trophy_lists": [
     "NPWR21085_00"
    ]
@@ -24612,7 +24612,7 @@
     "silver": 0
    },
    "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/a71143e7-a67a-434e-b61d-38653cf9608f.png",
-   "last_updated": "2027-01-01T02:49:21Z",
+   "last_updated": "2027-01-01T18:52:00Z",
    "name": "Grand Theft Auto VI",
    "platform": "PS5",
    "progress": 4,
@@ -24625,7 +24625,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/54be3243-2d20-4b5c-8c26-f4208c365aee.png",
      "id": 1,
      "name": "Just Like Paradise",
-     "rarity": 94.8,
+     "rarity": 94.7,
      "type": "bronze"
     },
     {
@@ -24645,7 +24645,7 @@
      "icon": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c66389f7-9630-4b18-853a-05a51b28d9a0.png",
      "id": 7,
      "name": "Trust",
-     "rarity": 62.4,
+     "rarity": 62.5,
      "type": "bronze"
     }
    ]
@@ -34071,5 +34071,5 @@
    ]
   }
  },
- "updated": "2027-01-01T10:43:11Z"
+ "updated": "2027-01-01T21:00:09Z"
 }

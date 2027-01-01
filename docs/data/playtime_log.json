@@ -430,5 +430,13 @@
   "name": "Grand Theft Auto V (PlayStation®5)",
   "platform": "psn",
   "time": "2027-01-01T10:43:11Z"
+ },
+ {
+  "id": "PPSA01547_00",
+  "minutes_delta": 104,
+  "minutes_total": 1170,
+  "name": "Grand Theft Auto VI",
+  "platform": "psn",
+  "time": "2027-01-01T21:00:09Z"
  }
 ]

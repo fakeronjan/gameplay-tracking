@@ -3422,15 +3422,15 @@
   "launched": null,
   "last": {
    "kind": "played",
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   "have": true,
   "on": {
    "games": 83,
-   "hours": 1178,
+   "hours": 1179,
    "est": true,
    "first": "2022-07-08",
-   "last": "2026-12-31",
+   "last": "2027-01-01",
    "top": "EA Sports College Football 25",
    "top_id": "ea-sports-college-football-25",
    "rows": [
@@ -3614,10 +3614,10 @@
      "id": "grand-theft-auto-vi",
      "name": "Grand Theft Auto VI",
      "img": null,
-     "hours": 17.8,
+     "hours": 19.5,
      "est": false,
      "first": "2026-11-19",
-     "last": "2026-12-31",
+     "last": "2027-01-01",
      "family_play": false,
      "on": "PS5"
     },
