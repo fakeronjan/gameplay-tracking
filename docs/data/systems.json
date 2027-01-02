@@ -3427,7 +3427,7 @@
   "have": true,
   "on": {
    "games": 83,
-   "hours": 1179,
+   "hours": 1183,
    "est": true,
    "first": "2022-07-08",
    "last": "2027-01-01",
@@ -3600,6 +3600,17 @@
      "on": "PS5"
     },
     {
+     "id": "grand-theft-auto-vi",
+     "name": "Grand Theft Auto VI",
+     "img": null,
+     "hours": 22.8,
+     "est": false,
+     "first": "2026-11-19",
+     "last": "2027-01-01",
+     "family_play": false,
+     "on": "PS5"
+    },
+    {
      "id": "split-fiction",
      "name": "Split Fiction",
      "img": null,
@@ -3607,17 +3618,6 @@
      "est": false,
      "first": "2025-03-09",
      "last": "2025-04-05",
-     "family_play": false,
-     "on": "PS5"
-    },
-    {
-     "id": "grand-theft-auto-vi",
-     "name": "Grand Theft Auto VI",
-     "img": null,
-     "hours": 19.5,
-     "est": false,
-     "first": "2026-11-19",
-     "last": "2027-01-01",
      "family_play": false,
      "on": "PS5"
     },

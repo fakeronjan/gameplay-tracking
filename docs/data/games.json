@@ -35,25 +35,25 @@
   ],
   "family_play": false,
   "timeline_always": false,
-  "hours": 19.5,
+  "hours": 22.8,
   "hours_estimated": false,
   "estimated_from": [],
-  "sessions": 14,
+  "sessions": 16,
   "entries": [
    {
     "id": "psn-played:PPSA01547_00",
     "family": "PlayStation",
     "platform": "PS5",
     "name": "Grand Theft Auto VI",
-    "minutes": 1170,
-    "sessions": 14,
+    "minutes": 1367,
+    "sessions": 16,
     "earned": null,
     "total": null,
     "art": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
     "modeled_hours": {
      "2026-11": 690.0,
      "2026-12": 376.0,
-     "2027-01": 104.0
+     "2027-01": 301.0
     },
     "span": [
      "2026-11-19",
@@ -24575,6 +24575,7 @@
     }
    }
   ],
+  "released": "1992-04-16",
   "img": "img/g/77c72dbf860d52b9.webp"
  },
  {
@@ -24623,6 +24624,7 @@
     }
    }
   ],
+  "released": "1989-06-01",
   "img": "img/g/6fc0823a0917a46c.webp"
  },
  {
@@ -34720,6 +34722,7 @@
   "old_ids": [
    "punch-out-featuring-mr-dream"
   ],
+  "released": "1987-10-01",
   "series": [
    "punch-out"
   ],
@@ -35188,6 +35191,7 @@
     }
    }
   ],
+  "released": "1990-02-13",
   "img": "img/g/12286afca5c5ee83.webp"
  },
  {
@@ -36499,6 +36503,7 @@
   "old_ids": [
    "retro-bowl-retro-bowl-college"
   ],
+  "released": "2020-01-17",
   "series": [
    "retro-bowl"
   ],
@@ -76767,6 +76772,7 @@
   "old_ids": [
    "tmnt-1989-arcade"
   ],
+  "released": "1989-10-11",
   "img": "img/g/959c5c3649b08389.webp"
  },
  {
